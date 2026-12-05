@@ -6,6 +6,7 @@
 - [Migration inventory](../../reports/migration-test-inventory.md).
 - [Storage and workflows](docs/behavior.md): shared language, legacy import rules, preview/recovery, drafts and routes.
 - [Gallery design](DESIGN.md): logging-first layout, Daily shell integration, compact history and Classic appearance flag.
+- [Equipment catalog](docs/equipment.md): editable categories/items, defaults, immutable coffee snapshots and read-only legacy compatibility fill.
 
 ## Commands
 

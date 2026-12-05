@@ -1,4 +1,5 @@
 import { getSettings } from '../../backend/features/settings.js';
+import { readEquipment, equipmentPrep } from './equipment-form.js';
 
 export function readEntryForm(form) {
   const data = new FormData(form);
@@ -13,7 +14,7 @@ export function readEntryForm(form) {
       doseG: data.get("doseG"),
       grindSetting: data.get("grindSetting")
     },
-    prep: readPrep(data, tools),
+    prep: equipmentPrep(data, readPrep(data, tools)),
     brew: {
       drinkType: data.get("drinkType"),
       shotTimeSeconds: data.get("shotTimeSeconds"),
@@ -28,7 +29,8 @@ export function readEntryForm(form) {
       colorDescription: data.get("colorDescription"),
       cremaDescription: data.get("cremaDescription")
     },
-    taste: readTaste(data)
+    taste: readTaste(data),
+    equipment: readEquipment(form)
   };
 }
 

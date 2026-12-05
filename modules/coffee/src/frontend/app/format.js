@@ -83,6 +83,11 @@ export function formatRatio(ratio) {
   return ratio ? `1:${ratio}` : "-";
 }
 
+export function grinderLabel(entry) {
+  if (!entry.equipment || !Object.hasOwn(entry.equipment, 'grinder')) return 'DF54';
+  return entry.equipment.grinder?.itemName ?? tr('eqGrind');
+}
+
 export function formatCompositionRatio(ratio) {
   return ratio ? `${ratio}:1` : "-";
 }

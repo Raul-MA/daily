@@ -5,6 +5,7 @@ import { applyLanguage, applyTheme, showToastKey, restoreToast } from './fronten
 import { handleTasteHelpKeydown } from './frontend/app/taste.js';
 import { updateCompositionFields, updateRatioPreview } from './frontend/app/composition.js';
 import { coffeeDesign } from './frontend/app/gallery-layout.js';
+import { refreshEquipmentForm } from './frontend/app/equipment-form.js';
 
 const routes = { coffee: 'new', coffeeNew: 'new', coffeeHistory: 'history', coffeeInsights: 'insights', coffeeSettings: 'settings', coffeeEntry: 'detail', coffeeEntryEdit: 'edit' };
 
@@ -46,6 +47,7 @@ function restored() {
   if (!coffee.host.querySelector('#entry-form')) return;
   updateCompositionFields();
   updateRatioPreview();
+  refreshEquipmentForm();
   const score = coffee.host.querySelector('[data-score-value]').value;
   coffee.host.querySelector('.slider-pair output').textContent = score || (coffee.host.lang === 'es' ? 'Omitir' : 'Skip');
 }

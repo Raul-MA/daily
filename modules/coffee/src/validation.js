@@ -1,4 +1,5 @@
 import { validateBackup } from './backend/core/validation.js';
+import { equipmentErrors } from './backend/features/equipment-validation.js';
 
 function uniqueIds(records) { return new Set(records.map(record => record.id)).size === records.length; }
 export function validateCoffeeRecords(data) {
@@ -7,7 +8,7 @@ export function validateCoffeeRecords(data) {
   if (!uniqueIds(data.entries) || !uniqueIds(data.beanPresets)) errors.push('Duplicate coffee record ids.');
   const beans = new Set(data.beanPresets.map(bean => bean.id));
   if (data.entries.some(entry => !beans.has(entry.meta.beanPresetId))) errors.push('Entry references a missing bean.');
-  return errors;
+  return [...errors, ...equipmentErrors(data)];
 }
 function validSettings(settings) {
   if (!settings || typeof settings !== 'object' || !settings.tools) return false;

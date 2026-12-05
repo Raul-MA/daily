@@ -18,6 +18,8 @@ import { readToolSettings } from './tools.js';
 import { render } from './navigation.js';
 import { exportAll } from '../../backend/features/importExport.js';
 import { designChoice, wireDesignChoice } from './gallery-layout.js';
+import { settingsEquipment } from './equipment-settings.js';
+import { wireEquipmentSettings } from './equipment-actions.js';
 
 export function renderSettings() {
   const settings = getSettings();
@@ -25,12 +27,14 @@ export function renderSettings() {
   coffee.app.innerHTML = `
     ${pageHeader(tr("pageSettingsTitle"), tr("pageSettingsSubtitle"))}
     ${designChoice()}
+    ${settingsEquipment()}
     ${settingsBeans()}
     ${settingsPreferences(settings)}
     ${settingsBackup(exportReminder)}
   `;
   wireSettings();
   wireDesignChoice();
+  wireEquipmentSettings();
   coffee.host.querySelector('#settings-form').dataset.expectedSettings = settingsStamp();
   renderBeanList();
 }

@@ -4,6 +4,9 @@ import es from './translations/es.js';
 export const dictionaries = { en, es };
 
 const errorMessageKeys = {
+  'Invalid equipment data.': 'eqInvalid', 'Enter an equipment name.': 'eqEnterName',
+  'This equipment category already exists.': 'eqDuplicateCategory', 'This equipment item already exists.': 'eqDuplicateItem',
+  'Unknown equipment category.': 'eqUnknownCategory', 'Choose available equipment.': 'eqChoose',
   "Data changed in another view.": "validationConflict",
   "Duplicate coffee record ids.": "validationDuplicate",
   "Entry references a missing bean.": "validationMissingBean",

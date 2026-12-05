@@ -22,6 +22,10 @@ Wide screens place coffee and brew on the left, taste and advanced fields on the
 
 Search bean names, drink names and both note fields with case/diacritic-insensitive matching. Existing bean, drink, minimum-score and date filters combine with search. Sorting stays outside the expanded filter panel. Date-sort modes group by local calendar date; score sorts avoid misleading date groups. Compact rows show bean, time, drink, score, dose, yield and extraction time; Detailed retains the full existing metrics. Empty results offer Clear search and filters.
 
+## Equipment
+
+Individual equipment selectors live in a disclosure after Coffee; its summary reflects the current portafilter. Settings owns editable categories, items, defaults and archive controls. Use the same standard controls as Gallery/Daily, one column on phones so model names remain readable. Saved details show historical names even after gear is renamed or archived. [Equipment behavior](docs/equipment.md) owns storage and compatibility rules.
+
 ## States
 
 Retain shared drafts, conflicts, validation, translated errors and toasts. Inline beans use the existing domain API, select only after successful persistence and preserve the coffee form on failure. Disclosures and quick-bean visibility survive language remounts in route UI state. Search/filter values and expansion survive detail/back navigation in the Coffee context; they do not enter exported records. Keyboard focus, selection, caret, range and segmented controls follow the theme. Reduced-motion users get immediate section jumps.

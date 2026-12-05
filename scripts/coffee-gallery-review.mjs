@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { openBrowser } from './visual-review/browser.mjs';
 import { seedStorage, emptyData, bean, entry } from '../modules/coffee/e2e/helpers.js';
 
-const directory = 'reports/coffee-gallery-review';
+const directory = process.argv[2] ?? 'reports/coffee-gallery-review';
 await mkdir(directory, { recursive: true });
 console.log('Starting Coffee visual review');
 const session = await openBrowser();
@@ -39,6 +39,7 @@ async function screenshots() {
     await page.locator('#beanSearch').dispatchEvent('change');
     await page.locator('#doseG').fill('18');
     await page.locator('#yieldValue').fill('36');
+    if (directory.includes('equipment')) await page.locator('.equipment-log > summary').click();
     records.push(await capture(`log-${width}`));
     if (width === 390) {
       await page.getByRole('button', { name: 'Apps', exact: true }).click();

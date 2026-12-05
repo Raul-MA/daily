@@ -3,7 +3,7 @@ import { getBeanPresets } from '../../backend/features/beans.js';
 import { getSettings, updateSettings } from '../../backend/features/settings.js';
 import { tr, drinkTypeOptions } from './copy.js';
 import { coffee } from './context.js';
-import { pageHeader, emptyState, formatDate, formatGramValue, formatRatio, formatValueWithUnit, formatSecondsValue } from './format.js';
+import { pageHeader, emptyState, formatDate, formatGramValue, formatRatio, formatValueWithUnit, formatSecondsValue, grinderLabel } from './format.js';
 import { testIds } from './testIds.js';
 import { escapeHtml, selectInput, numberInput, textInput } from '../components/components.js';
 import { sortEntries, filterEntries } from '../../backend/features/entries.js';
@@ -111,7 +111,7 @@ export function detailedEntryRow(entry, bean) {
       </span>
       <span><em>${escapeHtml(tr("labelDrink"))}</em><strong>${escapeHtml(formatDrinkType(entry.brew.drinkType))}</strong></span>
       <span><em>${escapeHtml(tr("labelDose"))}</em><strong>${formatGramValue(entry.grind.doseG)}</strong></span>
-      <span><em>DF54</em><strong>${escapeHtml(entry.grind.grindSetting ?? "-")}</strong></span>
+      <span><em>${escapeHtml(grinderLabel(entry))}</em><strong>${escapeHtml(entry.grind.grindSetting ?? "-")}</strong></span>
       <span><em>${escapeHtml(tr("labelRatio"))}</em><strong>${formatRatio(entry.brew.ratio)}</strong></span>
       <span><em>${escapeHtml(tr("labelScore"))}</em><strong>${escapeHtml(entry.taste.overallScore ?? "-")}</strong></span>
     </button>
@@ -128,7 +128,7 @@ export function compactEntryRow(entry, bean) {
       <span class="compact-entry-metrics">
         ${compactMetric(tr("labelDrink"), formatDrinkType(entry.brew.drinkType))}
         ${compactMetric(tr("labelDose"), formatGramValue(entry.grind.doseG))}
-        ${compactMetric("DF54", entry.grind.grindSetting ?? "-")}
+        ${compactMetric(grinderLabel(entry), entry.grind.grindSetting ?? "-")}
         ${compactMetric(tr("labelYield"), formatValueWithUnit(entry.brew.yieldValue, entry.brew.yieldUnit))}
         ${compactMetric(tr("labelRatio"), formatRatio(entry.brew.ratio))}
         ${compactMetric(tr("labelTime"), formatSecondsValue(entry.brew.shotTimeSeconds))}

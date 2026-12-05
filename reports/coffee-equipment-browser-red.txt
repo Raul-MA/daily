@@ -1,0 +1,274 @@
+[WebServer] (node:32606) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:32619) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 modules/coffee/e2e/equipment.spec.js:11:1 › editable categories and equipment defaults feed the individual coffee selectors (8.1s)
+(node:32906) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 modules/coffee/e2e/equipment.spec.js:29:1 › a portafilter override saves on its coffee while the next coffee keeps the setting default (7.6s)
+(node:33146) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 modules/coffee/e2e/equipment.spec.js:50:1 › old entries show frozen default equipment without navigation writes and persist it with an explicit save (8.7s)
+(node:33413) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  4 modules/coffee/e2e/equipment.spec.js:72:1 › equipment quota errors preserve the catalog draft and existing records (7.6s)
+(node:33671) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  5 modules/coffee/e2e/equipment.spec.js:90:1 › archiving gear removes it from new selections while saved coffee details retain its name (2.6s)
+
+
+  1) modules/coffee/e2e/equipment.spec.js:11:1 › editable categories and equipment defaults feed the individual coffee selectors
+
+    TimeoutError: locator.fill: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByLabel('New category', { exact: true })
+
+
+      12 |   await gotoApp(page, undefined, 'gallery');
+      13 |   await settings(page);
+    > 14 |   await page.getByLabel('New category', { exact: true }).fill('Scale / Báscula');
+         |                                                          ^
+      15 |   await page.getByRole('button', { name: 'Add category', exact: true }).click();
+      16 |   const data = await readCoffeeData(page);
+      17 |   const category = data.equipmentCatalog.categories.find(value => value.name === 'Scale / Báscula');
+        at /workspaces/daily/modules/coffee/e2e/equipment.spec.js:14:58
+
+    Error Context: test-results/equipment-editable-categor-3da63-individual-coffee-selectors/error-context.md
+
+  2) modules/coffee/e2e/equipment.spec.js:29:1 › a portafilter override saves on its coffee while the next coffee keeps the setting default
+
+    TimeoutError: locator.selectOption: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for locator('#equipment-item-category')
+
+
+      4 | async function settings(page) { await page.getByTestId(testIds.navSettings).click(); }
+      5 | async function addItem(page, category, name) {
+    > 6 |   await page.locator('#equipment-item-category').selectOption(category);
+        |                                                  ^
+      7 |   await page.getByLabel('Equipment name', { exact: true }).fill(name);
+      8 |   await page.getByRole('button', { name: 'Add equipment', exact: true }).click();
+      9 | }
+        at addItem (/workspaces/daily/modules/coffee/e2e/equipment.spec.js:6:50)
+        at /workspaces/daily/modules/coffee/e2e/equipment.spec.js:32:9
+
+    Error Context: test-results/equipment-a-portafilter-ov-a2736-e-keeps-the-setting-default/error-context.md
+
+  3) modules/coffee/e2e/equipment.spec.js:50:1 › old entries show frozen default equipment without navigation writes and persist it with an explicit save
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('entry-detail')
+    Timeout: 5000ms
+    - Expected substring  -  1
+    + Received string     + 74
+
+    - Gaggia Classic basket
+    +
+    +       Score9
+    +
+    +
+    +
+    +         Batch
+    +         Meta
+    +
+    +
+    +         Date/timeJan 2, 03:30 PMDrink typeEspressoBean brandHouseBean blendFirst Dial-InDecafNoRoast/originStarter presetRoast date2025-12-28Days off roast5
+    +
+    +
+    +
+    +
+    +
+    +
+    +         Input
+    +         Grind
+    +
+    +
+    +         Dose18 gDF54 setting14.5
+    +
+    +
+    +
+    +
+    +
+    +
+    +         Workflow
+    +         Prep
+    +
+    +
+    +         WDT usedYesDistributor usedNoDistributor passes-Tamp deviationConsistentPuck screen usedNoScreen condition-
+    +
+    +
+    +
+    +
+    +
+    +
+    +         Output
+    +         Brew
+    +
+    +
+    +         Shot time28 secYield40Yield unitgCalculated ratio1:2.22
+    +
+    +
+    +
+    +
+    +
+    +
+    +         Look
+    +         Visual
+    +
+    +
+    +         Color descriptionhazelnutCrema thickness/colordense
+    +
+    +
+    +
+    +
+    +
+    +
+    +         Cup
+    +         Taste
+    +
+    +
+    +         Tasting notescaramelSweetnessHighAcidity/brightnessMediumBitternessLowBody/mouthfeelHeavyAftertaste durationLingeringAftertaste qualityPleasantBalanceBalancedOverall score9Free noteskeeper
+    +
+    +
+    +
+    +
+    +         History
+    +         Edit
+    +         Delete
+    +
+    +
+
+    Call log:
+      - Expect "toContainText" with timeout 5000ms
+      - waiting for getByTestId('entry-detail')
+        14 × locator resolved to <article class="detail-sheet" data-testid="entry-detail">…</article>
+           - unexpected value "
+          Score9
+
+
+
+            Batch
+            Meta
+
+
+            Date/timeJan 2, 03:30 PMDrink typeEspressoBean brandHouseBean blendFirst Dial-InDecafNoRoast/originStarter presetRoast date2025-12-28Days off roast5
+
+
+
+
+
+
+            Input
+            Grind
+
+
+            Dose18 gDF54 setting14.5
+
+
+
+
+
+
+            Workflow
+            Prep
+
+
+            WDT usedYesDistributor usedNoDistributor passes-Tamp deviationConsistentPuck screen usedNoScreen condition-
+
+
+
+
+
+
+            Output
+            Brew
+
+
+            Shot time28 secYield40Yield unitgCalculated ratio1:2.22
+
+
+
+
+
+
+            Look
+            Visual
+
+
+            Color descriptionhazelnutCrema thickness/colordense
+
+
+
+
+
+
+            Cup
+            Taste
+
+
+            Tasting notescaramelSweetnessHighAcidity/brightnessMediumBitternessLowBody/mouthfeelHeavyAftertaste durationLingeringAftertaste qualityPleasantBalanceBalancedOverall score9Free noteskeeper
+
+
+
+
+            History
+            Edit
+            Delete
+
+        "
+
+
+      60 |   await page.getByTestId(testIds.navHistory).click();
+      61 |   await page.getByTestId(testIds.entryRow).click();
+    > 62 |   await expect(page.getByTestId(testIds.entryDetail)).toContainText('Gaggia Classic basket');
+         |                                                       ^
+      63 |   expect(await readCoffeeData(page)).toEqual(before);
+      64 |   await settings(page);
+      65 |   await addItem(page, 'tamper', 'New tamper');
+        at /workspaces/daily/modules/coffee/e2e/equipment.spec.js:62:55
+
+    Error Context: test-results/equipment-old-entries-show-35a1b-st-it-with-an-explicit-save/error-context.md
+
+  4) modules/coffee/e2e/equipment.spec.js:72:1 › equipment quota errors preserve the catalog draft and existing records
+
+    TimeoutError: locator.fill: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByLabel('New category', { exact: true })
+
+
+      74 |   await settings(page);
+      75 |   const before = await readCoffeeData(page);
+    > 76 |   await page.getByLabel('New category', { exact: true }).fill('Unsaved scale');
+         |                                                          ^
+      77 |   await page.evaluate(() => {
+      78 |     const original = Storage.prototype.setItem;
+      79 |     Storage.prototype.setItem = function (key, value) {
+        at /workspaces/daily/modules/coffee/e2e/equipment.spec.js:76:58
+
+    Error Context: test-results/equipment-equipment-quota--9b1c7--draft-and-existing-records/error-context.md
+
+  5) modules/coffee/e2e/equipment.spec.js:90:1 › archiving gear removes it from new selections while saved coffee details retain its name
+
+    TypeError: Cannot read properties of undefined (reading 'items')
+
+      91 |   await gotoApp(page, emptyData({ beanPresets: [bean()], entries: [entry()] }), 'gallery');
+      92 |   await settings(page);
+    > 93 |   const item = (await readCoffeeData(page)).equipmentCatalog.items.find(value => value.name === 'Gaggia tamper');
+         |                                                              ^
+      94 |   await page.locator(`[data-equipment-archive="${item.id}"]`).click();
+      95 |   await page.getByTestId(testIds.navHistory).click();
+      96 |   await page.getByTestId(testIds.entryRow).click();
+        at /workspaces/daily/modules/coffee/e2e/equipment.spec.js:93:62
+
+    Error Context: test-results/equipment-archiving-gear-r-d4434-fee-details-retain-its-name/error-context.md
+
+  5 failed
+    modules/coffee/e2e/equipment.spec.js:11:1 › editable categories and equipment defaults feed the individual coffee selectors
+    modules/coffee/e2e/equipment.spec.js:29:1 › a portafilter override saves on its coffee while the next coffee keeps the setting default
+    modules/coffee/e2e/equipment.spec.js:50:1 › old entries show frozen default equipment without navigation writes and persist it with an explicit save
+    modules/coffee/e2e/equipment.spec.js:72:1 › equipment quota errors preserve the catalog draft and existing records
+    modules/coffee/e2e/equipment.spec.js:90:1 › archiving gear removes it from new selections while saved coffee details retain its name

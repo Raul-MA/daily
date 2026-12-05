@@ -1,0 +1,26 @@
+Starting Coffee visual review
+Browser and preview ready
+Opening coffee
+Opening coffee
+Capturing log-1440
+Opening coffee/history
+Capturing history-1440
+Opening coffee/settings
+Capturing settings-1440
+Opening coffee
+Capturing log-390
+Capturing daily-menu-390
+Opening coffee/history
+Capturing history-390
+Opening coffee/settings
+Capturing settings-390
+Opening coffee
+Capturing log-320
+Opening coffee/history
+Capturing history-320
+Opening coffee/settings
+Capturing settings-320
+Opening coffee
+Capturing log-dark-390
+Capturing log-spanish-dark-390
+{"errors":[],"screenshots":12,"overflows":[]}

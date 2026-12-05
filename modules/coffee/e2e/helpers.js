@@ -119,8 +119,9 @@ export async function seedStorage(page, data, design = 'classic') {
         if (!localStorage.getItem('daily:coffee-design')) localStorage.setItem('daily:coffee-design', design);
         const { initialDailyDocument } = await import('/daily/packages/data/src/daily-document.js');
         const { normalizeData } = await import('/daily/modules/coffee/src/backend/core/schema.js');
+        const { upgradeEquipment } = await import('/daily/modules/coffee/src/backend/features/equipment-model.js');
         const root = JSON.parse(localStorage.getItem(key)) || initialDailyDocument('en');
-        const coffee = normalizeData(value);
+        const coffee = upgradeEquipment(normalizeData(value));
         root.preferences.language = coffee.settings.language;
         root.modules.coffee = { version: 1, data: coffee };
         localStorage.setItem(key, JSON.stringify(root));

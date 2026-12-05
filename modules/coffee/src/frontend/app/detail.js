@@ -13,6 +13,7 @@ import { detailVisual } from './detailVisual.js';
 import { detailTaste } from './detailTaste.js';
 import { setRoute } from './navigation.js';
 import { showToastKey, attempt } from './notifications.js';
+import { equipmentDetail } from './equipment-form.js';
 
 export function renderEntryDetail(id) {
   const entry = getEntry(id);
@@ -27,6 +28,7 @@ export function renderEntryDetail(id) {
       <div class="hero-number"><span>${escapeHtml(tr("labelScore"))}</span><strong>${entry.taste.overallScore ?? "-"}</strong></div>
       ${detailMeta(entry, bean)}
       ${detailGrind(entry)}
+      ${equipmentDetail(entry)}
       ${detailPrep(entry)}
       ${detailBrew(entry)}
       ${detailVisual(entry)}

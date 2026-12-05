@@ -1,0 +1,41 @@
+✔ legacy equipment defaults project without writes and preserve original record values (7.035754ms)
+✔ catalog supports user categories items and defaults without changing earlier coffees (13.069233ms)
+✔ changing a default fills legacy entries from the frozen old setup only once (5.864632ms)
+✔ per-coffee overrides and explicit none do not change defaults or refill later (5.517174ms)
+✔ renaming and archiving equipment preserves saved snapshots and clears archived defaults (5.657715ms)
+✔ equipment catalog rejects unknown categories duplicate names and invalid defaults atomically (2.280816ms)
+✔ equipment quota failures retain catalog historical values and emit no success (3.385328ms)
+✔ equipment exports and replace imports preserve custom defaults archived items and snapshots (5.896744ms)
+✔ legacy merge imports retain the editable catalog and current default without rewriting old defaults (3.441892ms)
+✔ malformed or dangling equipment snapshots and future catalog versions fail without replacement (2.880745ms)
+✔ equipment prep selectors and explicit legacy usage flags stay consistent on create and edit (3.343348ms)
+✖ partial equipment edits preserve other overrides and do not assign later categories to old coffees (6.371036ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 11
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101.717084
+
+✖ failing tests:
+
+test at modules/coffee/test/equipment.test.mjs:144:1
+✖ partial equipment edits preserve other overrides and do not assign later categories to old coffees (6.371036ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+
+  + 'equipment-portafilter-original'
+  - 'e3b7164a-9eef-476d-a3d4-bd88c358e806'
+
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:152:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'equipment-portafilter-original',
+    expected: 'e3b7164a-9eef-476d-a3d4-bd88c358e806',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,14 @@
+[WebServer] (node:81537) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:81562) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 modules/coffee/e2e/equipment.spec.js:11:1 › editable categories and equipment defaults feed the individual coffee selectors (6.4s)
+  ✓  2 modules/coffee/e2e/equipment.spec.js:29:1 › a portafilter override saves on its coffee while the next coffee keeps the setting default (5.2s)
+  ✓  3 modules/coffee/e2e/equipment.spec.js:59:1 › old entries show frozen default equipment without navigation writes and persist it with an explicit save (5.1s)
+  ✓  4 modules/coffee/e2e/equipment.spec.js:81:1 › equipment quota errors preserve the catalog draft and existing records (2.5s)
+  ✓  5 modules/coffee/e2e/equipment.spec.js:99:1 › archiving gear removes it from new selections while saved coffee details retain its name (4.0s)
+
+  5 passed (27.6s)

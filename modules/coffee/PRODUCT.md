@@ -20,6 +20,7 @@ Coffee is a local module of Daily, primarily used on iPhone. History, bean prese
 - Preserve English/Spanish, offline behavior and personal records.
 - Plain HTML, CSS and JavaScript modules; local work only.
 - Preserve the existing appearance behind a feature flag when the redesign is implemented.
+- Equipment categories and items are user-editable. Settings choose defaults; each coffee has individual selectors. Confirmed legacy defaults: Gaggia Classic, Regular Gaggia, Gaggia Classic basket and Gaggia tamper; retain the old DF54 grinder assumption. Bottomless portafilter is an available alternative. Fill missing historical equipment from the frozen old setup without changing recorded values or explicit not-used choices.
 
 ## Brand Commitments
 

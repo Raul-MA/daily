@@ -1,4 +1,7 @@
+import equipment from './equipment-en.js';
+
 export default {
+  ...equipment,
   "galleryLog": "Log a coffee",
   "galleryIntro": "Your coffee, from bean to cup.",
   "galleryBeanHint": "Choose saved beans or add a new blend.",

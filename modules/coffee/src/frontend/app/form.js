@@ -23,6 +23,7 @@ import { setRoute, goToExportSettings } from './navigation.js';
 import { isGallery } from './gallery-layout.js';
 import { enhanceEntryForm, showEntryError } from './gallery-form.js';
 import { translateMessage } from '../../backend/core/i18n.js';
+import { mountEquipmentForm } from './equipment-form.js';
 
 export function renderEntryForm(entry = null) {
   const beans = getBeanPresets();
@@ -48,6 +49,7 @@ export function renderEntryForm(entry = null) {
     ${tasteHelpModal()}
   `;
   enhanceEntryForm();
+  mountEquipmentForm(entry);
   wireEntryForm(entry);
 }
 

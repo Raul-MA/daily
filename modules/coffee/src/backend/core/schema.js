@@ -52,7 +52,8 @@ export function normalizeData(value) {
     schemaVersion: value.schemaVersion || SCHEMA_VERSION,
     entries: Array.isArray(value.entries) ? value.entries : [],
     beanPresets: Array.isArray(value.beanPresets) ? value.beanPresets : [],
-    settings: normalizeSettings(value.settings)
+    settings: normalizeSettings(value.settings),
+    ...(Object.hasOwn(value, 'equipmentCatalog') ? { equipmentCatalog: value.equipmentCatalog } : {})
   };
 }
 

@@ -1,4 +1,7 @@
+import equipment from './equipment-es.js';
+
 export default {
+  ...equipment,
   "galleryLog": "Registrar un café",
   "galleryIntro": "Tu café, del grano a la taza.",
   "galleryBeanHint": "Elige granos guardados o añade una mezcla.",
