@@ -1,6 +1,6 @@
 import { globSync, readFileSync } from 'node:fs';
 
-const expected = { general: 85, plants: 32, coffee: 34, games: 46, 'time-budget': 25, piano: 84, reading: 60, whatsapp: 12 };
+const expected = { general: 85, plants: 32, coffee: 42, games: 46, 'time-budget': 25, piano: 84, reading: 60, whatsapp: 12 };
 
 export function discover(module) {
   const browser = ['coffee', 'games', 'time-budget'].includes(module);

@@ -17,17 +17,20 @@ import { showToastKey, showToast, applyTheme, applyLanguage } from './notificati
 import { readToolSettings } from './tools.js';
 import { render } from './navigation.js';
 import { exportAll } from '../../backend/features/importExport.js';
+import { designChoice, wireDesignChoice } from './gallery-layout.js';
 
 export function renderSettings() {
   const settings = getSettings();
   const exportReminder = getExportReminder(settings.lastExportedAt);
   coffee.app.innerHTML = `
     ${pageHeader(tr("pageSettingsTitle"), tr("pageSettingsSubtitle"))}
+    ${designChoice()}
     ${settingsBeans()}
     ${settingsPreferences(settings)}
     ${settingsBackup(exportReminder)}
   `;
   wireSettings();
+  wireDesignChoice();
   coffee.host.querySelector('#settings-form').dataset.expectedSettings = settingsStamp();
   renderBeanList();
 }

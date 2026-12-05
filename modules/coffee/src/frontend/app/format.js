@@ -1,7 +1,9 @@
 import { escapeHtml } from '../components/components.js';
 import { tr, currentLanguage } from './copy.js';
+import { isGallery, galleryHeader } from './gallery-layout.js';
 
 export function pageHeader(title, subtitle) {
+  if (isGallery()) return galleryHeader(title, subtitle);
   return `
     <header class="page-header">
       <div class="specimen-rail"><span>EST</span><span>${new Date().getFullYear()}</span></div>

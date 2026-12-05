@@ -1,0 +1,101 @@
+{
+  "errors": [],
+  "records": [
+    {
+      "name": "log-1440",
+      "width": 1440,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "history-1440",
+      "width": 1440,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "settings-1440",
+      "width": 1440,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "log-390",
+      "width": 390,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "daily-menu-390",
+      "width": 390,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "history-390",
+      "width": 390,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "settings-390",
+      "width": 390,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "log-320",
+      "width": 320,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "history-320",
+      "width": 320,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "settings-320",
+      "width": 320,
+      "overflow": 0,
+      "background": "rgb(255, 255, 255)",
+      "sidebar": "rgb(255, 255, 255)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "log-dark-390",
+      "width": 390,
+      "overflow": 0,
+      "background": "rgb(23, 23, 25)",
+      "sidebar": "rgb(23, 23, 25)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    },
+    {
+      "name": "log-spanish-dark-390",
+      "width": 390,
+      "overflow": 0,
+      "background": "rgb(23, 23, 25)",
+      "sidebar": "rgb(23, 23, 25)",
+      "fonts": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    }
+  ]
+}

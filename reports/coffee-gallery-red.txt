@@ -1,0 +1,187 @@
+[WebServer] (node:18621) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 7 tests using 1 worker
+
+(node:18633) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 modules/coffee/e2e/gallery.spec.js:10:1 › gallery is the default and Classic remains selectable without changing coffee data (9.4s)
+(node:18961) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 modules/coffee/e2e/gallery.spec.js:22:1 › gallery reuses complete drink saves edits calculations and optional details (8.9s)
+(node:19139) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 modules/coffee/e2e/gallery.spec.js:44:1 › gallery adds beans inline preserving the coffee draft and selects the saved bean (8.7s)
+(node:19310) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  4 modules/coffee/e2e/gallery.spec.js:57:1 › gallery bean quota failures preserve the inline draft and do not create a bean (8.7s)
+(node:19485) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  5 modules/coffee/e2e/gallery.spec.js:76:1 › gallery search combines filters and survives detail navigation and language remounts (8.7s)
+(node:19649) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  6 modules/coffee/e2e/gallery.spec.js:97:1 › gallery language changes preserve disclosure state score and unsaved coffee values (8.4s)
+(node:19818) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  7 modules/coffee/e2e/gallery.spec.js:110:1 › gallery works with Daily menus at phone and desktop widths and follows dark mode (8.6s)
+
+
+  1) modules/coffee/e2e/gallery.spec.js:10:1 › gallery is the default and Classic remains selectable without changing coffee data
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('[data-module=coffee]')
+    Expected: "gallery"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for locator('[data-module=coffee]')
+        14 × locator resolved to <section lang="en" data-theme="system" data-module="coffee">…</section>
+           - unexpected value "null"
+
+
+      10 | test('gallery is the default and Classic remains selectable without changing coffee data', async ({ page }) => {
+      11 |   await page.goto('/daily/#/coffee');
+    > 12 |   await expect(page.locator('[data-module=coffee]')).toHaveAttribute('data-design', 'gallery');
+         |                                                      ^
+      13 |   await gallery(page);
+      14 |   const before = await readCoffeeData(page);
+      15 |   await page.getByTestId(testIds.navSettings).click();
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:12:54
+
+    Error Context: test-results/gallery-gallery-is-the-def-3f558-ithout-changing-coffee-data/error-context.md
+
+  2) modules/coffee/e2e/gallery.spec.js:22:1 › gallery reuses complete drink saves edits calculations and optional details
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Log a coffee', exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Log a coffee', exact: true })
+
+
+      22 | test('gallery reuses complete drink saves edits calculations and optional details', async ({ page }) => {
+      23 |   await gallery(page);
+    > 24 |   await expect(page.getByRole('heading', { name: 'Log a coffee', exact: true })).toBeVisible();
+         |                                                                                  ^
+      25 |   await expect(page.locator('#doseG')).toBeVisible();
+      26 |   await expect(page.locator('#colorDescription')).not.toBeVisible();
+      27 |   for (const detail of await page.locator('.gallery-details').all()) await detail.locator('summary').click();
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:24:82
+
+    Error Context: test-results/gallery-gallery-reuses-com-7dc9c-ations-and-optional-details/error-context.md
+
+  3) modules/coffee/e2e/gallery.spec.js:44:1 › gallery adds beans inline preserving the coffee draft and selects the saved bean
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add beans', exact: true })
+
+
+      45 |   await gallery(page);
+      46 |   await page.locator('#doseG').fill('19');
+    > 47 |   await page.getByRole('button', { name: 'Add beans', exact: true }).click();
+         |                                                                      ^
+      48 |   await page.getByLabel('Brand', { exact: true }).fill('New roaster');
+      49 |   await page.getByLabel('Blend', { exact: true }).fill('Morning');
+      50 |   await page.getByRole('button', { name: 'Save beans', exact: true }).click();
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:47:70
+
+    Error Context: test-results/gallery-gallery-adds-beans-19211--and-selects-the-saved-bean/error-context.md
+
+  4) modules/coffee/e2e/gallery.spec.js:57:1 › gallery bean quota failures preserve the inline draft and do not create a bean
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add beans', exact: true })
+
+
+      57 | test('gallery bean quota failures preserve the inline draft and do not create a bean', async ({ page }) => {
+      58 |   await gallery(page);
+    > 59 |   await page.getByRole('button', { name: 'Add beans', exact: true }).click();
+         |                                                                      ^
+      60 |   await page.getByLabel('Brand', { exact: true }).fill('Unsaved');
+      61 |   await page.getByLabel('Blend', { exact: true }).fill('Draft');
+      62 |   const before = await readCoffeeData(page);
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:59:70
+
+    Error Context: test-results/gallery-gallery-bean-quota-b09a6-ft-and-do-not-create-a-bean/error-context.md
+
+  5) modules/coffee/e2e/gallery.spec.js:76:1 › gallery search combines filters and survives detail navigation and language remounts
+
+    TimeoutError: locator.fill: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Search beans or notes')
+
+
+      78 |   await gallery(page, emptyData({ beanPresets: [bean()], entries }));
+      79 |   await page.getByTestId(testIds.navHistory).click();
+    > 80 |   await page.getByLabel('Search beans or notes').fill('brown');
+         |                                                  ^
+      81 |   await expect(page.getByTestId(testIds.entryRow)).toHaveCount(1);
+      82 |   await page.getByTestId(testIds.toggleFilters).click();
+      83 |   await page.locator('#scoreMin').fill('7');
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:80:50
+
+    Error Context: test-results/gallery-gallery-search-com-58a29-ation-and-language-remounts/error-context.md
+
+  6) modules/coffee/e2e/gallery.spec.js:97:1 › gallery language changes preserve disclosure state score and unsaved coffee values
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for locator('.gallery-details').first().locator('summary')
+
+
+       99 |   await page.locator('#doseG').fill('18');
+      100 |   await page.locator('#yieldValue').fill('36');
+    > 101 |   await page.locator('.gallery-details').first().locator('summary').click();
+          |                                                                     ^
+      102 |   await page.locator('#roastDate').fill('2026-12-01');
+      103 |   await page.getByRole('button', { name: 'Español', exact: true }).click();
+      104 |   await expect(page.getByRole('heading', { name: 'Registrar un café', exact: true })).toBeVisible();
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:101:69
+
+    Error Context: test-results/gallery-gallery-language-c-792f9-e-and-unsaved-coffee-values/error-context.md
+
+  7) modules/coffee/e2e/gallery.spec.js:110:1 › gallery works with Daily menus at phone and desktop widths and follows dark mode
+
+    Error: expect(locator).toHaveCSS(expected) failed
+
+    Locator:  locator('[data-module=coffee]')
+    Expected: "rgb(23, 23, 25)"
+    Received: "rgb(5, 5, 5)"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCSS" with timeout 5000ms
+      - waiting for locator('[data-module=coffee]')
+        13 × locator resolved to <section lang="en" data-theme="system" data-module="coffee">…</section>
+           - unexpected value "rgb(5, 5, 5)"
+
+
+      121 |   }
+      122 |   await page.emulateMedia({ colorScheme: 'dark' });
+    > 123 |   await expect(page.locator('[data-module=coffee]')).toHaveCSS('background-color', 'rgb(23, 23, 25)');
+          |                                                      ^
+      124 |   expect(await readCoffeeData(page)).toEqual(before);
+      125 | });
+      126 |
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:123:54
+
+    Error Context: test-results/gallery-gallery-works-with-f762f-idths-and-follows-dark-mode/error-context.md
+
+  7 failed
+    modules/coffee/e2e/gallery.spec.js:10:1 › gallery is the default and Classic remains selectable without changing coffee data
+    modules/coffee/e2e/gallery.spec.js:22:1 › gallery reuses complete drink saves edits calculations and optional details
+    modules/coffee/e2e/gallery.spec.js:44:1 › gallery adds beans inline preserving the coffee draft and selects the saved bean
+    modules/coffee/e2e/gallery.spec.js:57:1 › gallery bean quota failures preserve the inline draft and do not create a bean
+    modules/coffee/e2e/gallery.spec.js:76:1 › gallery search combines filters and survives detail navigation and language remounts
+    modules/coffee/e2e/gallery.spec.js:97:1 › gallery language changes preserve disclosure state score and unsaved coffee values
+    modules/coffee/e2e/gallery.spec.js:110:1 › gallery works with Daily menus at phone and desktop widths and follows dark mode

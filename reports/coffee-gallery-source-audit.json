@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "path": "modules/coffee/e2e/backup.spec.js",
+      "originalAssertions": 17,
+      "currentAssertions": 17,
+      "assertionsUnchanged": true,
+      "originalCases": 2,
+      "currentCases": 2
+    },
+    {
+      "path": "modules/coffee/e2e/entry-fixture.js",
+      "originalAssertions": 0,
+      "currentAssertions": 0,
+      "assertionsUnchanged": true,
+      "originalCases": 0,
+      "currentCases": 0
+    },
+    {
+      "path": "modules/coffee/e2e/final-audit.spec.js",
+      "originalAssertions": 25,
+      "currentAssertions": 25,
+      "assertionsUnchanged": true,
+      "originalCases": 6,
+      "currentCases": 6
+    },
+    {
+      "path": "modules/coffee/e2e/helpers.js",
+      "originalAssertions": 4,
+      "currentAssertions": 4,
+      "assertionsUnchanged": true,
+      "originalCases": 0,
+      "currentCases": 0
+    },
+    {
+      "path": "modules/coffee/e2e/history-detail.spec.js",
+      "originalAssertions": 40,
+      "currentAssertions": 40,
+      "assertionsUnchanged": true,
+      "originalCases": 4,
+      "currentCases": 4
+    },
+    {
+      "path": "modules/coffee/e2e/insights.spec.js",
+      "originalAssertions": 8,
+      "currentAssertions": 8,
+      "assertionsUnchanged": true,
+      "originalCases": 1,
+      "currentCases": 1
+    },
+    {
+      "path": "modules/coffee/e2e/new-shot.spec.js",
+      "originalAssertions": 39,
+      "currentAssertions": 39,
+      "assertionsUnchanged": true,
+      "originalCases": 7,
+      "currentCases": 7
+    },
+    {
+      "path": "modules/coffee/e2e/offline.spec.js",
+      "originalAssertions": 11,
+      "currentAssertions": 11,
+      "assertionsUnchanged": true,
+      "originalCases": 1,
+      "currentCases": 1
+    },
+    {
+      "path": "modules/coffee/e2e/settings-data.spec.js",
+      "originalAssertions": 40,
+      "currentAssertions": 40,
+      "assertionsUnchanged": true,
+      "originalCases": 7,
+      "currentCases": 7
+    },
+    {
+      "path": "modules/coffee/e2e/shared.spec.js",
+      "originalAssertions": 27,
+      "currentAssertions": 27,
+      "assertionsUnchanged": true,
+      "originalCases": 6,
+      "currentCases": 6
+    },
+    {
+      "path": "modules/coffee/e2e/testIds.js",
+      "originalAssertions": 0,
+      "currentAssertions": 0,
+      "assertionsUnchanged": true,
+      "originalCases": 0,
+      "currentCases": 0
+    }
+  ],
+  "allAssertionsPreserved": true,
+  "allOriginalCaseCountsPreserved": true
+}

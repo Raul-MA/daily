@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "scope": "Local Coffee Gallery redesign and Daily integration",
+  "coffee": {
+    "unit": 20,
+    "browser": 42,
+    "report": "coffee-gallery-coffee-verified.txt"
+  },
+  "general": {
+    "unit": 85,
+    "browser": 43,
+    "report": "coffee-gallery-general-verified.txt",
+    "routeWidthChecks": 372
+  },
+  "syntaxFiles": 882,
+  "buildAssets": 745,
+  "applicationLint": "passed with unchanged strict policy",
+  "repositoryLint": {
+    "status": "failed",
+    "errors": 3732,
+    "report": "coffee-gallery-repository-lint-final.json"
+  },
+  "visual": {
+    "screenshots": 12,
+    "pageErrors": [],
+    "overflowCount": 0
+  },
+  "existingTests": {
+    "cases": 34,
+    "assertionSites": 211,
+    "assertionsPreserved": true
+  },
+  "detector": {
+    "target": "modules/coffee/src/frontend/app",
+    "findings": 0,
+    "limitation": "Static template scan; not an accessibility certification"
+  },
+  "nextStep": "User review in the local preview; release-wide and physical iPhone acceptance remain deferred."
+}

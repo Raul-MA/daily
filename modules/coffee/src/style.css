@@ -1,4 +1,4 @@
-
+@import url('./gallery.css');
 [data-module="coffee"] {
   color-scheme: light dark;
   --color-paper: #f0efea;
