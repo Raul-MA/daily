@@ -1,0 +1,119 @@
+{
+  "command": "npm run lint -- --format json",
+  "exitCode": 1,
+  "errors": 3732,
+  "files": [
+    {
+      "path": ".agents/skills/impeccable/scripts/live-browser-dom.js",
+      "errors": 51,
+      "rules": {
+        "local/no-comments": 47,
+        "max-lines-per-function": 1,
+        "complexity": 2,
+        "no-empty": 1
+      }
+    },
+    {
+      "path": ".agents/skills/impeccable/scripts/live-browser-ignores.js",
+      "errors": 49,
+      "rules": {
+        "local/no-comments": 45,
+        "complexity": 3,
+        "max-depth": 1
+      }
+    },
+    {
+      "path": ".agents/skills/impeccable/scripts/live-browser-session.js",
+      "errors": 19,
+      "rules": {
+        "local/no-comments": 17,
+        "complexity": 1,
+        "max-lines-per-function": 1
+      }
+    },
+    {
+      "path": ".agents/skills/impeccable/scripts/live-browser.js",
+      "errors": 1693,
+      "rules": {
+        "local/no-comments": 1424,
+        "complexity": 154,
+        "no-empty": 16,
+        "no-unused-vars": 15,
+        "max-lines": 1,
+        "prefer-const": 3,
+        "max-lines-per-function": 33,
+        "max-depth": 21,
+        "no-nested-ternary": 16,
+        "no-param-reassign": 8,
+        "max-params": 2
+      }
+    },
+    {
+      "path": ".agents/skills/impeccable/scripts/modern-screenshot.umd.js",
+      "errors": 54,
+      "rules": {
+        "no-nested-ternary": 15,
+        "eqeqeq": 12,
+        "no-param-reassign": 9,
+        "complexity": 16,
+        "max-params": 2
+      }
+    },
+    {
+      "path": ".codex/skills/impeccable/scripts/live-browser-dom.js",
+      "errors": 51,
+      "rules": {
+        "local/no-comments": 47,
+        "max-lines-per-function": 1,
+        "complexity": 2,
+        "no-empty": 1
+      }
+    },
+    {
+      "path": ".codex/skills/impeccable/scripts/live-browser-ignores.js",
+      "errors": 49,
+      "rules": {
+        "local/no-comments": 45,
+        "complexity": 3,
+        "max-depth": 1
+      }
+    },
+    {
+      "path": ".codex/skills/impeccable/scripts/live-browser-session.js",
+      "errors": 19,
+      "rules": {
+        "local/no-comments": 17,
+        "complexity": 1,
+        "max-lines-per-function": 1
+      }
+    },
+    {
+      "path": ".codex/skills/impeccable/scripts/live-browser.js",
+      "errors": 1693,
+      "rules": {
+        "local/no-comments": 1424,
+        "complexity": 154,
+        "no-empty": 16,
+        "no-unused-vars": 15,
+        "max-lines": 1,
+        "prefer-const": 3,
+        "max-lines-per-function": 33,
+        "max-depth": 21,
+        "no-nested-ternary": 16,
+        "no-param-reassign": 8,
+        "max-params": 2
+      }
+    },
+    {
+      "path": ".codex/skills/impeccable/scripts/modern-screenshot.umd.js",
+      "errors": 54,
+      "rules": {
+        "no-nested-ternary": 15,
+        "eqeqeq": 12,
+        "no-param-reassign": 9,
+        "complexity": 16,
+        "max-params": 2
+      }
+    }
+  ]
+}

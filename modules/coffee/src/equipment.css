@@ -1,0 +1,22 @@
+[data-module="coffee"] .equipment-log { border-bottom: 1px solid var(--color-rule); padding-block: 16px; min-width: 0; }
+[data-module="coffee"] .equipment-log > summary, [data-module="coffee"] .equipment-inventory > summary { min-height: 44px; padding-block: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
+[data-module="coffee"] .equipment-log > summary > span { margin-left: 16px; font-size: 13px; font-weight: 400; color: var(--color-muted); }
+[data-module="coffee"] .equipment-log > p, [data-module="coffee"] .equipment-manager > p { color: var(--color-muted); font-size: 13px; line-height: 1.6; }
+[data-module="coffee"] .equipment-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding-block: 12px; }
+[data-module="coffee"] .equipment-field, [data-module="coffee"] .equipment-manager label { display: grid; gap: 8px; min-width: 0; color: var(--color-muted); font-size: 13px; }
+[data-module="coffee"] .equipment-manager { min-width: 0; }
+[data-module="coffee"] .equipment-manager .equipment-add, [data-module="coffee"] .equipment-manager .equipment-editor { display: flex; align-items: end; flex-wrap: wrap; gap: 12px; padding-block: 16px; border-top: 1px solid var(--color-rule); }
+[data-module="coffee"] .equipment-manager .equipment-add > label, [data-module="coffee"] .equipment-manager .equipment-editor > label { flex: 1 1 160px; }
+[data-module="coffee"] .equipment-defaults { margin-bottom: 24px; }
+[data-module="coffee"] .equipment-defaults > button { margin-top: 12px; }
+[data-module="coffee"] .equipment-category-editor { padding-block: 16px; border-bottom: 1px solid var(--color-rule); }
+[data-module="coffee"] .equipment-category-editor .equipment-editor:first-child { border-top: 0; }
+[data-module="coffee"] .equipment-log :is(input, select), [data-module="coffee"] .equipment-manager :is(input, select) { font-size: 16px; }
+[data-module="coffee"] .equipment-log select, [data-module="coffee"] .equipment-manager :is(input, select) { color: var(--color-ink); }
+[data-module="coffee"] .equipment-log[open] { padding-bottom: 24px; }
+@media (max-width: 760px) {
+  [data-module="coffee"] .equipment-fields { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 380px) {
+  [data-module="coffee"] .equipment-log > summary > span { display: block; margin-left: 20px; }
+}

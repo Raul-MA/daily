@@ -1,0 +1,39 @@
+✔ coffee entries preserve numeric ratios roast age and Unicode through a storage reload (8.407756ms)
+✔ drink type changes calculate composition and clear irrelevant water and milk fields (2.037361ms)
+✔ partial drink edits preserve identity while explicit skipped tastes and false tools remain explicit (2.379139ms)
+✔ beans referenced by drinks cannot be deleted while unused beans can be removed (2.247894ms)
+✔ coffee filters and insights retain scored and unscored drink semantics (5.532793ms)
+✔ legacy coffee merge imports retain tool setup and combine explicitly provided tool settings (3.327828ms)
+✔ legacy replacement resets setup and normalizes absent drink composition fields (3.76284ms)
+✔ unsupported coffee backups and invalid bean input leave existing records unchanged (4.7236ms)
+✔ legacy equipment defaults project without writes and preserve original record values (4.111922ms)
+✔ catalog supports user categories items and defaults without changing earlier coffees (9.418952ms)
+✔ changing a default fills legacy entries from the frozen old setup only once (2.830942ms)
+✔ per-coffee overrides and explicit none do not change defaults or refill later (4.318809ms)
+✔ renaming and archiving equipment preserves saved snapshots and clears archived defaults (4.602364ms)
+✔ equipment catalog rejects unknown categories duplicate names and invalid defaults atomically (1.496071ms)
+✔ equipment quota failures retain catalog historical values and emit no success (2.913218ms)
+✔ equipment exports and replace imports preserve custom defaults archived items and snapshots (3.985155ms)
+✔ legacy merge imports retain the editable catalog and current default without rewriting old defaults (3.963084ms)
+✔ malformed or dangling equipment snapshots and future catalog versions fail without replacement (4.754169ms)
+✔ equipment prep selectors and explicit legacy usage flags stay consistent on create and edit (4.025009ms)
+✔ coffee dictionaries cover shared errors and preserve user text in either language (1.579407ms)
+✔ coffee reads create no records and saves preserve unrelated shared modules (1.567875ms)
+✔ explicit coffee language changes commit with global language atomically (1.137743ms)
+✔ coffee imports preserve shared language and validate merged bean references (4.204114ms)
+✔ coffee duplicate ids broken references and future versions fail without mutation (2.373838ms)
+✔ coffee quota failures retain the previous drink and emit no successful change (2.403585ms)
+✔ coffee rejects a future module payload without silently replacing it (0.592836ms)
+✔ coffee import previews are read-only and cancel leaves the current root intact (0.835118ms)
+✔ coffee import confirmation rejects stale previews and retains recovery on replacement (1.54926ms)
+✔ coffee malformed nested records and invalid settings fail before any shared write (6.902866ms)
+✔ coffee first tools setup saves its starter bean and settings in one root commit (2.603408ms)
+✔ coffee first tools setup quota failure leaves no starter bean or configured flag (0.934403ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.41018

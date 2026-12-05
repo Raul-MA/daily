@@ -1,0 +1,18 @@
+✔ legacy equipment defaults project without writes and preserve original record values (5.274179ms)
+✔ catalog supports user categories items and defaults without changing earlier coffees (9.479466ms)
+✔ changing a default fills legacy entries from the frozen old setup only once (4.433632ms)
+✔ per-coffee overrides and explicit none do not change defaults or refill later (5.452032ms)
+✔ renaming and archiving equipment preserves saved snapshots and clears archived defaults (8.499387ms)
+✔ equipment catalog rejects unknown categories duplicate names and invalid defaults atomically (2.467563ms)
+✔ equipment quota failures retain catalog historical values and emit no success (1.814545ms)
+✔ equipment exports and replace imports preserve custom defaults archived items and snapshots (6.77407ms)
+✔ legacy merge imports retain the editable catalog and current default without rewriting old defaults (3.492956ms)
+✔ malformed or dangling equipment snapshots and future catalog versions fail without replacement (2.870135ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.108046

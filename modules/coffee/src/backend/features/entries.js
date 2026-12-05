@@ -1,6 +1,7 @@
 import { readData, writeData } from '../core/storage.js';
 import { validateEntry } from '../core/validation.js';
 import { normalizeEntry } from './normalize-entry.js';
+import { applyEntryEquipment } from './equipment-model.js';
 
 export function getEntries() {
   return readData().entries.sort((a, b) => new Date(b.meta.brewedAt) - new Date(a.meta.brewedAt));
@@ -13,6 +14,7 @@ export function getEntry(id) {
 export function createEntry(input) {
   const data = readData();
   const entry = normalizeEntry(input);
+  if (data.equipmentCatalog) applyEntryEquipment(entry, input, undefined, data.equipmentCatalog);
   const errors = validateEntry(entry);
   if (errors.length) throw new Error(errors.join(" "));
 
@@ -27,6 +29,7 @@ export function updateEntry(id, patch) {
   if (index === -1) throw new Error("Entry not found.");
 
   const entry = normalizeEntry(patch, data.entries[index]);
+  if (data.equipmentCatalog) applyEntryEquipment(entry, patch, data.entries[index], data.equipmentCatalog);
   const errors = validateEntry(entry);
   if (errors.length) throw new Error(errors.join(" "));
 

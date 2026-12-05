@@ -1,0 +1,130 @@
+✖ legacy equipment defaults project without writes and preserve original record values (5.352867ms)
+✖ catalog supports user categories items and defaults without changing earlier coffees (0.714804ms)
+✖ changing a default fills legacy entries from the frozen old setup only once (0.722057ms)
+✖ per-coffee overrides and explicit none do not change defaults or refill later (2.951897ms)
+✖ renaming and archiving equipment preserves saved snapshots and clears archived defaults (7.574139ms)
+✖ equipment catalog rejects unknown categories duplicate names and invalid defaults atomically (2.054744ms)
+✖ equipment quota failures retain catalog historical values and emit no success (0.843344ms)
+✖ equipment exports and replace imports preserve custom defaults archived items and snapshots (0.607513ms)
+✖ legacy merge imports retain the editable catalog and current default without rewriting old defaults (0.615788ms)
+✖ malformed or dangling equipment snapshots and future catalog versions fail without replacement (0.655022ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 0
+ℹ fail 10
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 57.343171
+
+✖ failing tests:
+
+test at modules/coffee/test/equipment.test.mjs:10:1
+✖ legacy equipment defaults project without writes and preserve original record values (5.352867ms)
+  TypeError: Cannot read properties of undefined (reading 'machine')
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:14:42)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at modules/coffee/test/equipment.test.mjs:25:1
+✖ catalog supports user categories items and defaults without changing earlier coffees (0.714804ms)
+  Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentCategory
+      at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:27:24)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at modules/coffee/test/equipment.test.mjs:36:1
+✖ changing a default fills legacy entries from the frozen old setup only once (0.722057ms)
+  Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem
+      at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:38:20)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at modules/coffee/test/equipment.test.mjs:47:1
+✖ per-coffee overrides and explicit none do not change defaults or refill later (2.951897ms)
+  Error: Unimplemented coffee: backend/features/equipment.js:getEquipmentCatalog
+      at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:49:22)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at modules/coffee/test/equipment.test.mjs:60:1
+✖ renaming and archiving equipment preserves saved snapshots and clears archived defaults (7.574139ms)
+  TypeError: Cannot read properties of undefined (reading 'tamper')
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:63:30)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at modules/coffee/test/equipment.test.mjs:70:1
+✖ equipment catalog rejects unknown categories duplicate names and invalid defaults atomically (2.054744ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /category/i. Input:
+
+  'Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem'
+
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:73:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem
+        at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+        at file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:73:27
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:73:10)
+        at async Test.run (node:internal/test_runner/test:1125:7)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:787:7),
+    expected: /category/i,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at modules/coffee/test/equipment.test.mjs:79:1
+✖ equipment quota failures retain catalog historical values and emit no success (0.843344ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /QuotaExceeded/. Input:
+
+  'Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem'
+
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:85:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem
+        at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+        at file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:85:27
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:85:10)
+        at async Test.run (node:internal/test_runner/test:1125:7)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:787:7),
+    expected: /QuotaExceeded/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at modules/coffee/test/equipment.test.mjs:90:1
+✖ equipment exports and replace imports preserve custom defaults archived items and snapshots (0.607513ms)
+  Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem
+      at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:92:20)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at modules/coffee/test/equipment.test.mjs:102:1
+✖ legacy merge imports retain the editable catalog and current default without rewriting old defaults (0.615788ms)
+  Error: Unimplemented coffee: backend/features/equipment.js:addEquipmentItem
+      at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:104:20)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at modules/coffee/test/equipment.test.mjs:114:1
+✖ malformed or dangling equipment snapshots and future catalog versions fail without replacement (0.655022ms)
+  Error: Unimplemented coffee: backend/features/equipment.js:getEquipmentCatalog
+      at Proxy.fail (file:///workspaces/daily/tests/support/load-module.mjs:17:30)
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:116:7)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)

@@ -1,6 +1,8 @@
 import { normalizeData } from "../core/schema.js";
 import { readData, replaceData, writeData } from "../core/storage.js";
 import { validateBackup } from "../core/validation.js";
+import { mergeEquipmentCatalog, upgradeEquipment } from './equipment-model.js';
+import { equipmentErrors } from './equipment-validation.js';
 
 function numberOrNull(value) {
   if (value === "" || value === undefined || value === null) return null;
@@ -64,9 +66,10 @@ export function prepareImport(incoming, { mode = 'merge', current = readData() }
   assertUniqueIds(incoming);
 
   const normalized = normalizeImportedData(incoming);
+  assertEquipment(normalized);
 
   if (mode === "replace") {
-    return normalized;
+    return checkedEquipment(normalized);
   }
 
   const entries = new Map(current.entries.map((entry) => [entry.id, entry]));
@@ -79,10 +82,25 @@ export function prepareImport(incoming, { mode = 'merge', current = readData() }
     ...current,
     entries: [...entries.values()],
     beanPresets: [...beans.values()],
-    settings: mergeSettings(incoming, current, normalized)
+    settings: mergeSettings(incoming, current, normalized),
+    equipmentCatalog: mergeEquipmentCatalog(current.equipmentCatalog, normalized.equipmentCatalog)
   };
 
-  return merged;
+  return checkedEquipment(merged);
+}
+
+function assertEquipment(data) {
+  if (!hasOwn(data, 'equipmentCatalog')) return;
+  const errors = equipmentErrors(data);
+  if (errors.length) throw new Error(errors.join(' '));
+}
+
+function checkedEquipment(data) {
+  const existing = data.equipmentCatalog;
+  if (!existing) return data;
+  const errors = equipmentErrors(data);
+  if (errors.length) throw new Error(errors.join(' '));
+  return upgradeEquipment(data);
 }
 
 function assertUniqueIds(incoming) {

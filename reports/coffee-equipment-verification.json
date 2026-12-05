@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-05",
+  "branch": "feat/coffee-equipment",
+  "coffee": {
+    "unit": 32,
+    "browser": 47,
+    "report": "coffee-equipment-coffee-final.txt"
+  },
+  "general": {
+    "unit": 85,
+    "browser": 43,
+    "routeWidthChecks": 372,
+    "report": "coffee-equipment-general.txt"
+  },
+  "originalBrowserCasesPreserved": 42,
+  "newUnitCases": 12,
+  "newBrowserCases": 5,
+  "applicationLint": "passed",
+  "syntaxFiles": 895,
+  "compatibility": "Read-only frozen-default projection, persisted on the next explicit atomic save with recovery",
+  "originalSetup": {
+    "machine": "Gaggia Classic",
+    "grinder": "DF54 (retained existing app assumption)",
+    "portafilter": "Regular Gaggia",
+    "basket": "Gaggia Classic basket",
+    "tamper": "Gaggia tamper"
+  },
+  "alternative": "Bottomless portafilter",
+  "visual": {
+    "captures": 12,
+    "errors": [],
+    "overflows": 0
+  },
+  "detector": {
+    "findings": 0,
+    "limitation": "Static source scan, not a browser accessibility certification"
+  },
+  "release": "Local feature only; full all-module/device gate deferred. Workspace lint retains the known untracked skill-tooling errors.",
+  "finalEquipmentBrowserCases": 5,
+  "finalEquipmentBrowserReport": "coffee-equipment-final-focused.txt",
+  "buildAssets": 756,
+  "buildReport": "coffee-equipment-build.txt",
+  "preview": "http://127.0.0.1:5173/daily/#/coffee/settings"
+}

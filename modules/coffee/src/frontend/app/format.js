@@ -1,7 +1,9 @@
 import { escapeHtml } from '../components/components.js';
 import { tr, currentLanguage } from './copy.js';
+import { isGallery, galleryHeader } from './gallery-layout.js';
 
 export function pageHeader(title, subtitle) {
+  if (isGallery()) return galleryHeader(title, subtitle);
   return `
     <header class="page-header">
       <div class="specimen-rail"><span>EST</span><span>${new Date().getFullYear()}</span></div>
@@ -79,6 +81,11 @@ export function emptyState(title, body) {
 
 export function formatRatio(ratio) {
   return ratio ? `1:${ratio}` : "-";
+}
+
+export function grinderLabel(entry) {
+  if (!entry.equipment || !Object.hasOwn(entry.equipment, 'grinder')) return 'DF54';
+  return entry.equipment.grinder?.itemName ?? tr('eqGrind');
 }
 
 export function formatCompositionRatio(ratio) {

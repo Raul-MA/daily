@@ -3,14 +3,17 @@ import { getBeanPresets } from '../../backend/features/beans.js';
 import { getSettings, updateSettings } from '../../backend/features/settings.js';
 import { tr, drinkTypeOptions } from './copy.js';
 import { coffee } from './context.js';
-import { pageHeader, emptyState, formatDate, formatGramValue, formatRatio, formatValueWithUnit, formatSecondsValue } from './format.js';
+import { pageHeader, emptyState, formatDate, formatGramValue, formatRatio, formatValueWithUnit, formatSecondsValue, grinderLabel } from './format.js';
 import { testIds } from './testIds.js';
 import { escapeHtml, selectInput, numberInput, textInput } from '../components/components.js';
 import { sortEntries, filterEntries } from '../../backend/features/entries.js';
 import { setRoute } from './navigation.js';
 import { formatDrinkType } from './composition.js';
+import { isGallery } from './gallery-layout.js';
+import { enhanceHistory, searchHistory, galleryEntryRow, historyRows } from './gallery-history.js';
 
 export function renderHistory() {
+  if (isGallery()) coffee.ui.historyOpen = coffee.galleryHistoryOpen ?? false;
   const beans = getBeanPresets();
   const settings = getSettings();
   const beanOptions = [{ value: "", label: tr("optionAllBeans") }, ...beans.map((bean) => ({ value: bean.id, label: `${bean.brand} / ${bean.blend}` }))];
@@ -38,11 +41,13 @@ export function renderHistory() {
     <div id="entry-list" class="entry-list" data-testid="${testIds.entryList}"></div>
   `;
 
+  enhanceHistory();
   const form = coffee.host.querySelector("#filters");
   const toggleButton = coffee.host.querySelector("#toggle-filters");
   toggleButton.addEventListener("click", () => {
     form.hidden = !form.hidden;
     coffee.ui.historyOpen = !form.hidden;
+    if (isGallery()) coffee.galleryHistoryOpen = !form.hidden;
     toggleButton.setAttribute("aria-expanded", String(!form.hidden));
   });
   coffee.host.querySelectorAll("[data-history-view]").forEach((button) => {
@@ -81,6 +86,14 @@ export function getHistoryFilterStatus(data) {
 export function drawEntryList(entries, view = "compact") {
   const beanMap = new Map(getBeanPresets().map((bean) => [bean.id, bean]));
   const list = coffee.host.querySelector("#entry-list");
+  if (isGallery()) {
+    const row = view === 'detailed' ? detailedEntryRow : galleryEntryRow;
+    list.innerHTML = entries.length ? historyRows(entries, beanMap, row) : emptyState(tr('emptyNoDrinksMatch'), tr('emptyLoosenFilters'));
+    coffee.host.querySelector('#history-count').textContent = tr('galleryCount', { count: entries.length });
+    coffee.host.querySelector('#history-clear').hidden = !coffee.host.querySelector('#history-search').value && getHistoryFilterStatus(new FormData(coffee.host.querySelector('#filters'))) !== tr('optionFiltered');
+    list.querySelectorAll('[data-entry]').forEach(button => button.addEventListener('click', () => setRoute('detail', button.dataset.entry)));
+    return;
+  }
   list.innerHTML = entries.length ? entries.map((entry) => {
     const bean = beanMap.get(entry.meta.beanPresetId);
     return view === "detailed" ? detailedEntryRow(entry, bean) : compactEntryRow(entry, bean);
@@ -98,7 +111,7 @@ export function detailedEntryRow(entry, bean) {
       </span>
       <span><em>${escapeHtml(tr("labelDrink"))}</em><strong>${escapeHtml(formatDrinkType(entry.brew.drinkType))}</strong></span>
       <span><em>${escapeHtml(tr("labelDose"))}</em><strong>${formatGramValue(entry.grind.doseG)}</strong></span>
-      <span><em>DF54</em><strong>${escapeHtml(entry.grind.grindSetting ?? "-")}</strong></span>
+      <span><em>${escapeHtml(grinderLabel(entry))}</em><strong>${escapeHtml(entry.grind.grindSetting ?? "-")}</strong></span>
       <span><em>${escapeHtml(tr("labelRatio"))}</em><strong>${formatRatio(entry.brew.ratio)}</strong></span>
       <span><em>${escapeHtml(tr("labelScore"))}</em><strong>${escapeHtml(entry.taste.overallScore ?? "-")}</strong></span>
     </button>
@@ -115,7 +128,7 @@ export function compactEntryRow(entry, bean) {
       <span class="compact-entry-metrics">
         ${compactMetric(tr("labelDrink"), formatDrinkType(entry.brew.drinkType))}
         ${compactMetric(tr("labelDose"), formatGramValue(entry.grind.doseG))}
-        ${compactMetric("DF54", entry.grind.grindSetting ?? "-")}
+        ${compactMetric(grinderLabel(entry), entry.grind.grindSetting ?? "-")}
         ${compactMetric(tr("labelYield"), formatValueWithUnit(entry.brew.yieldValue, entry.brew.yieldUnit))}
         ${compactMetric(tr("labelRatio"), formatRatio(entry.brew.ratio))}
         ${compactMetric(tr("labelTime"), formatSecondsValue(entry.brew.shotTimeSeconds))}
@@ -133,10 +146,14 @@ export function refreshHistory() {
   const form = coffee.host.querySelector('#filters');
   if (!form) return;
   const data = new FormData(form);
+  if (isGallery()) {
+    data.set('search', coffee.host.querySelector('#history-search').value);
+    data.set('sortBy', coffee.host.querySelector('#sortBy').value);
+  }
   const entries = sortEntries(filterEntries({
     beanPresetId: data.get('filterBean'), drinkType: data.get('filterDrinkType'),
     scoreMin: data.get('scoreMin'), startDate: data.get('startDate'), endDate: data.get('endDate'),
   }), data.get('sortBy'));
   coffee.host.querySelector('#filter-status').textContent = getHistoryFilterStatus(data);
-  drawEntryList(entries, getSettings().historyListView);
+  drawEntryList(searchHistory(entries, data), getSettings().historyListView);
 }

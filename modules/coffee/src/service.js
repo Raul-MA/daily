@@ -3,12 +3,13 @@ import { bindCoffeeStorage } from './backend/core/storage.js';
 import { createEmptyData } from './backend/core/schema.js';
 import { validateCoffee, validateCoffeeRecords } from './validation.js';
 import { coffeeImports } from './imports.js';
+import { upgradeEquipment } from './backend/features/equipment-model.js';
 
 export function connectCoffee(state) {
   const options = { id: 'coffee', version: 1, initial: createEmptyData, validate: validateCoffee };
   const store = createModuleStore(state, options);
   function read() {
-    const data = store.read();
+    const data = upgradeEquipment(store.read());
     return { ...data, settings: { ...data.settings, language: state.read().value.preferences.language } };
   }
   function save(data, language) {

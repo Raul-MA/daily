@@ -98,6 +98,10 @@ test("shows the backup reminder on New and routes it to settings export", async 
     await expect(page.getByRole("heading", { name: "Settings" })).toBeVisible();
     await expect(page.getByTestId(testIds.exportData)).toBeFocused();
 });
+test.beforeEach(async ({ page }) => {
+    if (!process.env.DAILY_BASELINE_URL) await page.addInitScript(() => localStorage.setItem('daily:coffee-design', 'classic'));
+});
+
 test("asks for tools once and hides unavailable prep controls", async ({ page }) => {
     const { distributorUsed, puckScreenUsed, tampDeviation, wdtTool, wdtUsed } = appLocators(page);
     await page.goto(appURL("coffee"));

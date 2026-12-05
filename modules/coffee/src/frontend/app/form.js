@@ -3,7 +3,7 @@ import { checkEntry } from './conflicts.js';
 import { getBeanPresets } from '../../backend/features/beans.js';
 import { getSettings } from '../../backend/features/settings.js';
 import { getExportReminder } from './settings.js';
-import { tasteOptions, tr } from './copy.js';
+import { tasteOptions, tr, currentLanguage } from './copy.js';
 import { coffee } from './context.js';
 import { testIds } from './testIds.js';
 import { escapeHtml, iconButton, icons } from '../components/components.js';
@@ -20,6 +20,10 @@ import { readEntryForm } from './input.js';
 import { updateEntry, createEntry } from '../../backend/features/entries.js';
 import { showToastKey, showToast } from './notifications.js';
 import { setRoute, goToExportSettings } from './navigation.js';
+import { isGallery } from './gallery-layout.js';
+import { enhanceEntryForm, showEntryError } from './gallery-form.js';
+import { translateMessage } from '../../backend/core/i18n.js';
+import { mountEquipmentForm } from './equipment-form.js';
 
 export function renderEntryForm(entry = null) {
   const beans = getBeanPresets();
@@ -44,6 +48,8 @@ export function renderEntryForm(entry = null) {
     </form>
     ${tasteHelpModal()}
   `;
+  enhanceEntryForm();
+  mountEquipmentForm(entry);
   wireEntryForm(entry);
 }
 
@@ -93,6 +99,7 @@ export function wireEntryForm(entry) {
       setRoute("detail", saved.id);
     } catch (error) {
       showToast(error.message);
+      showEntryError(translateMessage(currentLanguage(), error.message));
     }
   });
 
@@ -100,7 +107,7 @@ export function wireEntryForm(entry) {
   listen("#new-export-reminder", "click", goToExportSettings);
   listen("#beanSearch", "change", syncBeanPicker);
   listen("#clear-bean", "click", clearBeanPicker);
-  listen("#manage-beans", "click", () => setRoute("settings"));
+  if (!isGallery()) listen("#manage-beans", "click", () => setRoute("settings"));
   listen("#drinkType", "change", updateCompositionFields);
   coffee.host.querySelectorAll("[data-taste-help]").forEach((button) => {
     button.addEventListener("click", () => openTasteHelp(button.dataset.tasteHelp, button));

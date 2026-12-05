@@ -113,21 +113,26 @@ export function entry(overrides = {}) {
         taste: { ...base.taste, ...overrides.taste }
     };
 }
-export async function seedStorage(page, data) {
-    await page.evaluate(async ({ key, value }) => {
+export async function seedStorage(page, data, design = 'classic') {
+    await page.evaluate(async ({ key, value, design }) => {
         if (key === 'coffee-tracker:v1') return localStorage.setItem(key, JSON.stringify(value));
+        if (!localStorage.getItem('daily:coffee-design')) localStorage.setItem('daily:coffee-design', design);
         const { initialDailyDocument } = await import('/daily/packages/data/src/daily-document.js');
         const { normalizeData } = await import('/daily/modules/coffee/src/backend/core/schema.js');
+        const { upgradeEquipment } = await import('/daily/modules/coffee/src/backend/features/equipment-model.js');
         const root = JSON.parse(localStorage.getItem(key)) || initialDailyDocument('en');
-        const coffee = normalizeData(value);
+        const coffee = upgradeEquipment(normalizeData(value));
         root.preferences.language = coffee.settings.language;
         root.modules.coffee = { version: 1, data: coffee };
         localStorage.setItem(key, JSON.stringify(root));
-    }, { key: STORAGE_KEY, value: data });
+    }, { key: STORAGE_KEY, value: data, design });
 }
-export async function gotoApp(page, data = emptyData({ beanPresets: [bean()] })) {
+export async function gotoApp(page, data = emptyData({ beanPresets: [bean()] }), design = 'classic') {
+    if (!process.env.DAILY_BASELINE_URL) await page.addInitScript(value => {
+        if (!localStorage.getItem('daily:coffee-design')) localStorage.setItem('daily:coffee-design', value);
+    }, design);
     await page.goto(appURL("coffee"));
-    await seedStorage(page, data);
+    await seedStorage(page, data, design);
     await page.reload();
 }
 export async function expectToast(page, text) {

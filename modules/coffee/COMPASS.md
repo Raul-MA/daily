@@ -5,6 +5,8 @@
 - [Root rules](../../AGENTS.md).
 - [Migration inventory](../../reports/migration-test-inventory.md).
 - [Storage and workflows](docs/behavior.md): shared language, legacy import rules, preview/recovery, drafts and routes.
+- [Gallery design](DESIGN.md): logging-first layout, Daily shell integration, compact history and Classic appearance flag.
+- [Equipment catalog](docs/equipment.md): editable categories/items, defaults, immutable coffee snapshots and read-only legacy compatibility fill.
 
 ## Commands
 
@@ -14,6 +16,7 @@
 
 - `src/service.js`, `src/imports.js`, `src/validation.js`: shared document and import boundary.
 - `src/backend/features/`: retained domain API; `src/frontend/app/`: scoped original screens; `src/view.js`: shell mount.
+- `src/gallery.css`, `src/frontend/app/gallery-*.js`: layout, inline beans and search; reuse existing domain/save logic.
 - `test/` and `e2e/`: source characterization, service/localization contracts and mounted workflows; the migration inventory owns assertion provenance.
 
 ## Non-Obvious Patterns

@@ -1,0 +1,48 @@
+[WebServer] (node:27666) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 7 tests using 1 worker
+
+(node:27714) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 modules/coffee/e2e/gallery.spec.js:10:1 › gallery is the default and Classic remains selectable without changing coffee data (4.4s)
+  ✓  2 modules/coffee/e2e/gallery.spec.js:22:1 › gallery reuses complete drink saves edits calculations and optional details (5.7s)
+  ✓  3 modules/coffee/e2e/gallery.spec.js:44:1 › gallery adds beans inline preserving the coffee draft and selects the saved bean (3.9s)
+  ✓  4 modules/coffee/e2e/gallery.spec.js:57:1 › gallery bean quota failures preserve the inline draft and do not create a bean (3.9s)
+  ✘  5 modules/coffee/e2e/gallery.spec.js:76:1 › gallery search combines filters and survives detail navigation and language remounts (9.2s)
+(node:28158) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  6 modules/coffee/e2e/gallery.spec.js:97:1 › gallery language changes preserve disclosure state score and unsaved coffee values (4.3s)
+  ✓  7 modules/coffee/e2e/gallery.spec.js:110:1 › gallery works with Daily menus at phone and desktop widths and follows dark mode (4.0s)
+
+
+  1) modules/coffee/e2e/gallery.spec.js:76:1 › gallery search combines filters and survives detail navigation and language remounts
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('entry-row')
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 5000ms
+      - waiting for getByTestId('entry-row')
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      79 |   await page.getByTestId(testIds.navHistory).click();
+      80 |   await page.getByLabel('Search beans or notes').fill('brown');
+    > 81 |   await expect(page.getByTestId(testIds.entryRow)).toHaveCount(1);
+         |                                                    ^
+      82 |   await page.getByTestId(testIds.toggleFilters).click();
+      83 |   await page.locator('#scoreMin').fill('7');
+      84 |   await page.getByTestId(testIds.entryRow).click();
+        at /workspaces/daily/modules/coffee/e2e/gallery.spec.js:81:52
+
+    Error Context: test-results/gallery-gallery-search-com-58a29-ation-and-language-remounts/error-context.md
+
+  1 failed
+    modules/coffee/e2e/gallery.spec.js:76:1 › gallery search combines filters and survives detail navigation and language remounts
+  6 passed (39.6s)

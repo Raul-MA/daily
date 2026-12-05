@@ -1,0 +1,38 @@
+✔ legacy equipment defaults project without writes and preserve original record values (8.146759ms)
+✔ catalog supports user categories items and defaults without changing earlier coffees (15.653654ms)
+✔ changing a default fills legacy entries from the frozen old setup only once (6.195369ms)
+✔ per-coffee overrides and explicit none do not change defaults or refill later (4.307196ms)
+✔ renaming and archiving equipment preserves saved snapshots and clears archived defaults (4.670534ms)
+✔ equipment catalog rejects unknown categories duplicate names and invalid defaults atomically (3.707466ms)
+✔ equipment quota failures retain catalog historical values and emit no success (1.426854ms)
+✔ equipment exports and replace imports preserve custom defaults archived items and snapshots (4.66309ms)
+✔ legacy merge imports retain the editable catalog and current default without rewriting old defaults (4.510455ms)
+✔ malformed or dangling equipment snapshots and future catalog versions fail without replacement (2.979128ms)
+✖ equipment prep selectors and explicit legacy usage flags stay consistent on create and edit (3.095084ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 10
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 94.316754
+
+✖ failing tests:
+
+test at modules/coffee/test/equipment.test.mjs:132:1
+✖ equipment prep selectors and explicit legacy usage flags stay consistent on create and edit (3.095084ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  true !== false
+
+      at TestContext.<anonymous> (file:///workspaces/daily/modules/coffee/test/equipment.test.mjs:135:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
