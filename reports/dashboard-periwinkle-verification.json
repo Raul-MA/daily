@@ -1,0 +1,89 @@
+{
+  "started": "2026-12-06T03:49:14.886Z",
+  "pid": 53703,
+  "results": [
+    {
+      "scope": "general",
+      "exitCode": 0,
+      "unitTests": 85,
+      "browserTests": 50
+    },
+    {
+      "scope": "plants",
+      "exitCode": 0,
+      "unitTests": 32,
+      "browserTests": 25
+    },
+    {
+      "scope": "coffee",
+      "exitCode": 0,
+      "unitTests": 32,
+      "browserTests": 47
+    },
+    {
+      "scope": "games",
+      "exitCode": 0,
+      "unitTests": 31,
+      "browserTests": 46
+    },
+    {
+      "scope": "time-budget",
+      "exitCode": 0,
+      "unitTests": 23,
+      "browserTests": 25
+    },
+    {
+      "scope": "piano",
+      "exitCode": 0,
+      "unitTests": 84,
+      "browserTests": 25
+    },
+    {
+      "scope": "reading",
+      "exitCode": 0,
+      "unitTests": 60,
+      "browserTests": 40
+    },
+    {
+      "scope": "whatsapp",
+      "exitCode": 0,
+      "unitTests": 12,
+      "browserTests": 9
+    }
+  ],
+  "running": null,
+  "completed": "2026-12-06T04:13:41.315Z",
+  "unitTests": 359,
+  "browserTests": 267,
+  "pianoRetainedBrowserAndOfflineSmoke": "passed",
+  "applicationLint": "passed: all authored application/module/shared/legacy/script/test code under the unchanged strict policy",
+  "repositoryLint": {
+    "exitCode": 1,
+    "errors": 3732,
+    "scope": "ten untracked impeccable tooling files in .agents/ and .codex/; no application errors"
+  },
+  "syntaxFiles": 899,
+  "buildAssets": 759,
+  "moduleImplementationFilesChanged": [],
+  "releaseGate": "not passing: repository lint; physical-device acceptance and remote publication not performed",
+  "visualReview": {
+    "captures": 16,
+    "pageErrors": 0,
+    "overflows": 0,
+    "capturedAt": "2026-12-06T04:15:37.893Z",
+    "inspected": "populated light/dark, quiet light/dark, Spanish and menu light/dark"
+  },
+  "focusedDashboardBrowserTests": 7,
+  "whitespace": "passed",
+  "themeSettingsFollowUp": {
+    "generalUnitTests": 85,
+    "generalBrowserTests": 51,
+    "focusedBrowserTests": 11,
+    "captures": 19,
+    "pageErrors": 0,
+    "overflows": 0,
+    "capturedAt": "2026-12-06T05:34:26.053Z",
+    "report": "dashboard-theme-settings-general.txt",
+    "note": "Theme control relocated to Daily settings; app implementations unchanged."
+  }
+}

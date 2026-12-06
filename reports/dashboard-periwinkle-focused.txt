@@ -1,0 +1,47 @@
+[WebServer] (node:35064) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:35101) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/dashboard-periwinkle.spec.js:21:1 › running and due care lead while saved secondary order and data remain unchanged (4.6s)
+  ✘  2 tests/e2e/dashboard-periwinkle.spec.js:32:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed (3.1s)
+(node:35458) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 tests/e2e/dashboard-periwinkle.spec.js:45:1 › paused sessions remain primary and due care links never complete care (1.8s)
+  ✓  4 tests/e2e/dashboard-periwinkle.spec.js:55:1 › dashboard follows system dark mode and remembers its own explicit theme without changing apps (3.5s)
+  ✓  5 tests/e2e/dashboard-periwinkle.spec.js:78:1 › theme save failure keeps the selected appearance usable and reports that it was not remembered (1.4s)
+  ✓  6 tests/e2e/dashboard-periwinkle.spec.js:92:1 › phone layouts, Spanish, keyboard focus and light/dark navigation remain usable (3.0s)
+
+
+  1) tests/e2e/dashboard-periwinkle.spec.js:32:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 0
+    + Received  + 4
+
+      Array [
+    +   "quick",
+        "reader",
+        "piano",
+    +   "plants",
+    +   "activities",
+    +   "review",
+      ]
+
+      40 |   });
+      41 |   await page.reload();
+    > 42 |   expect(await order(page)).toEqual(['reader', 'piano']);
+         |                             ^
+      43 | });
+      44 |
+      45 | test('paused sessions remain primary and due care links never complete care', async ({ page }) => {
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:42:29
+
+    Error Context: test-results/dashboard-periwinkle-quiet-d709b-emoved-widgets-stay-removed/error-context.md
+
+  1 failed
+    tests/e2e/dashboard-periwinkle.spec.js:32:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed
+  5 passed (21.6s)

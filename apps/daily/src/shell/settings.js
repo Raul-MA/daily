@@ -3,6 +3,7 @@ import { shellText } from '../../../../packages/i18n/src/shell.js';
 import { element, heading } from './elements.js';
 import { settingsGroup } from './settings-hub.js';
 import { quickLabel } from './dashboard.js';
+import { dashboardTheme } from './dashboard-theme.js';
 function choice(id, label, checked, kind) {
     const wrapper = element('label', 'setting-choice');
     const input = element('input');
@@ -61,7 +62,7 @@ export function settings(preferences) {
     for (const id of quickIds)
         quick.append(choice(id, quickLabel(id, copy), preferences.quickActions.includes(id), 'quickChoice'));
     const daily = settingsGroup('daily-settings', 'Daily', copy.dailyNote);
-    daily.append(language, widgetSettings(preferences, copy), quick);
+    daily.append(language, dashboardTheme(preferences.language), widgetSettings(preferences, copy), quick);
     view.append(daily);
     return view;
 }

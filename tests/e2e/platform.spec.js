@@ -103,7 +103,7 @@ test('app backgrounds fill the viewport when switching apps', async ({ page }, t
     }
     await page.evaluate(() => { location.hash = '#/'; });
     await expect(page.locator('#dashboard')).toBeVisible();
-    await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(242, 242, 247)');
+    await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(207, 212, 227)');
     expect(await page.locator('#dashboard').evaluate(node => node.getBoundingClientRect().left)).toBeGreaterThan(0);
   }
 });
@@ -150,7 +150,7 @@ test('widget visibility and order persist without removing apps or module state'
   await page.getByRole('button', { name: 'Move Running down', exact: true }).click();
   await page.getByRole('link', { name: 'Home', exact: true }).click();
   await expect(page.locator('[data-widget="plants"]')).toHaveCount(0);
-  await expect(page.locator('[data-widget]').first()).toHaveAttribute('data-widget', 'review');
+  await expect(page.locator('[data-widget]').first()).toHaveAttribute('data-widget', 'quick');
   await page.reload();
   await expect(page.locator('[data-widget="plants"]')).toHaveCount(0);
   await page.getByRole('button', { name: 'Apps', exact: true }).click();

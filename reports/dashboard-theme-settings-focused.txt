@@ -1,0 +1,20 @@
+[WebServer] (node:6356) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 11 tests using 1 worker
+
+(node:6389) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/dashboard-periwinkle.spec.js:33:1 › running and due care lead while saved secondary order and data remain unchanged (4.4s)
+  ✓   2 tests/e2e/dashboard-periwinkle.spec.js:44:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed (2.9s)
+  ✓   3 tests/e2e/dashboard-periwinkle.spec.js:57:1 › paused sessions remain primary and due care links never complete care (1.8s)
+  ✓   4 tests/e2e/dashboard-periwinkle.spec.js:67:1 › dashboard follows system dark mode and remembers its own explicit theme without changing apps (3.6s)
+  ✓   5 tests/e2e/dashboard-periwinkle.spec.js:95:1 › theme save failure keeps the selected appearance usable and reports that it was not remembered (1.5s)
+  ✓   6 tests/e2e/dashboard-periwinkle.spec.js:111:1 › phone layouts, Spanish, keyboard focus and light/dark navigation remain usable (2.7s)
+  ✓   7 tests/e2e/dashboard-periwinkle.spec.js:133:1 › due care leads without a running session and respects removal of the care widget (2.9s)
+  ✓   8 tests/e2e/dashboard-periwinkle.spec.js:149:1 › dashboard theme is configured only in Daily settings and survives navigation reload and language changes (2.9s)
+  ✓   9 tests/e2e/settings-hub.spec.js:3:1 › settings hub separates Daily controls from app settings and links directly to each destination (2.5s)
+  ✓  10 tests/e2e/settings-hub.spec.js:29:1 › phone settings navigation closes the drawer and translates the two settings scopes (1.9s)
+  ✓  11 tests/e2e/settings-hub.spec.js:45:1 › Piano owns its practice defaults without starting practice or changing Daily preferences (3.1s)
+
+  11 passed (33.8s)

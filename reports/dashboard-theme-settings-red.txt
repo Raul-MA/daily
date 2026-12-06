@@ -1,0 +1,39 @@
+[WebServer] (node:4902) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:4922) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/dashboard-periwinkle.spec.js:149:1 › dashboard theme is configured only in Daily settings and survives navigation reload and language changes (10.7s)
+
+
+  1) tests/e2e/dashboard-periwinkle.spec.js:149:1 › dashboard theme is configured only in Daily settings and survives navigation reload and language changes
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('combobox', { name: 'Dashboard theme', exact: true })
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 5000ms
+      - waiting for getByRole('combobox', { name: 'Dashboard theme', exact: true })
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      150 |   await seed(page);
+      151 |   const before = await raw(page);
+    > 152 |   await expect(page.getByRole('combobox', { name: 'Dashboard theme', exact: true })).toHaveCount(0);
+          |                                                                                      ^
+      153 |   await page.getByRole('link', { name: 'Daily settings', exact: true }).click();
+      154 |   const daily = page.getByRole('region', { name: 'Daily', exact: true });
+      155 |   const theme = daily.getByRole('combobox', { name: 'Dashboard theme', exact: true });
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:152:86
+
+    Error Context: test-results/dashboard-periwinkle-dashb-0091e-reload-and-language-changes/error-context.md
+
+  1 failed
+    tests/e2e/dashboard-periwinkle.spec.js:149:1 › dashboard theme is configured only in Daily settings and survives navigation reload and language changes

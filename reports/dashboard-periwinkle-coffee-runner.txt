@@ -1,0 +1,2 @@
+Suite: coffee
+Report: reports/dashboard-periwinkle-coffee.txt
