@@ -1,0 +1,3 @@
+Suite: piano
+Daily: http://127.0.0.1:8766/daily/
+Report: reports/dashboard-periwinkle-piano.txt

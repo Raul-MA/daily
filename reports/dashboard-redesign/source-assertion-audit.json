@@ -1,0 +1,22 @@
+{
+  "assertions": [
+    {
+      "file": "tests/e2e/platform.spec.js",
+      "originalTests": 10,
+      "currentTests": 10,
+      "originalExpectSites": 61,
+      "currentExpectSites": 61
+    },
+    {
+      "file": "modules/games/e2e/offline.spec.js",
+      "originalTests": 1,
+      "currentTests": 1,
+      "originalExpectSites": 9,
+      "currentExpectSites": 9
+    }
+  ],
+  "moduleImplementationChanges": [],
+  "newBrowserTests": 7,
+  "originalAssertionsRemoved": false,
+  "intentionalReplacements": "implementation-acceptance.md"
+}

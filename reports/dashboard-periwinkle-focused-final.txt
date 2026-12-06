@@ -1,0 +1,16 @@
+[WebServer] (node:87397) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 7 tests using 1 worker
+
+(node:87409) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/dashboard-periwinkle.spec.js:22:1 › running and due care lead while saved secondary order and data remain unchanged (4.5s)
+  ✓  2 tests/e2e/dashboard-periwinkle.spec.js:33:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed (3.0s)
+  ✓  3 tests/e2e/dashboard-periwinkle.spec.js:46:1 › paused sessions remain primary and due care links never complete care (1.8s)
+  ✓  4 tests/e2e/dashboard-periwinkle.spec.js:56:1 › dashboard follows system dark mode and remembers its own explicit theme without changing apps (4.4s)
+  ✓  5 tests/e2e/dashboard-periwinkle.spec.js:79:1 › theme save failure keeps the selected appearance usable and reports that it was not remembered (2.5s)
+  ✓  6 tests/e2e/dashboard-periwinkle.spec.js:93:1 › phone layouts, Spanish, keyboard focus and light/dark navigation remain usable (4.4s)
+  ✓  7 tests/e2e/dashboard-periwinkle.spec.js:113:1 › due care leads without a running session and respects removal of the care widget (4.5s)
+
+  7 passed (27.9s)

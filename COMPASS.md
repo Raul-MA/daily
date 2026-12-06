@@ -14,6 +14,7 @@
 
 ## Key Files
 
+- [Dashboard design](apps/daily/DESIGN.md): approved Home-only Periwinkle composition, priority and light/dark boundary; existing module designs stay independent.
 - `apps/daily/src/shell/sidebar*.js`, `sidebar.css`, `settings-hub.js`, `footer.js`: shared themed navigation and app settings directory, drawer/collapse behavior and compact footer; [platform](docs/platform.md) explains ownership.
 - [Checkpoint history](docs/implementation-history.md): archived evidence; current instructions remain in progress.
 - [Source test mapping](reports/migration-test-inventory.md) and [provenance](reports/source-tests.json).

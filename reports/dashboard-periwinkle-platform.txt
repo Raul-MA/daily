@@ -1,0 +1,19 @@
+[WebServer] (node:51606) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 1 worker
+
+(node:51642) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/platform.spec.js:38:1 › dashboard keeps the accepted three, two and one column layouts (2.7s)
+  ✓   2 tests/e2e/platform.spec.js:51:1 › all modules stay reachable and dashboard navigation creates no records (3.0s)
+  ✓   3 tests/e2e/platform.spec.js:77:1 › app backgrounds fill the viewport when switching apps (5.6s)
+  ✓   4 tests/e2e/platform.spec.js:111:1 › shared header and footer follow app theme changes and system dark mode (2.3s)
+  ✓   5 tests/e2e/platform.spec.js:130:1 › shared language setting persists and leaves module user text unchanged (3.0s)
+  ✓   6 tests/e2e/platform.spec.js:146:1 › widget visibility and order persist without removing apps or module state (2.9s)
+  ✓   7 tests/e2e/platform.spec.js:160:1 › quick-action visibility persists while its app remains in the menu (3.2s)
+  ✓   8 tests/e2e/platform.spec.js:172:1 › stable deep links reload and unknown routes provide an accessible way home (3.1s)
+  ✓   9 tests/e2e/platform.spec.js:184:1 › failed preference saves report failure and retain the previous language (1.6s)
+  ✓  10 tests/e2e/platform.spec.js:200:1 › unrecoverable storage is retained and never shown as an empty dashboard (1.3s)
+
+  10 passed (32.1s)

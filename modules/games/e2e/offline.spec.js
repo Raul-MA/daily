@@ -33,5 +33,5 @@ test('game setup scores history and statistics work after an offline reload', as
   await expect(page.getByTestId(testIds.statsView)).toContainText('Ada');
   await page.getByRole('link', { name: 'Home', exact: true }).click();
   await expect(page.locator('#dashboard')).toBeVisible();
-  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(242, 242, 247)');
+  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(207, 212, 227)');
 });

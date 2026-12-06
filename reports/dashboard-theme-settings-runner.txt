@@ -1,0 +1,2 @@
+Suite: general
+Report: reports/dashboard-theme-settings-general.txt

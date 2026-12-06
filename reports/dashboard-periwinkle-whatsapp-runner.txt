@@ -1,0 +1,2 @@
+Suite: whatsapp
+Report: reports/dashboard-periwinkle-whatsapp.txt

@@ -1,0 +1,328 @@
+{
+  "capturedAt": "2026-12-06T05:34:26.053Z",
+  "synthetic": true,
+  "records": [
+    {
+      "name": "active-light-320",
+      "theme": "light",
+      "width": 320,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-light-320.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "active-light-390",
+      "theme": "light",
+      "width": 390,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-light-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "active-light-900",
+      "theme": "light",
+      "width": 900,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-light-900.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "active-light-1440",
+      "theme": "light",
+      "width": 1440,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-light-1440.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "quiet-light-390",
+      "theme": "light",
+      "width": 390,
+      "file": "reports/dashboard-redesign/implemented/quiet-light-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "quick",
+        "plants",
+        "activities",
+        "review",
+        "reader",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "quiet-light-1440",
+      "theme": "light",
+      "width": 1440,
+      "file": "reports/dashboard-redesign/implemented/quiet-light-1440.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "quick",
+        "plants",
+        "activities",
+        "review",
+        "reader",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "settings-light-390",
+      "width": 390,
+      "active": true,
+      "settings": true,
+      "file": "reports/dashboard-redesign/implemented/settings-light-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [],
+      "background": "rgb(242, 242, 247)"
+    },
+    {
+      "name": "spanish-light-390",
+      "theme": "light",
+      "width": 390,
+      "active": true,
+      "language": "es",
+      "file": "reports/dashboard-redesign/implemented/spanish-light-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "menu-light-390",
+      "theme": "light",
+      "width": 390,
+      "active": true,
+      "menu": true,
+      "file": "reports/dashboard-redesign/implemented/menu-light-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(207, 212, 227)"
+    },
+    {
+      "name": "active-dark-320",
+      "theme": "dark",
+      "width": 320,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-dark-320.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "active-dark-390",
+      "theme": "dark",
+      "width": 390,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-dark-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "active-dark-900",
+      "theme": "dark",
+      "width": 900,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-dark-900.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "active-dark-1440",
+      "theme": "dark",
+      "width": 1440,
+      "active": true,
+      "file": "reports/dashboard-redesign/implemented/active-dark-1440.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "quiet-dark-390",
+      "theme": "dark",
+      "width": 390,
+      "file": "reports/dashboard-redesign/implemented/quiet-dark-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "quick",
+        "plants",
+        "activities",
+        "review",
+        "reader",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "quiet-dark-1440",
+      "theme": "dark",
+      "width": 1440,
+      "file": "reports/dashboard-redesign/implemented/quiet-dark-1440.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "quick",
+        "plants",
+        "activities",
+        "review",
+        "reader",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "settings-dark-390",
+      "width": 390,
+      "active": true,
+      "settings": true,
+      "file": "reports/dashboard-redesign/implemented/settings-dark-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [],
+      "background": "rgb(242, 242, 247)"
+    },
+    {
+      "name": "spanish-dark-390",
+      "theme": "dark",
+      "width": 390,
+      "active": true,
+      "language": "es",
+      "file": "reports/dashboard-redesign/implemented/spanish-dark-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "menu-dark-390",
+      "theme": "dark",
+      "width": 390,
+      "active": true,
+      "menu": true,
+      "file": "reports/dashboard-redesign/implemented/menu-dark-390.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [
+        "activities",
+        "plants",
+        "review",
+        "reader",
+        "quick",
+        "piano"
+      ],
+      "background": "rgb(23, 27, 41)"
+    },
+    {
+      "name": "settings-spanish-320",
+      "width": 320,
+      "active": true,
+      "language": "es",
+      "settings": true,
+      "file": "reports/dashboard-redesign/implemented/settings-spanish-320.png",
+      "errors": [],
+      "overflow": 0,
+      "order": [],
+      "background": "rgb(242, 242, 247)"
+    }
+  ]
+}

@@ -1,0 +1,3641 @@
+{
+  "capturedAt": "2026-12-06T03:15:15.597Z",
+  "records": [
+    {
+      "name": "periwinkle",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/periwinkle-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/periwinkle-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "periwinkle",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/periwinkle-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/periwinkle-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "periwinkle",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/periwinkle-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/periwinkle-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "daybook",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/daybook-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/daybook-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "daybook",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/daybook-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/daybook-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "daybook",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/daybook-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/daybook-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "sunday",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/sunday-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/sunday-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "sunday",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/sunday-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/sunday-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "sunday",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/sunday-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/sunday-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "studio",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/studio-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/studio-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "studio",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/studio-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/studio-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "studio",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Running",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View quiet day ",
+          "href": "http://127.0.0.1:5174/studio-quiet.html"
+        },
+        {
+          "text": "View quiet day · no running work ",
+          "href": "http://127.0.0.1:5174/studio-quiet.html"
+        },
+        {
+          "text": "Running",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Open session",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "View",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "periwinkle-quiet",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/periwinkle.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/periwinkle.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "periwinkle-quiet",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/periwinkle.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/periwinkle.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "periwinkle-quiet",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/periwinkle.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/periwinkle.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "daybook-quiet",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/daybook.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/daybook.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "daybook-quiet",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/daybook.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/daybook.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "daybook-quiet",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/daybook.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/daybook.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "sunday-quiet",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/sunday.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/sunday.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "sunday-quiet",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/sunday.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/sunday.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "sunday-quiet",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/sunday.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/sunday.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "studio-quiet",
+      "width": 320,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/studio.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/studio.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "studio-quiet",
+      "width": 390,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/studio.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/studio.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    },
+    {
+      "name": "studio-quiet",
+      "width": 1440,
+      "errors": [],
+      "invalidRoutes": [],
+      "overflow": 0,
+      "headings": [
+        "today.",
+        "Plants",
+        "Reader",
+        "Daily Review",
+        "Piano",
+        "Quick actions"
+      ],
+      "links": [
+        {
+          "text": "Compare all four",
+          "href": "http://127.0.0.1:5174/index.html"
+        },
+        {
+          "text": "daily.",
+          "href": "http://127.0.0.1:5173/daily/"
+        },
+        {
+          "text": "Settings",
+          "href": "http://127.0.0.1:5173/daily/#/settings"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "View active day ",
+          "href": "http://127.0.0.1:5174/studio.html"
+        },
+        {
+          "text": "View active day · running session ",
+          "href": "http://127.0.0.1:5174/studio.html"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Open plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Open Reader picker",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Open Daily Review",
+          "href": "http://127.0.0.1:5173/daily/#/reading/review"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Open piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Log coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee/new"
+        },
+        {
+          "text": "Start a game",
+          "href": "http://127.0.0.1:5173/daily/#/games/new"
+        },
+        {
+          "text": "New countdown",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=countdown"
+        },
+        {
+          "text": "New time budget",
+          "href": "http://127.0.0.1:5173/daily/#/time?new=budget"
+        },
+        {
+          "text": "Schedule a message",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        },
+        {
+          "text": "Plants",
+          "href": "http://127.0.0.1:5173/daily/#/plants"
+        },
+        {
+          "text": "Coffee",
+          "href": "http://127.0.0.1:5173/daily/#/coffee"
+        },
+        {
+          "text": "Games",
+          "href": "http://127.0.0.1:5173/daily/#/games"
+        },
+        {
+          "text": "Time Budget",
+          "href": "http://127.0.0.1:5173/daily/#/time"
+        },
+        {
+          "text": "Piano",
+          "href": "http://127.0.0.1:5173/daily/#/piano"
+        },
+        {
+          "text": "Reader",
+          "href": "http://127.0.0.1:5173/daily/#/reading/picker"
+        },
+        {
+          "text": "WhatsApp Later",
+          "href": "http://127.0.0.1:5173/daily/#/whatsapp"
+        }
+      ]
+    }
+  ]
+}

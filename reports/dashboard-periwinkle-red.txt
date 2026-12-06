@@ -1,0 +1,167 @@
+[WebServer] (node:32485) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:32531) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/dashboard-periwinkle.spec.js:21:1 › running and due care lead while saved secondary order and data remain unchanged (2.0s)
+(node:32675) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/dashboard-periwinkle.spec.js:32:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed (1.8s)
+(node:32843) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 tests/e2e/dashboard-periwinkle.spec.js:45:1 › paused sessions remain primary and due care links never complete care (1.6s)
+(node:32978) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  4 tests/e2e/dashboard-periwinkle.spec.js:55:1 › dashboard follows system dark mode and remembers its own explicit theme without changing apps (6.9s)
+(node:33261) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  5 tests/e2e/dashboard-periwinkle.spec.js:78:1 › theme save failure keeps the selected appearance usable and reports that it was not remembered (6.7s)
+(node:33540) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  6 tests/e2e/dashboard-periwinkle.spec.js:92:1 › phone layouts, Spanish, keyboard focus and light/dark navigation remain usable (6.6s)
+
+
+  1) tests/e2e/dashboard-periwinkle.spec.js:21:1 › running and due care lead while saved secondary order and data remain unchanged
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+    -   "activities",
+    -   "plants",
+        "reader",
+        "quick",
+        "piano",
+    +   "plants",
+    +   "activities",
+        "review",
+      ]
+
+      22 |   await seed(page, { active: true, due: true });
+      23 |   const before = await raw(page);
+    > 24 |   expect(await order(page)).toEqual(['activities', 'plants', 'reader', 'quick', 'piano', 'review']);
+         |                             ^
+      25 |   await expect(page.locator('[data-widget="activities"] [data-activity-time]')).toBeVisible();
+      26 |   await page.waitForTimeout(1100);
+      27 |   expect(await raw(page)).toBe(before);
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:24:29
+
+    Error Context: test-results/dashboard-periwinkle-runni-06b02-r-and-data-remain-unchanged/error-context.md
+
+  2) tests/e2e/dashboard-periwinkle.spec.js:32:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "quick"
+    Received: "reader"
+
+      32 | test('quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed', async ({ page }) => {
+      33 |   await seed(page);
+    > 34 |   expect((await order(page))[0]).toBe('quick');
+         |                                  ^
+      35 |   await expect(page.getByRole('link', { name: 'Log coffee', exact: true })).toBeVisible();
+      36 |   await page.evaluate(() => {
+      37 |     const root = JSON.parse(localStorage.getItem('daily:v1'));
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:34:34
+
+    Error Context: test-results/dashboard-periwinkle-quiet-d709b-emoved-widgets-stay-removed/error-context.md
+
+  3) tests/e2e/dashboard-periwinkle.spec.js:45:1 › paused sessions remain primary and due care links never complete care
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+    -   "activities",
+    -   "plants",
+    +   "reader",
+    +   "quick",
+      ]
+
+      46 |   await seed(page, { active: true, paused: true, due: true });
+      47 |   const before = await raw(page);
+    > 48 |   expect((await order(page)).slice(0, 2)).toEqual(['activities', 'plants']);
+         |                                           ^
+      49 |   await expect(page.locator('[data-widget="activities"]')).toContainText('Paused');
+      50 |   await page.locator('[data-widget="plants"] .task-table a').first().click();
+      51 |   await expect(page.locator('[data-module="plants"]')).toBeVisible();
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:48:43
+
+    Error Context: test-results/dashboard-periwinkle-pause-30955-e-links-never-complete-care/error-context.md
+
+  4) tests/e2e/dashboard-periwinkle.spec.js:55:1 › dashboard follows system dark mode and remembers its own explicit theme without changing apps
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('.daily-shell')
+    Expected: "dark"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for locator('.daily-shell')
+        14 × locator resolved to <div id="app" class="daily-shell" data-menu-open="false" data-sidebar-collapsed="false">…</div>
+           - unexpected value "null"
+
+
+      57 |   await seed(page);
+      58 |   const before = await raw(page);
+    > 59 |   await expect(page.locator('.daily-shell')).toHaveAttribute('data-dashboard-theme', 'dark');
+         |                                              ^
+      60 |   const theme = page.getByRole('combobox', { name: 'Dashboard theme', exact: true });
+      61 |   await theme.selectOption('light');
+      62 |   await expect(page.locator('.daily-shell')).toHaveAttribute('data-dashboard-theme', 'light');
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:59:46
+
+    Error Context: test-results/dashboard-periwinkle-dashb-a5bed-theme-without-changing-apps/error-context.md
+
+  5) tests/e2e/dashboard-periwinkle.spec.js:78:1 › theme save failure keeps the selected appearance usable and reports that it was not remembered
+
+    TimeoutError: locator.selectOption: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('combobox', { name: 'Dashboard theme', exact: true })
+
+
+      85 |     };
+      86 |   });
+    > 87 |   await page.getByRole('combobox', { name: 'Dashboard theme', exact: true }).selectOption('dark');
+         |                                                                              ^
+      88 |   await expect(page.locator('.daily-shell')).toHaveAttribute('data-dashboard-theme', 'dark');
+      89 |   await expect(page.getByRole('status').filter({ hasText: 'could not be remembered' })).toBeVisible();
+      90 | });
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:87:78
+
+    Error Context: test-results/dashboard-periwinkle-theme-50ea8--that-it-was-not-remembered/error-context.md
+
+  6) tests/e2e/dashboard-periwinkle.spec.js:92:1 › phone layouts, Spanish, keyboard focus and light/dark navigation remain usable
+
+    TimeoutError: locator.selectOption: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('combobox', { name: 'Dashboard theme', exact: true })
+
+
+      93 |   await seed(page, { active: true });
+      94 |   for (const theme of ['light', 'dark']) {
+    > 95 |     await page.getByRole('combobox', { name: 'Dashboard theme', exact: true }).selectOption(theme);
+         |                                                                                ^
+      96 |     for (const width of [320, 390, 900, 1440]) {
+      97 |       await page.setViewportSize({ width, height: 900 });
+      98 |       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+        at /workspaces/daily/tests/e2e/dashboard-periwinkle.spec.js:95:80
+
+    Error Context: test-results/dashboard-periwinkle-phone-a5307-rk-navigation-remain-usable/error-context.md
+
+  6 failed
+    tests/e2e/dashboard-periwinkle.spec.js:21:1 › running and due care lead while saved secondary order and data remain unchanged
+    tests/e2e/dashboard-periwinkle.spec.js:32:1 › quiet days promote shortcuts, due-only days promote care, and removed widgets stay removed
+    tests/e2e/dashboard-periwinkle.spec.js:45:1 › paused sessions remain primary and due care links never complete care
+    tests/e2e/dashboard-periwinkle.spec.js:55:1 › dashboard follows system dark mode and remembers its own explicit theme without changing apps
+    tests/e2e/dashboard-periwinkle.spec.js:78:1 › theme save failure keeps the selected appearance usable and reports that it was not remembered
+    tests/e2e/dashboard-periwinkle.spec.js:92:1 › phone layouts, Spanish, keyboard focus and light/dark navigation remain usable

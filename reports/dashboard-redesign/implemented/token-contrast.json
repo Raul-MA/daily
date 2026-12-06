@@ -1,0 +1,75 @@
+{
+  "scope": "Authored token pairs; not a rendered accessibility audit",
+  "checks": [
+    {
+      "name": "light text",
+      "foreground": "#282b38",
+      "background": "#e3e6ef",
+      "ratio": 11.27,
+      "bodyTextAA": true
+    },
+    {
+      "name": "light secondary",
+      "foreground": "#535b6b",
+      "background": "#e3e6ef",
+      "ratio": 5.47,
+      "bodyTextAA": true
+    },
+    {
+      "name": "light secondary outer",
+      "foreground": "#535b6b",
+      "background": "#cfd4e3",
+      "ratio": 4.61,
+      "bodyTextAA": true
+    },
+    {
+      "name": "light links",
+      "foreground": "#5034ad",
+      "background": "#e3e6ef",
+      "ratio": 6.91,
+      "bodyTextAA": true
+    },
+    {
+      "name": "light primary links",
+      "foreground": "#5034ad",
+      "background": "#d8dce9",
+      "ratio": 6.3,
+      "bodyTextAA": true
+    },
+    {
+      "name": "dark text",
+      "foreground": "#edf0fa",
+      "background": "#22283a",
+      "ratio": 12.88,
+      "bodyTextAA": true
+    },
+    {
+      "name": "dark secondary",
+      "foreground": "#b1bbd3",
+      "background": "#22283a",
+      "ratio": 7.62,
+      "bodyTextAA": true
+    },
+    {
+      "name": "dark secondary outer",
+      "foreground": "#b1bbd3",
+      "background": "#171b29",
+      "ratio": 8.91,
+      "bodyTextAA": true
+    },
+    {
+      "name": "dark links",
+      "foreground": "#c3b2ff",
+      "background": "#22283a",
+      "ratio": 7.77,
+      "bodyTextAA": true
+    },
+    {
+      "name": "dark primary links",
+      "foreground": "#c3b2ff",
+      "background": "#2c344c",
+      "ratio": 6.54,
+      "bodyTextAA": true
+    }
+  ]
+}
