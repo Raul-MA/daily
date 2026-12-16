@@ -30,7 +30,7 @@ export function discoverBrowser(module) {
 }
 
 export function discoverDomainUnit(module) {
-  const expectedCounts = { coffee: 32, games: 34, 'time-budget': 23 };
+  const expectedCounts = { coffee: 32, games: 35, 'time-budget': 23 };
   const files = globSync(`modules/${module}/test/*.test.mjs`).sort();
   const count = files.reduce((sum, file) => sum + [...readFileSync(file, 'utf8').matchAll(/^test\(/gm)].length, 0);
   if (count !== expectedCounts[module]) throw new Error(`${module} unit discovery mismatch: expected ${expectedCounts[module]}, found ${count}`);
