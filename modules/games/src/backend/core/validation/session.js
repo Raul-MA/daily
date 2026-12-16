@@ -31,8 +31,9 @@ export function sessionPlayerErrors(session) {
 }
 
 export function sessionStatusErrors(session, data) {
- const multiple = Array.isArray(data?.sessions) && data.sessions.some(item => item?.id !== session.id && item?.status === 'active');
- return session.status === 'active' && multiple ? ['Only one active session is allowed.'] : [];
+ const unfinished = item => ['active', 'paused'].includes(item?.status);
+ const multiple = Array.isArray(data?.sessions) && data.sessions.some(item => item?.id !== session.id && unfinished(item));
+ return unfinished(session) && multiple ? ['Only one active session is allowed.'] : [];
 }
 
 export function sessionTimingErrors(session) {
@@ -41,7 +42,34 @@ export function sessionTimingErrors(session) {
  if (session.completedAt && Number.isNaN(new Date(session.completedAt).getTime())) errors.push('Session end time is invalid.');
  if (invalidTimeOrder(session)) errors.push('Session end time must be after start time.');
  if (invalidDuration(session.durationMinutesOverride)) errors.push('Session duration must be a non-negative whole number.');
+ if (invalidPauses(session)) errors.push('Session pauses are invalid.');
  return errors;
+}
+
+function invalidPauses(session) {
+ if (session.pauses === undefined) return session.status === 'paused';
+ if (!Array.isArray(session.pauses)) return true;
+ let previousEnd = -Infinity;
+ for (const [index, pause] of session.pauses.entries()) {
+  if (invalidPause(pause, previousEnd)) return true;
+  if (invalidOpenPause(session, pause, index)) return true;
+  previousEnd = Date.parse(pause.endedAt);
+ }
+ return session.status === 'paused' && session.pauses.at(-1)?.endedAt !== null;
+}
+
+function invalidOpenPause(session, pause, index) {
+ return pause.endedAt === null && (index !== session.pauses.length - 1 || session.status !== 'paused');
+}
+
+function invalidPause(pause, previousEnd) {
+ if (!isPlainObject(pause) || typeof pause.startedAt !== 'string') return true;
+ const start = Date.parse(pause.startedAt);
+ if (!Number.isFinite(start) || start < previousEnd) return true;
+ if (pause.endedAt === null) return false;
+ if (typeof pause.endedAt !== 'string') return true;
+ const end = Date.parse(pause.endedAt);
+ return !Number.isFinite(end) || end < start;
 }
 
 export function invalidTimeOrder(session) { return session.startedAt && session.completedAt && new Date(session.completedAt) < new Date(session.startedAt); }

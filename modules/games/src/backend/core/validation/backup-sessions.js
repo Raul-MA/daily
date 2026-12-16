@@ -121,10 +121,10 @@ export function validateBackupWinners(session, label) {
 export function sessionHeaderErrors(session, label, context) {
  const errors = [];
  if (!context.gameIds.has(session.gameId)) errors.push(label + ' references a missing game.');
- if (!['active', 'completed'].includes(session.status)) errors.push(label + ' has an invalid status.');
+ if (!['active', 'paused', 'completed'].includes(session.status)) errors.push(label + ' has an invalid status.');
  if (!nonEmptyString(session.startedAt)) errors.push(label + ' is missing startedAt.');
  if (session.status === 'completed' && !nonEmptyString(session.completedAt)) errors.push(label + ' is missing completedAt.');
- if (session.status === 'active' && context.backup.sessions.some(item => item !== session && item?.status === 'active')) errors.push('Only one active session is allowed.');
+ if (['active', 'paused'].includes(session.status) && context.backup.sessions.some(item => item !== session && ['active', 'paused'].includes(item?.status))) errors.push('Only one active session is allowed.');
  return errors;
 }
 

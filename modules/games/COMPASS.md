@@ -22,7 +22,7 @@
 
 ## Non-Obvious Patterns
 
-- One active game; scores never restart its shared timestamp clock.
+- One unfinished game, including while paused; saved pause intervals stop its shared clock without resetting scores.
 - The editor offers highest/lowest score after rounds; lowest stores the existing rounds mode with `higherScoreWins: false` and displays labels from the saved direction.
 - Reopening preserves historical timing for explicit correction. Unused records delete; referenced records archive.
 - Bound reads propagate errors before the legacy fallback. Internal revision symbols never enter exports.

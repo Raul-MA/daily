@@ -7,7 +7,7 @@ import { isWingspan, createScorecard, wingspanTotals, wingspanWinners, setCatego
 export function startSession(data, input) {
   const game = data.games.find((item) => item.id === input.gameId);
   if (!game) return { data, errors: ["Choose a game."] };
-  if (data.sessions.some((session) => session.status === "active")) return { data, errors: ["Finish the active session first."] };
+  if (getActiveSession(data)) return { data, errors: ["Finish the active session first."] };
   const selectedPlayers = input.playerIds.map((id) => data.players.find((player) => player.id === id)).filter(Boolean);
   const now = new Date().toISOString();
   const session = {
@@ -59,7 +59,7 @@ export function updateWingspanScores(data, sessionId, entries) {
 
 export function updateScore(data, selection, value) {
   const { sessionId, roundId, playerId } = selection;
-  return updateSession(data, sessionId, (session) => ({
+  return updateActiveSession(data, sessionId, (session) => ({
     ...session,
     rounds: session.rounds.map((round) =>
       round.id === roundId
@@ -70,14 +70,14 @@ export function updateScore(data, selection, value) {
 }
 
 export function addRound(data, sessionId) {
-  return updateSession(data, sessionId, (session) => ({
+  return updateActiveSession(data, sessionId, (session) => ({
     ...session,
     rounds: [...session.rounds, createEmptyRound(session.participants, session.rounds.length + 1)]
   }));
 }
 
 export function removeRound(data, sessionId, roundId) {
-  return updateSession(data, sessionId, (session) => {
+  return updateActiveSession(data, sessionId, (session) => {
     const rounds = session.rounds.filter((round) => round.id !== roundId);
     return { ...session, rounds: renumberRounds(rounds.length ? rounds : [createEmptyRound(session.participants, 1)]) };
   });
@@ -85,14 +85,14 @@ export function removeRound(data, sessionId, roundId) {
 
 export function updateOutcome(data, sessionId, playerId, outcome) {
   if (isWingspan(data.sessions.find(session => session.id === sessionId))) return { data, errors: ['Wingspan uses categories, not rounds or outcomes.'] };
-  return updateSession(data, sessionId, (session) => ({
+  return updateActiveSession(data, sessionId, (session) => ({
     ...session,
     results: session.results.map((result) => (result.playerId === playerId ? { ...result, outcome } : result))
   }));
 }
 
 export function updateCollaborativeOutcome(data, sessionId, outcome) {
-  return updateSession(data, sessionId, (session) => ({
+  return updateActiveSession(data, sessionId, (session) => ({
     ...session,
     collaborativeOutcome: outcome
   }));
@@ -104,6 +104,25 @@ export function finishSession(data, sessionId) {
 
 export function finishSessionWithTiming(data, sessionId, timing = {}) {
   return completeSession(data, sessionId, timing);
+}
+
+export function pauseSession(data, sessionId) {
+  const session = data.sessions.find(item => item.id === sessionId);
+  if (session?.status !== 'active') return { data, errors: ['Choose an active session.'] };
+  const now = new Date().toISOString();
+  return updateSession(data, sessionId, current => ({
+    ...current, status: 'paused', pauses: [...(current.pauses || []), { startedAt: now, endedAt: null }]
+  }));
+}
+
+export function resumeSession(data, sessionId) {
+  const session = data.sessions.find(item => item.id === sessionId);
+  if (session?.status !== 'paused') return { data, errors: ['Choose a paused session.'] };
+  const now = new Date().toISOString();
+  return updateSession(data, sessionId, current => ({
+    ...current, status: 'active', pauses: current.pauses.map((pause, index) =>
+      index === current.pauses.length - 1 ? { ...pause, endedAt: now } : pause)
+  }));
 }
 
 function completeSession(data, sessionId, timing) {
@@ -135,7 +154,7 @@ export function deleteSession(data, sessionId) {
 }
 
 export function reopenSession(data, sessionId) {
-  if (data.sessions.some((session) => session.status === "active" && session.id !== sessionId)) {
+  if (data.sessions.some((session) => ['active', 'paused'].includes(session.status) && session.id !== sessionId)) {
     return { data, errors: ["Finish the active session first."] };
   }
   return updateSession(data, sessionId, (session) => ({
@@ -146,7 +165,7 @@ export function reopenSession(data, sessionId) {
 }
 
 export function updateSessionTiming(data, sessionId, timing = {}) {
-  return updateSession(data, sessionId, (session) => ({
+  return updateActiveSession(data, sessionId, (session) => ({
     ...session,
     startedAt: normalizeTimestamp(timing.startedAt) || session.startedAt,
     completedAt: normalizeTimestamp(timing.completedAt),
@@ -155,7 +174,7 @@ export function updateSessionTiming(data, sessionId, timing = {}) {
 }
 
 export function getActiveSession(data) {
-  return data.sessions.find((session) => session.status === "active") || null;
+  return data.sessions.find((session) => ['active', 'paused'].includes(session.status)) || null;
 }
 
 export function getTotals(session) {
@@ -188,11 +207,20 @@ export function getWinnerPlayerIds(session) {
 export function getDurationMinutes(session) {
   const override = normalizeDurationOverride(session?.durationMinutesOverride);
   if (override !== null) return override;
-  const startedAt = sessionDate(session, "startedAt");
-  const completedAt = sessionDate(session, "completedAt");
-  if (Number.isNaN(startedAt.getTime()) || Number.isNaN(completedAt.getTime())) return null;
-  const minutes = Math.round((completedAt.getTime() - startedAt.getTime()) / 60000);
-  return Number.isInteger(minutes) && minutes >= 0 ? minutes : null;
+  const elapsed = getElapsedMilliseconds(session);
+  return elapsed === null ? null : Math.round(elapsed / 60000);
+}
+
+export function getElapsedMilliseconds(session, now = Date.now()) {
+  const start = sessionDate(session, 'startedAt').getTime();
+  const end = session?.completedAt ? sessionDate(session, 'completedAt').getTime() : now;
+  if (!Number.isFinite(start) || !Number.isFinite(end) || end < start) return null;
+  const paused = (session.pauses || []).reduce((total, pause) => {
+    const from = Math.max(start, Date.parse(pause.startedAt));
+    const to = Math.min(end, pause.endedAt ? Date.parse(pause.endedAt) : now);
+    return total + Math.max(0, to - from);
+  }, 0);
+  return end - start - paused;
 }
 
 function updateSession(data, sessionId, updater) {
@@ -203,6 +231,12 @@ function updateSession(data, sessionId, updater) {
   const errors = validateSession(current, { ...data, sessions });
   if (errors.length) return { data, errors };
   return touchAndSave({ ...data, sessions });
+}
+
+function updateActiveSession(data, sessionId, updater) {
+  const session = data.sessions.find(item => item.id === sessionId);
+  if (session?.status !== 'active') return { data, errors: ['Choose an active session.'] };
+  return updateSession(data, sessionId, updater);
 }
 
 function createEmptyRound(players, roundNumber) {
@@ -245,5 +279,6 @@ function initialResults(game, players) { return !game.isCollaborative && game.sc
 function sessionDate(session, field) { return new Date(session?.[field] || ''); }
 
 function sessionCompletionErrors(session) {
+  if (session?.status === 'paused') return ['Resume the session before finishing.'];
   return isWingspan(session) ? completionErrors(session) : [];
 }

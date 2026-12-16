@@ -7,6 +7,8 @@ import { createGame } from '../src/backend/features/games.js';
 import * as sessions from '../src/backend/features/sessions.js';
 import { loadData } from '../src/backend/core/storage.js';
 import { updateSettings } from '../src/backend/features/settings.js';
+import { assertActivityReferences } from '../../../apps/daily/src/backup/references.js';
+import { connectDailyBackups } from '../../../apps/daily/src/backup/service.js';
 
 async function setup(t) {
   const { connectGames } = await import('../src/service.js');
@@ -76,6 +78,33 @@ test('scores never restart game timing and finishing atomically completes the sh
   assert.equal(activity.startedAt, Date.parse(result.data.sessions[0].startedAt));
   sessions.reopenSession(result.data, session.id);
   assert.equal(createActivities(state).list()[0].status, 'running');
+});
+
+test('pause and resume persist with the activity and survive backup replacement', async t => {
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2026-01-01T10:00:00Z') });
+  const { service, state } = await setup(t);
+  let data = start(prepared()).data;
+  const id = data.sessions[0].id;
+  t.mock.timers.tick(600000);
+  data = sessions.pauseSession(data, id).data;
+  assert.equal(loadData().sessions[0].status, 'paused');
+  assert.equal(createActivities(state).list()[0].status, 'paused');
+  assert.equal(createActivities(state).list()[0].elapsedMs, 600000);
+  assert.doesNotThrow(() => assertActivityReferences(state.read().value));
+  const combined = connectDailyBackups(state);
+  assert.doesNotThrow(() => combined.previewImport(combined.exportBackup()));
+  assert.ok(start(data).errors.length);
+  const preview = service.previewImport(JSON.stringify(data));
+  service.applyImport(preview);
+  t.mock.timers.tick(1800000);
+  data = sessions.resumeSession(loadData(), id).data;
+  assert.doesNotThrow(() => assertActivityReferences(state.read().value));
+  assert.doesNotThrow(() => combined.previewImport(combined.exportBackup()));
+  t.mock.timers.tick(300000);
+  assert.equal(activityTime(createActivities(state).list()[0], Date.now()).elapsedMs, 900000);
+  data = sessions.finishSession(data, id).data;
+  assert.equal(sessions.getDurationMinutes(data.sessions[0]), 15);
+  assert.equal(createActivities(state).list()[0].elapsedMs, 900000);
 });
 
 test('game quota failures leave both the sessions and shared activities unchanged', async t => {

@@ -1,0 +1,35 @@
+import { test, expect } from '@playwright/test';
+import { openApp, seedScoreGame, startScoreSession, testIds } from './helpers.js';
+import { readGameData } from './shared-data.js';
+
+test('pause and resume persist across reloads and exclude breaks from total game time', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-10-15T12:00:45Z') });
+  await openApp(page);
+  await seedScoreGame(page);
+  await startScoreSession(page);
+  const startedAt = (await readGameData(page)).sessions[0].startedAt;
+  await page.clock.fastForward(10 * 60000);
+  await page.getByRole('button', { name: 'Pause', exact: true }).click();
+  await page.clock.fastForward(30 * 60000);
+  await page.getByRole('link', { name: 'Home', exact: true }).click();
+  const activity = page.locator('[data-widget=activities]').getByRole('link').filter({ hasText: 'Azul' });
+  await expect(activity).toContainText('Paused · 10:00');
+  await page.reload();
+  await expect(activity).toContainText('Paused · 10:00');
+  await activity.click();
+  await expect(page.getByRole('button', { name: 'Resume', exact: true })).toBeVisible();
+  await expect(page.getByTestId(testIds.sessionDuration)).toContainText('10 min');
+  await page.getByRole('button', { name: 'Resume', exact: true }).click();
+  await page.clock.fastForward(5 * 60000);
+  await page.getByRole('button', { name: 'Pause', exact: true }).click();
+  await page.clock.fastForward(20 * 60000);
+  await page.getByRole('button', { name: 'Resume', exact: true }).click();
+  await page.clock.fastForward(5 * 60000);
+  page.once('dialog', dialog => dialog.accept());
+  await page.getByTestId(testIds.finishSession).click();
+  await expect(page.getByTestId(testIds.historyDuration)).toContainText('20 min');
+  const session = (await readGameData(page)).sessions[0];
+  expect(session.pauses).toHaveLength(2);
+  expect(session.startedAt).toBe(startedAt);
+  expect(session.status).toBe('completed');
+});
