@@ -1,0 +1,10 @@
+{
+  "name": "Daily codespaces",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "workspaceFolder": "/workspaces",
+  "features": {
+    "ghcr.io/github/copilot-host/copilotd:0": {
+      "repositories": "Raul-MA/random-readwise,Raul-MA/timeBudget,Raul-MA/schedule-whatsapp,Raul-MA/stillgreen,Raul-MA/coffee-tracker,Raul-MA/game-tracker,Raul-MA/toniq,Raul-MA/3d-tour"
+    }
+  }
+}
