@@ -6,6 +6,7 @@ import { getRoute } from './router.js';
 import { getState } from './state.js';
 import { updateScorePreview } from './updateScorePreview.js';
 import { DataConflictError } from '../../../../../packages/data/src/errors.js';
+import { getActiveSession } from '../../backend/features/sessions.js';
 
 function wrap(selector, id) {
   const node = gameUI.host.querySelector(selector);
@@ -30,7 +31,7 @@ export function prepareForms() {
   for (const form of gameUI.host.querySelectorAll('form')) {
     form.id ||= form.dataset.testid;
     recordStamp(form, data);
-    if (form.id === 'games-session') form.dataset.expectedSession = JSON.stringify(data.sessions.find(session => session.status === 'active'));
+    if (form.id === 'games-session') form.dataset.expectedSession = JSON.stringify(getActiveSession(data));
     form.addEventListener('submit', event => event.preventDefault());
   }
   gameUI.host.querySelector('h1')?.setAttribute('tabindex', '-1');
@@ -44,7 +45,7 @@ export function checkDraft(event) {
   const data = getState();
   if (event.type === 'submit') checkRecord(form, data);
   if (form.id !== 'games-session' || !mutatesSession(event)) return;
-  const active = data.sessions.find(session => session.status === 'active');
+  const active = getActiveSession(data);
   if (JSON.stringify(active) !== form.dataset.expectedSession) throw new DataConflictError();
 }
 function checkRecord(form, data) {

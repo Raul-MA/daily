@@ -53,6 +53,16 @@ test('Wingspan finish saves all visible draft scores before calculating history 
   await expect(page.getByTestId(testIds.statsView)).toContainText('20');
 });
 
+test('pausing Wingspan saves all draft scores before making the sheet read-only', async ({ page }) => {
+  await setup(page);
+  await draftPlayer(page, 0, [2, 3, 4, 5, 2, 4]);
+  await page.getByRole('button', { name: 'Pause', exact: true }).click();
+  await page.reload();
+  await expect(page.getByTestId('wingspan-total').first()).toHaveText('20');
+  await page.getByRole('button', { name: 'Resume', exact: true }).click();
+  await expect(page.getByTestId('wingspan-category').first()).toHaveValue('2');
+});
+
 test('Wingspan reuses arithmetic text inputs for live previews, Enter saves and completed totals', async ({ page }) => {
   await setup(page);
   const inputs = page.getByTestId('wingspan-player').first().getByTestId('wingspan-category');

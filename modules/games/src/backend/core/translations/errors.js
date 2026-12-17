@@ -1,6 +1,10 @@
 export default {
   "Choose a game.": "Elige un juego.",
   "Finish the active session first.": "Termina primero la sesión activa.",
+  "Choose an active session.": "Elige una sesión activa.",
+  "Choose a paused session.": "Elige una sesión en pausa.",
+  "Resume the session before finishing.": "Reanuda la sesión antes de terminarla.",
+  "Session pauses are invalid.": "Las pausas de la sesión no son válidas.",
   "Choose a team result.": "Elige un resultado del equipo.",
   "Choose a result for every player.": "Elige un resultado de cada jugador.",
   "Session is required.": "Se requiere una sesión.",

@@ -297,6 +297,11 @@
   display: block;
   font-size: 0.9rem;
 }
+[data-module="games"] .session-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
 [data-module="games"] .toggle-list,
 [data-module="games"] .list,
 [data-module="games"] .round-list,

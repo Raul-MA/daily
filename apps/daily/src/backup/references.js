@@ -1,3 +1,5 @@
+import { gameActivityFor } from '../../../../modules/games/src/activity-sync.js';
+
 function active(data, kind) { return data.modules.activities?.data.filter(item => item.kind === kind && item.status !== 'completed') ?? []; }
 function equalFields(actual, expected) { return Object.entries(expected).every(([key, value]) => actual[key] === value); }
 function mirror(data, kind, record, expected) {
@@ -17,12 +19,13 @@ function budget(data) {
   });
 }
 function game(data) {
-  const sessions = data.modules.games?.data.sessions.filter(item => item.status === 'active') ?? [];
+  const sessions = data.modules.games?.data.sessions.filter(item => ['active', 'paused'].includes(item.status)) ?? [];
   if (sessions.length > 1) throw new Error('More than one active game session.');
   const session = sessions[0];
   if (!session) return mirror(data, 'game', null);
-  const startedAt = Date.parse(session.startedAt);
-  mirror(data, 'game', session, { id: `game:${session.id}`, reference: session.id, startedAt, resumedAt: startedAt, status: 'running', durationMs: null, elapsedMs: 0 });
+  const activity = gameActivityFor(session, Date.now());
+  const keys = ['id', 'reference', 'startedAt', 'resumedAt', 'status', 'durationMs', 'elapsedMs'];
+  mirror(data, 'game', session, Object.fromEntries(keys.map(key => [key, activity[key]])));
 }
 function piano(data) {
   const practice = data.modules.piano?.data.practice;

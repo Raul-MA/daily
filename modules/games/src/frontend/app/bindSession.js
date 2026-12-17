@@ -2,7 +2,7 @@ import { bindWingspan } from './bindWingspan.js';
 import { isWingspan } from '../../scoring/wingspan/index.js';
 import { copy } from './copy.js';
 import { getState } from './state.js';
-import { getActiveSession, addRound, removeRound, updateOutcome, updateCollaborativeOutcome, updateSessionTiming, finishSessionWithTiming } from '../../backend/features/sessions.js';
+import { getActiveSession, addRound, removeRound, updateOutcome, updateCollaborativeOutcome, updateSessionTiming, finishSessionWithTiming, pauseSession, resumeSession } from '../../backend/features/sessions.js';
 import { gameUI } from './context.js';
 import { testIds } from './testIds.js';
 import { guard, listen } from './events.js';
@@ -17,7 +17,13 @@ export function bindSession() {
   const data = getState();
   const session = getActiveSession(data);
   if (!session) return;
-  const commitWingspan = isWingspan(session) ? bindWingspan(session) : () => true;
+  const commitWingspan = isWingspan(session) && session.status === 'active' ? bindWingspan(session) : () => true;
+  listen("[data-action='toggle-pause']", "click", () => {
+    if (session.status === 'active' && !commitWingspan()) return;
+    const result = session.status === 'paused' ? resumeSession(getState(), session.id) : pauseSession(getState(), session.id);
+    applyResult(result, session.status === 'paused' ? "Session resumed." : "Session paused.");
+  });
+  if (session.status === 'paused') return;
   gameUI.app.querySelectorAll(`[data-testid="${testIds.scoreInput}"]`).forEach((input) => {
     input.addEventListener("focus", guard(() => input.select()));
     input.addEventListener("click", guard(() => input.select()));
