@@ -2,7 +2,7 @@ import { getPlants } from '../store/store.js';
 import { getStatus, getUrgencyScore } from '../care/care.js';
 import { href } from '../../../../packages/platform/src/router.js';
 import { buildThingsRemindersURL, getThingsSettings, THINGS_PROJECT_NAME } from '../integrations/things.js';
-import { el, anchor, button } from './elements.js';
+import { el, anchor, button, select } from './elements.js';
 
 export const careTypes = ['watering', 'soil', 'fertilizer'];
 
@@ -55,13 +55,27 @@ function allRemindersAction(context, plants) {
 
 export function plantList(context) {
   const view = el('div', 'plant-list-view');
-  const plants = getPlants().sort((a, b) => getUrgencyScore(b) - getUrgencyScore(a));
+  const allPlants = getPlants();
+  const filter = context.ui.plantFilter || 'active';
+  const activePlants = allPlants.filter(plant => !plant.archivedAt);
+  const plants = allPlants.filter(plant => filter === 'archived' ? plant.archivedAt : filter === 'all' || !plant.archivedAt)
+    .sort((a, b) => getUrgencyScore(b) - getUrgencyScore(a));
+  const filterControl = select('plant-filter', context.copy.filterPlants, [
+    ['active', context.copy.active],
+    ['archived', context.copy.archivedOnly],
+    ['all', context.copy.all],
+  ], filter);
+  filterControl.querySelector('select').onchange = event => {
+    context.ui.plantFilter = event.target.value;
+    context.render();
+  };
+  view.append(filterControl);
   if (!plants.length) {
-    view.append(el('p', 'empty-state-text', context.copy.empty), anchor(context.copy.add, href({ page: 'plantNew' }, context.base), 'btn btn-primary'));
+    view.append(el('p', 'empty-state-text', filter === 'archived' ? context.copy.noArchived : context.copy.empty), anchor(context.copy.add, href({ page: 'plantNew' }, context.base), 'btn btn-primary'));
     return view;
   }
-  view.append(allRemindersAction(context, plants), el('h2', 'task-section-title', context.copy.due));
-  const tasks = pendingCare(plants);
+  view.append(allRemindersAction(context, activePlants), el('h2', 'task-section-title', context.copy.due));
+  const tasks = pendingCare(activePlants);
   view.append(careGroups(context, tasks));
   if (!tasks.length) view.append(el('p', 'task-caught-up', context.copy.caughtUp));
   view.append(el('h2', 'dashboard-plants-title', context.copy.all));
@@ -77,6 +91,7 @@ function plantCard(plant, context) {
   const body = el('div', 'plant-card-body');
   body.append(el('h3', 'plant-card-name', plant.name), el('p', 'plant-card-species', plant.commonName || plant.species || ''), el('p', 'plant-card-location', plant.location || ''));
   const pills = el('div', 'plant-card-pills');
+  if (plant.archivedAt) pills.append(el('span', 'pill pill-paused', context.copy.archived));
   for (const type of careTypes) {
     const info = getStatus(plant, type);
     pills.append(el('span', `pill pill-${info.status}`, `${context.copy[type]} · ${statusText(info, context.copy)}`));

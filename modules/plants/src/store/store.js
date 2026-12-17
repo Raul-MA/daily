@@ -30,6 +30,26 @@ export function updatePlant(id, updates) {
   savePlants(plants);
 }
 
+export function archivePlant(id, reason = '') {
+  const plant = getPlant(id);
+  if (!plant) return;
+  updatePlant(id, {
+    archivedAt: new Date().toISOString(),
+    archiveReason: reason.trim() || undefined,
+  });
+}
+
+export function restorePlant(id) {
+  const plants = getPlants();
+  const plant = plants.find(item => item.id === id);
+  if (!plant) return;
+  const restored = { ...plant };
+  delete restored.archivedAt;
+  delete restored.archiveReason;
+  plants[plants.indexOf(plant)] = restored;
+  savePlants(plants);
+}
+
 export function deletePlant(id) {
   savePlants(getPlants().filter(p => p.id !== id));
 }

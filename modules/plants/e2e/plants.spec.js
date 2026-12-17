@@ -62,6 +62,28 @@ test('plant creation edit and deletion use canonical routes and retain other sto
   await expect(page).toHaveURL(/#\/plants$/);
 });
 
+test('plants can be archived with an optional reason, filtered and restored without losing history', async ({ page }) => {
+  await seed(page);
+  await detail(page);
+  await page.getByRole('button', { name: 'Archive plant', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.getByLabel('Why are you archiving it? (optional)', { exact: true }).fill('No longer in this home');
+  await page.getByRole('dialog').getByRole('button', { name: 'Archive plant', exact: true }).click();
+  expect((await saved(page)).plants[0].archiveReason).toBe('No longer in this home');
+  await page.goto('/daily/#/plants');
+  await expect(page.getByLabel('Show plants', { exact: true })).toHaveValue('active');
+  await expect(page.getByRole('link', { name: /Helecho/ })).toHaveCount(0);
+  await page.getByLabel('Show plants', { exact: true }).selectOption('archived');
+  await expect(page.getByRole('link', { name: /Helecho/ })).toBeVisible();
+  await page.getByRole('link', { name: /Helecho/ }).click();
+  await expect(page.getByText('No longer in this home', { exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Restore plant', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Restore plant', exact: true }).click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Restore plant', exact: true }).click();
+  expect((await saved(page)).plants[0].archiveReason).toBeUndefined();
+  expect((await saved(page)).plants[0].careLog).toEqual([]);
+});
+
 test('care logging skip and manual dates keep one history and support editing and deleting entries', async ({ page }) => {
   await seed(page);
   await detail(page);

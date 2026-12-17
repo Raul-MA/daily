@@ -46,8 +46,13 @@ function validateIdentity(plant) {
   return fields.every(key => optional(plant[key], isString)) && optional(plant.difficulty, value => isNumberInRange(value, 0, 5));
 }
 
+function validateArchive(plant) {
+  return optional(plant.archivedAt, isValidDate) && optional(plant.archiveReason, value => isString(value, { max: 2000 }));
+}
+
 export function validatePlant(plant) {
   if (!isObject(plant) || !validateIdentity(plant) || !isValidDate(plant.dateAdded)) return false;
+  if (!validateArchive(plant)) return false;
   if (!validateSchedule(plant.schedule) || !Array.isArray(plant.careLog)) return false;
   return plant.careLog.every(validateCareEntry) && new Set(plant.careLog.map(entry => entry.id)).size === plant.careLog.length;
 }

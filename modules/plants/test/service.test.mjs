@@ -50,6 +50,18 @@ test('Things settings live with plant records and survive a plant update', async
   assert.deepEqual(state.read().value.modules.plants.data.things, things.getThingsSettings());
 });
 
+test('archiving preserves a plant history, stores an optional reason and restores it', async t => {
+  const { store } = await setup(t);
+  store.addPlant(plant());
+  store.archivePlant('fern-1', 'No longer in this home');
+  const archived = store.getPlant('fern-1');
+  assert.equal(archived.archiveReason, 'No longer in this home');
+  assert.match(archived.archivedAt, /^\d{4}-\d{2}-\d{2}T/);
+  store.restorePlant('fern-1');
+  assert.equal(store.getPlant('fern-1').archivedAt, undefined);
+  assert.equal(store.getPlant('fern-1').archiveReason, undefined);
+});
+
 test('legacy import previews are read-only and confirmation keeps a root recovery copy', async t => {
   const { service, store, values, state } = await setup(t);
   store.addPlant(plant());

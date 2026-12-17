@@ -1,7 +1,7 @@
-import { getPlant, deletePlant } from '../store/store.js';
+import { getPlant, deletePlant, archivePlant, restorePlant } from '../store/store.js';
 import { plantTemplates } from '../plants/localized.js';
 import { href } from '../../../../packages/platform/src/router.js';
-import { el, button, anchor, confirm } from './elements.js';
+import { el, button, anchor, confirm, field, save } from './elements.js';
 import { careCard } from './care-card.js';
 import { observation } from './observation.js';
 import { history } from './history.js';
@@ -35,18 +35,55 @@ export function plantDetail(context) {
   const view = el('div', 'detail-view plant-detail-content');
   view.append(metadata(plant));
   const actions = el('div', 'detail-actions');
-  actions.append(anchor(context.copy.edit, href({ page: 'plantEdit', id: plant.id }, context.base)), button(context.copy.remove, () => confirm(context, { title: context.copy.deleteQuestion, message: context.copy.deleteMessage, affirm: context.copy.confirmDelete }, () => {
+  actions.append(anchor(context.copy.edit, href({ page: 'plantEdit', id: plant.id }, context.base)));
+  if (plant.archivedAt) {
+    actions.append(button(context.copy.restore, () => confirm(context, { title: context.copy.confirmRestore, message: context.copy.restoreMessage, affirm: context.copy.confirmRestoreAction }, () => {
+      restorePlant(plant.id);
+      context.render();
+    })));
+  } else {
+    actions.append(button(context.copy.archive, () => archiveDialog(context, plant)));
+  }
+  actions.append(button(context.copy.remove, () => confirm(context, { title: context.copy.deleteQuestion, message: context.copy.deleteMessage, affirm: context.copy.confirmDelete }, () => {
     deletePlant(plant.id);
     location.assign(href({ page: 'plants' }, context.base));
   })));
   view.append(actions, el('div', 'divider'));
-  const cards = el('div', 'care-actions');
-  for (const type of careTypes) cards.append(careCard(context, plant, type));
-  view.append(cards, el('div', 'divider'));
+  if (plant.archivedAt) {
+    const archived = el('div', 'plant-archived-notice');
+    archived.append(el('strong', '', context.copy.archived), el('p', '', `${context.copy.archivedOn}: ${new Date(plant.archivedAt).toLocaleDateString(context.language)}`));
+    if (plant.archiveReason) archived.append(el('p', '', plant.archiveReason));
+    view.append(archived, el('div', 'divider'));
+  } else {
+    const cards = el('div', 'care-actions');
+    for (const type of careTypes) cards.append(careCard(context, plant, type));
+    view.append(cards, el('div', 'divider'));
+  }
   const careGuide = guide(plant, context.copy, context.language);
   if (careGuide) view.append(careGuide, el('div', 'divider'));
-  view.append(observation(context), el('div', 'divider'), history(context));
+  if (!plant.archivedAt) view.append(observation(context), el('div', 'divider'));
+  view.append(history(context));
   return view;
+}
+
+function archiveDialog(context, plant) {
+  const dialog = el('dialog', 'plant-dialog');
+  dialog.setAttribute('aria-label', context.copy.confirmArchive);
+  const form = el('form');
+  form.append(el('h2', '', context.copy.confirmArchive), el('p', '', context.copy.archiveMessage), field('reason', context.copy.archiveReason, '', 'textarea'));
+  form.append(button(context.copy.cancel, () => dialog.close()), button(context.copy.confirmArchiveAction, () => {
+    if (save(context, form, () => {
+      const reason = new FormData(form).get('reason');
+      archivePlant(plant.id, reason);
+      context.render();
+    })) dialog.close();
+  }, 'btn btn-danger'));
+  form.addEventListener('submit', event => event.preventDefault());
+  dialog.append(form);
+  dialog.onclose = () => dialog.remove();
+  context.host.append(dialog);
+  dialog.showModal();
+  form.querySelector('textarea').focus();
 }
 
 function metadata(plant) {

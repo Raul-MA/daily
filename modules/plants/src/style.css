@@ -29,6 +29,8 @@
 [data-module="plants"] .care-history-actions .btn { display: flex; width: 100%; padding: 4px; white-space: normal; line-height: 1.4; text-align: left; }
 [data-module="plants"] .task-table { margin-bottom: 20px; }
 [data-module="plants"] .plant-message { color: var(--primary-dark); padding: 12px 0; }
+[data-module="plants"] .plant-archived-notice { padding: 16px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+[data-module="plants"] .plant-archived-notice p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 [data-module="plants"] input, [data-module="plants"] textarea, [data-module="plants"] select { min-width: 0; max-width: 100%; }
 @media (max-width: 719px) { [data-module="plants"] { padding: 20px; } [data-module="plants"] .form-actions { flex-wrap: wrap; } }
 
