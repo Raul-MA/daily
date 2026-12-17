@@ -1,5 +1,7 @@
 # Implementation progress
 
+**Legacy Plants exporter schema sync (2026-12-17):** Updated the retained standalone Plants exporter validator to accept the current archive metadata fields, restoring the preparation script's intentional schema-equality guard. The focused packaging test passes; the general suite remains blocked by the environment's Chromium launch failure (`Target page, context or browser has been closed`). Exact next step: rerun `npm run test:general` after the browser runtime is available.
+
 **Stillgreen plant archiving (2026-12-17):** Added validated archive metadata (`archivedAt`, optional `archiveReason`), archive/restore store operations, active/archived/all list filtering, archived detail history, and an optional archive-reason dialog. Archived plants no longer contribute reminders or care actions, while their records remain exportable and restorable. All 33 Plants unit tests pass; the 26 browser cases are blocked because Chromium cannot load the missing system library `libatk-1.0.so.0` in this environment. Exact next step: provide the missing Chromium runtime libraries, run `npm run test:plants`, then inspect the archived/restore renders at phone and desktop widths.
 
 **Games discovery count (2026-12-16):** Corrected the Games unit discovery expectation from 34 to 35 to match existing pause coverage; no tests or assertions changed. The 35 unit tests pass. The browser suite could not run because Playwright Chromium is absent; installation was declined. Exact next step: rerun `npm run test:games` where Chromium is available.
