@@ -34,6 +34,7 @@ export function select(name, text, options, value) {
   label.append(el('span', 'form-label', text));
   const input = el('select', 'form-select');
   input.name = name;
+  input.setAttribute('aria-label', text);
   for (const [key, title] of options) {
     const option = el('option', '', title);
     option.value = key;
