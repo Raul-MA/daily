@@ -3,7 +3,7 @@
 ## Start Here
 
 - [Working rules](AGENTS.md), then [progress / resume](docs/progress.md). Work locally; remote publication, cloud setup, device acceptance and API token checks remain deferred.
-- [Implementation plan](docs/pwa-consolidation-plan.md) defines the gates. All seven native apps, shared shell, timestamp activities, EN/ES, recovery and offline updates pass full local verification. Stage 8 physical-device/API/coexistence and release acceptance remain deferred.
+- [Implementation plan](docs/pwa-consolidation-plan.md) defines the gates. Historical all-scope local runs passed; see progress for newer scoped results and remaining release, physical-device, API and coexistence checks.
 
 ## Commands
 
@@ -16,7 +16,7 @@
 
 - [Dashboard design](apps/daily/DESIGN.md): approved Home-only Periwinkle composition, priority and light/dark boundary; existing module designs stay independent.
 - `apps/daily/src/shell/sidebar*.js`, `sidebar.css`, `settings-hub.js`, `footer.js`: shared themed navigation and app settings directory, drawer/collapse behavior and compact footer; [platform](docs/platform.md) explains ownership.
-- [Checkpoint history](docs/implementation-history.md): archived evidence; current instructions remain in progress.
+- [Reports index](reports/README.md): selected evidence and source mappings; [checkpoint archives](docs/progress-history.md) retain superseded progress. Current instructions remain in progress.
 - [Source test mapping](reports/migration-test-inventory.md) and [provenance](reports/source-tests.json).
 - `scripts/test.mjs`: sequential orchestration; `scripts/discovery.mjs`: required test counts.
 - `packages/eslint-config/index.mjs`: one shared blocking policy.

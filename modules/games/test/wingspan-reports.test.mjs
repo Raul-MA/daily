@@ -43,6 +43,7 @@ test('Wingspan reports preserve tied categories, zero totals, archived names and
   assert.deepEqual(archived.leadingCategories, []);
   assert.equal(buildWingspanStats(data, { gameId: 'other' }).players.length, 0);
   assert.equal(buildWingspanStats(data, { playerId: 'third' }).players.length, 1);
+  assert.deepEqual(buildWingspanStats(data, { playerIds: [data.players[1].id] }).players.map(player => player.playerId), [data.players[1].id]);
   const { renderWingspanReports } = await import('../src/scoring/wingspan/reports-view.js');
   const html = renderWingspanReports(data, { filters: { gameId: 'removed-by-import', playerId: 'removed-player' } });
   assert.match(html, /Player 1/);

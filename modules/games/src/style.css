@@ -284,6 +284,81 @@
   display: grid;
   gap: 1rem;
 }
+[data-module="games"] .comparison-controls {
+  margin-bottom: 1rem;
+}
+[data-module="games"] .comparison-results,
+[data-module="games"] .comparison-results > section {
+  min-width: 0;
+}
+[data-module="games"] .comparison-controls > button {
+  justify-self: start;
+}
+[data-module="games"] .comparison-controls fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+[data-module="games"] .comparison-players {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+[data-module="games"] .comparison-players .check-row {
+  justify-content: start;
+}
+[data-module="games"] .comparison-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+[data-module="games"] .comparison-scroll-hint {
+  display: none;
+}
+[data-module="games"] .comparison-table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  min-width: 100%;
+}
+[data-module="games"] .comparison-table th,
+[data-module="games"] .comparison-table td {
+  border-bottom: 1px solid var(--line);
+  min-width: 7rem;
+  padding: 0.75rem;
+  text-align: right;
+}
+[data-module="games"] .comparison-table th:first-child {
+  left: 0;
+  min-width: 10rem;
+  position: sticky;
+  background: var(--surface);
+  text-align: left;
+}
+[data-module="games"] .comparison-results h2 {
+  margin: 0.75rem 0;
+}
+[data-module="games"] .comparison-details {
+  margin-top: 1rem;
+}
+[data-module="games"] .comparison-details summary {
+  cursor: pointer;
+  padding: 0.75rem 0;
+}
+[data-module="games"] .comparison-empty {
+  margin: 1rem 0;
+}
+@media (max-width: 600px) {
+  [data-module="games"] .comparison-scroll-hint {
+    display: block;
+    margin: 0.75rem 0 0;
+  }
+  [data-module="games"] .comparison-table th,
+  [data-module="games"] .comparison-table td {
+    min-width: 6rem;
+  }
+  [data-module="games"] .comparison-table th:first-child {
+    min-width: 8rem;
+  }
+}
 [data-module="games"] .resume-block,
 [data-module="games"] .list-row,
 [data-module="games"] .session-top {

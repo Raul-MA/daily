@@ -9,21 +9,27 @@ export function renderWingspanReports(data, { filters = {}, language = 'en' } = 
   const games = data.games.filter(game => isWingspan(game) || ids.has(game.id));
   if (!games.length) return '';
   const gameId = games.some(game => game.id === filters.gameId) ? filters.gameId : '';
-  const allPlayers = buildWingspanStats(data, { gameId }).players;
+  const allPlayers = buildWingspanStats(data, { gameId, playerIds: filters.playerIds }).players;
   const playerId = allPlayers.some(player => player.playerId === filters.playerId) ? filters.playerId : '';
-  const report = buildWingspanStats(data, { gameId, playerId });
+  const report = buildWingspanStats(data, { gameId, playerId, playerIds: filters.playerIds });
   const largest = Math.max(1, ...report.players.flatMap(player => Object.values(player.categories).map(metric => metric.average)));
   return `<section class="ledger-block wingspan-reports" data-testid="wingspan-reports">
     <h2>${copy('Wingspan category reports')}</h2>
     <p class="subtle">${copy('Averages compare points per completed game. Bird points are not bird counts.')}</p>
     <div class="wingspan-report-filters">
-      <label>${copy('Game')}<select data-testid="wingspan-report-game-filter">${option('', copy('All Wingspan games'), gameId)}${games.map(game => option(game.id, game.name, gameId)).join('')}</select></label>
+      ${renderGameFilter(games, gameId, filters.fixedGame, language)}
       <label>${copy('Player')}<select data-testid="wingspan-report-player-filter">${option('', copy('All players'), playerId)}${allPlayers.map(player => option(player.playerId, player.name, playerId)).join('')}</select></label>
     </div>
     <p>${copy('Scored games: {count}', { count: report.recordedSessions })}</p>
     <p class="subtle">${copy('Older games without category data: {count}', { count: report.uncategorizedSessions })}</p>
     <div class="wingspan-report-grid">${report.players.map(player => renderPlayerReport(player, language, largest)).join('') || `<p class="empty">${copy('Complete a Wingspan game to compare category scores here.')}</p>`}</div>
   </section>`;
+}
+
+function renderGameFilter(games, gameId, fixedGame, language) {
+  if (fixedGame) return '';
+  const copy = text => wingspanCopy(language, text);
+  return `<label>${copy('Game')}<select data-testid="wingspan-report-game-filter">${option('', copy('All Wingspan games'), gameId)}${games.map(game => option(game.id, game.name, gameId)).join('')}</select></label>`;
 }
 
 function renderPlayerReport(player, language, largest) {

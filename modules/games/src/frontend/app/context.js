@@ -19,5 +19,8 @@ export function createGameUI() { return {
   },
   headToHeadA: "",
   headToHeadB: "",
+  comparisonOpen: false,
+  comparisonGame: "",
+  comparisonPlayers: new Set(),
   toast: null
 }; }

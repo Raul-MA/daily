@@ -1,6 +1,6 @@
 # Implementation checkpoint history
 
-Historical evidence only. Session IDs, unfinished work and “next step” notes below describe earlier checkpoints and are superseded by [current progress](progress.md). Use that page for the current instruction, active verification and deferred gates. Intermediate Vite/TypeScript stages were replaced by native HTML/CSS/JavaScript; [platform](platform.md) describes the current technology.
+Historical evidence only. Session IDs, unfinished work and “next step” notes below describe earlier checkpoints and are superseded by [current progress](progress.md). Later progress snapshots are preserved in the [progress checkpoint archive](progress-history.md). Intermediate Vite/TypeScript stages were replaced by native HTML/CSS/JavaScript; [platform](platform.md) describes the current technology.
 
 ## Checkpoints and test history
 

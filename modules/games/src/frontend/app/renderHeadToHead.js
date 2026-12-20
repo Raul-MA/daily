@@ -11,6 +11,7 @@ export function renderHeadToHead(data, playerA, playerB, h2h) {
         <span>${copy("Matchup")}</span>
         <h2>${copy("Head to head")}</h2>
       </div>
+      <button type="button" data-testid="open-comparison">${copy("Compare players by game")}</button>
       <div class="split">
         <select data-testid="${testIds.headToHeadA}">
           ${data.players.map((player) => option(player.id, player.name, playerA)).join("")}

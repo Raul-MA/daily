@@ -21,6 +21,7 @@ The shared-device score tracker retains its original ledger interface and portab
 - Backup filenames and full original JSON format remain. Import is **replace-only**. Preview validates identities, versions, IDs, participants, rounds, scores, results and winner references before any write. Confirmation requires a recovery download, rejects stale previews and atomically replaces Games plus its activity state. Cancellation leaves all records intact. The previous root remains in `daily:v1:recovery`.
 
 - Wingspan base uses the same setup with 2–5 players and an explicit `wingspan_base` profile. Its versioned scorecard has no round rows; scoring, validation and category reports live in [the Wingspan feature](wingspan-plan.md). Existing totals/winners feed shared history and statistics. Older sessions without categories are excluded from category averages and shown in coverage.
+- Stats keeps generic records and links to a comparison view. Select one game and at least two players; results include completed competitive sessions containing every selection, even when other players participated. Outcomes are the saved result against the entire table, not a recalculated result among the selected players. Score averages and ranges exclude outcome-only sessions; the scored-game count exposes their sample size. Selection is transient and never writes records.
 
 ### Reuse for new scoring views
 

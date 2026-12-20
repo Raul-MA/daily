@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { openApp, createPlayer, createGame, testIds } from './helpers.js';
+import { openApp, createPlayer, createGame, openWingspanReports, testIds } from './helpers.js';
 import { readGameData } from './shared-data.js';
 
 async function setup(page) {
@@ -49,8 +49,9 @@ test('Wingspan finish saves all visible draft scores before calculating history 
   await page.getByTestId(testIds.historyItem).click();
   await expect(page.getByTestId('wingspan-total').first()).toHaveText('20');
   await page.getByTestId(testIds.navStats).first().click();
-  await expect(page.getByTestId('wingspan-report-player').first()).toContainText('Ada');
   await expect(page.getByTestId(testIds.statsView)).toContainText('20');
+  await openWingspanReports(page);
+  await expect(page.getByTestId('wingspan-report-player').first()).toContainText('Ada');
 });
 
 test('pausing Wingspan saves all draft scores before making the sheet read-only', async ({ page }) => {

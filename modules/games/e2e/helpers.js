@@ -94,3 +94,11 @@ export async function startScoreSession(page) {
     await page.getByTestId(testIds.playStart).click();
     await expect(page.getByTestId(testIds.activeSession)).toBeVisible();
 }
+export async function openWingspanReports(page) {
+    await expect(page.locator('[data-testid="open-comparison"], [data-testid="comparison-game"]')).toBeVisible();
+    if (await page.getByTestId('open-comparison').count()) await page.getByTestId('open-comparison').click();
+    await page.getByTestId('comparison-game').selectOption({ label: 'Wingspan' });
+    await page.getByTestId('comparison-player').nth(0).check();
+    await page.getByTestId('comparison-player').nth(1).check();
+    if (!await page.locator('.comparison-details').evaluate(node => node.open)) await page.locator('.comparison-details summary').click();
+}

@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { openApp, createPlayer, createGame, testIds } from './helpers.js';
+import { openApp, createPlayer, createGame, openWingspanReports, testIds } from './helpers.js';
 import { readGameData, confirmGameImport } from './shared-data.js';
 
 async function start(page) {
@@ -44,12 +44,14 @@ test('Wingspan corrections recompute reports and category JSON exports restore t
   await page.getByTestId('wingspan-category').first().press('Tab');
   await finish(page);
   await page.getByTestId(testIds.navStats).first().click();
+  await openWingspanReports(page);
   await expect(page.getByTestId('wingspan-report-player').first()).toContainText('100');
   await page.getByTestId(testIds.navSettings).first().click();
   await page.getByTestId(testIds.importInput).setInputFiles(path);
   await confirmGameImport(page);
   expect((await readGameData(page)).sessions[0]).toEqual(original);
   await page.getByTestId(testIds.navStats).first().click();
+  await openWingspanReports(page);
   await expect(page.getByTestId('wingspan-report-player').first()).not.toContainText('100');
 });
 
@@ -72,6 +74,7 @@ test('Wingspan scoring and reports survive offline reload and language remount w
   expect((await readGameData(page)).sessions[0].startedAt).toBe(startedAt);
   await finish(page);
   await page.getByTestId(testIds.navStats).first().click();
+  await openWingspanReports(page);
   await expect(page.getByTestId('wingspan-report-player').first()).toContainText('25');
 });
 

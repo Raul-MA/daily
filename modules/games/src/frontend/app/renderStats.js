@@ -1,5 +1,3 @@
-import { renderWingspanReports } from '../../scoring/wingspan/reports-view.js';
-import { currentLanguage } from './copy.js';
 import { copy } from './copy.js';
 import { renderHeadToHead } from './renderHeadToHead.js';
 import { buildStats } from '../../backend/features/stats.js';
@@ -9,8 +7,10 @@ import { headToHead } from './headToHead.js';
 import { testIds } from './testIds.js';
 import { renderPlayerRecords } from './renderPlayerRecords.js';
 import { renderGameRecords } from './renderGameRecords.js';
+import { renderComparison } from './renderComparison.js';
 
 export function renderStats(data) {
+  if (gameUI.ui.comparisonOpen) return renderComparison(data);
   const stats = buildStats(data);
   const playerA = selectedStatPlayer(data, gameUI.ui.headToHeadA);
   const playerB = selectedStatPlayer(data, gameUI.ui.headToHeadB, playerA);
@@ -20,7 +20,6 @@ export function renderStats(data) {
       <p>${copy("Stats")}</p>
       <h1>${copy("Records")}</h1>
     </section>
-    ${renderWingspanReports(data, { filters: { gameId: gameUI.ui.wingspanReportGame || '', playerId: gameUI.ui.wingspanReportPlayer || '' }, language: currentLanguage() })}
     ${renderHeadToHead(data, playerA, playerB, h2h)}
     <section class="records-section">
       <div class="section-heading">

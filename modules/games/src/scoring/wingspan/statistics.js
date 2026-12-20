@@ -10,7 +10,8 @@ export function buildWingspanStats(data, filters = {}) {
   const byPlayer = new Map();
   for (const session of recorded) {
     for (const participant of session.participants) {
-      if (!filters.playerId || filters.playerId === participant.playerId) addResult(byPlayer, { data, session, participant });
+      if ((!filters.playerId || filters.playerId === participant.playerId) &&
+          (!filters.playerIds || filters.playerIds.includes(participant.playerId))) addResult(byPlayer, { data, session, participant });
     }
   }
   return {

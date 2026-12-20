@@ -44,9 +44,9 @@ Integration is explicit at existing game normalization/editor, session creation/
 
 ### Reports
 
-Games Stats contains a dedicated Wingspan section backed by `statistics.js`, separate from generic cross-game records. The section reads only completed sessions whose snapshot mode/profile is Wingspan base and whose scorecard is complete. Active/reopened sessions are excluded until completed again. Existing generic wins, totals, duration and head-to-head reports use the same derived totals and saved winners as the score sheet.
+The generic Games Stats page links to the game-and-player comparison view; Wingspan categories appear only there when a Wingspan game is selected. The comparison first limits history to completed competitive sessions containing every selected player, including sessions with additional participants. The category section reads complete Wingspan-base scorecards from that matched set. Active/reopened sessions are excluded until completed again. Generic wins, totals and head-to-head reports use the same derived totals and saved winners as the score sheet.
 
-Report controls: all Wingspan-base catalog entries or one selected game, and all players or one selected player. Filters whose IDs disappear after import fall back to all available records. Group by stable player ID, including archived participants; use saved name snapshots when a current record is unavailable. Display the completed-game sample size and coverage of historical sessions without category data.
+Comparison controls select one catalog game and two or more players, including archived records. Group by stable player ID. Display the completed-game sample size and coverage of historical sessions without category data. The optional detailed report may further filter the selected players; it cannot add participants outside the comparison.
 
 For every player/category calculate:
 
@@ -54,7 +54,7 @@ For every player/category calculate:
 - Share of recorded points: category sum divided by the sum of all six category totals across included games. A zero denominator displays no percentage.
 - Largest average category, preserving tied categories, described as a scoring contribution rather than a strategy judgement.
 
-Comparison uses side-by-side player breakdowns that stack on narrow screens. Each shows completed-game count, six category averages and labeled horizontal meters on a shared scale, plus exact category totals, bests and pooled point shares. The player filter focuses the same breakdown on one player. Reuse the existing Games visual language. EN/ES labels and decimal formatting follow the shared locale.
+Comparison tables show side-by-side outcomes, score ranges and six category averages, with horizontal scrolling on narrow screens. The optional detailed breakdown retains completed-game counts, category totals, bests, pooled shares and meters. EN/ES labels and decimal formatting follow the shared locale.
 
 Examples of supported statements: “Ana averages 31.5 bird points over 4 games” and “Eggs contribute 22% of Luis's recorded points.” Sample sizes remain explicit. Reports do not claim how many birds were played or infer intentional strategy. Bird count would require an additional non-scoring field, outside this proposal.
 
@@ -62,7 +62,7 @@ Examples of supported statements: “Ana averages 31.5 bird points over 4 games�
 
 - Generic game normalization retains its existing optional-bound coercion; only Wingspan fixes the 2–5 bounds. Inline-created players remain unselected when all five slots are already taken.
 - Unknown category data is not zero; explicit zero is valid. No historical category breakdown may be invented from a total score.
-- Compare per-game averages by default, rather than cumulative totals that favor frequent players. Averages describe different games, not matched opponents or causal strategy effects.
+- Compare per-game averages by default, rather than cumulative totals that favor frequent players. All selected players shared each included session; additional opponents may also have played. The numbers do not imply causal strategy effects.
 - Aggregate point shares use pooled points, not an unweighted average of session percentages. Each included participant contributes once per session.
 - Use the session profile, not current catalog settings or names, to select scoring and report behavior. Multiple Wingspan catalog entries can be combined only because they share this base profile.
 - Keep rounding in presentation. Recompute reports from source history after edits/import/recompletion so stale aggregates cannot survive corrections.

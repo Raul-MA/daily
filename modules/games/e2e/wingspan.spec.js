@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { openApp, createPlayer, createGame, testIds } from './helpers.js';
+import { openApp, createPlayer, createGame, openWingspanReports, testIds } from './helpers.js';
 import { readGameData } from './shared-data.js';
 
 async function setup(page, language = 'en', count = 2) {
@@ -58,10 +58,20 @@ test('Wingspan uses existing setup, saves categories through reload and history,
   await expect(page.getByTestId('wingspan-total').first()).toHaveText('68');
   await expect(page.getByTestId('wingspan-category')).toHaveCount(0);
   await page.getByTestId(testIds.navStats).first().click();
+  await openWingspanReports(page);
+  await expect(page.getByTestId('comparison-wingspan')).toContainText('Eggs');
+  await expect(page.getByTestId('comparison-wingspan').locator('table')).toContainText('12');
+  await expect(page.getByTestId('comparison-wingspan').locator('table')).toContainText('20');
   await expect(page.getByTestId('wingspan-reports')).toContainText('Bird points');
   await page.screenshot({ path: 'reports/games-wingspan-reports-desktop.png', fullPage: true });
   await page.setViewportSize({ width: 320, height: 740 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  const tableRegion = page.getByTestId('comparison-wingspan').locator('.comparison-scroll');
+  await expect(page.getByText('Scroll sideways to see every player.').first()).toBeVisible();
+  expect(await tableRegion.evaluate(node => {
+    node.scrollLeft = node.scrollWidth;
+    return node.scrollLeft > 0;
+  })).toBe(true);
   await page.screenshot({ path: 'reports/games-wingspan-reports-phone.png', fullPage: true });
   await page.setViewportSize({ width: 1280, height: 900 });
   await expect(page.getByTestId('wingspan-report-player').first()).toContainText('30');
@@ -102,6 +112,7 @@ test('Wingspan Spanish phone flow requires completed categories and resolves tie
   expect(data.sessions[0].winnerPlayerIds).toEqual([data.players[1].id]);
   await page.getByRole('button', { name: 'Apps', exact: true }).click();
   await page.getByTestId(testIds.navStats).last().click();
+  await openWingspanReports(page);
   await expect(page.getByTestId('wingspan-reports')).toContainText('Puntos de aves');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
