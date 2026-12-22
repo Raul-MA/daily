@@ -9,6 +9,8 @@ Updated: 2026-12-22. Work locally; remote publication, hosting and deployment re
 - **Plants dashboard archiving:** Archived plants are filtered from pending-care tasks; the dashboard regression and source mapping are current. Plants passes 33 unit / 27 browser tests, and General passes 85 unit / 51 browser tests. Targeted ESLint and JavaScript syntax checks pass. Phone/desktop archive/restore visual review remains unverified.
 - **Repository lint:** `npm run lint` fails on pre-existing untracked skill-tooling files under `.agents/` and `.codex/`; no exclusions or weakened rules. The latest scoped lint passes, not the repository-wide release gate.
 
+- **Coffee French Press:** Implemented locally as a drink type with dose, grind setting, grinder, press model, water, steep time (m:ss) and coffee out; equipment limited to Grinder and French press. Coffee passes 33 unit / 48 browser tests; scoped lint passes. Phone/desktop visual review of the French Press form is unverified.
+
 ## Remaining gates
 
 - Full release verification must be rerun on the intended release state; previous full and scoped results are checkpoint evidence, not proof for later changes.
@@ -17,7 +19,7 @@ Updated: 2026-12-22. Work locally; remote publication, hosting and deployment re
 
 ## Exact next step
 
-Inspect plant archive/restore at phone and desktop widths. Record the results here before treating that work as visually verified.
+Inspect plant archive/restore and the Coffee French Press form at phone and desktop widths. Record the results here before treating that work as visually verified.
 
 For this session, the unpacked libraries are under `/home/codespace/.copilot/session-state/095cdf3a-33cb-44e6-9e8a-679d30856e6b/files/chromium-libs/root/usr/lib/x86_64-linux-gnu`; set `LD_LIBRARY_PATH` to that directory for the command. This path is temporary and may not exist in another session.
 

@@ -26,6 +26,10 @@ Search bean names, drink names and both note fields with case/diacritic-insensit
 
 Individual equipment selectors live in a disclosure after Coffee; its summary reflects the current portafilter. Settings owns editable categories, items, defaults and archive controls. Use the same standard controls as Gallery/Daily, one column on phones so model names remain readable. Saved details show historical names even after gear is renamed or archived. [Equipment behavior](docs/equipment.md) owns storage and compatibility rules.
 
+## French Press
+
+Choosing French Press in Drink type swaps Brew to dose, coffee out (ml), grind setting, water and steep time (m:ss), hides shot time, Preparation controls and Appearance, and limits Equipment to Grinder and French press. Other sections, History and Detail stay shared.
+
 ## States
 
 Retain shared drafts, conflicts, validation, translated errors and toasts. Inline beans use the existing domain API, select only after successful persistence and preserve the coffee form on failure. Disclosures and quick-bean visibility survive language remounts in route UI state. Search/filter values and expansion survive detail/back navigation in the Coffee context; they do not enter exported records. Keyboard focus, selection, caret, range and segmented controls follow the theme. Reduced-motion users get immediate section jumps.

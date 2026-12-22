@@ -71,6 +71,22 @@ export function formatSecondsValue(value) {
   return formatValueWithUnit(value, "s");
 }
 
+export function entryTimeLabel(entry) {
+  if (entry.brew.drinkType === "french_press") return formatSteepTime(entry.brew.steepSeconds) || "-";
+  return formatSecondsValue(entry.brew.shotTimeSeconds);
+}
+
+export function formatSteepTime(seconds) {
+  const total = Number(seconds);
+  if (seconds === "" || seconds === null || seconds === undefined || !Number.isFinite(total)) return "";
+  return `${Math.floor(total / 60)}:${String(Math.round(total % 60)).padStart(2, "0")}`;
+}
+
+export function parseSteepTime(text) {
+  const match = /^\s*(\d{1,3}):([0-5]\d)\s*$/.exec(text ?? "");
+  return match ? Number(match[1]) * 60 + Number(match[2]) : null;
+}
+
 export function metric(label, value) {
   return `<div class="metric"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`;
 }

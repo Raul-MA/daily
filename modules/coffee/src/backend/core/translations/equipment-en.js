@@ -1,5 +1,5 @@
 export default {
-  eqTitle: 'Equipment', eqLogHint: 'Your defaults are selected. Changes apply only to this coffee.',
+  eqTitle: 'Equipment', eqDefaults: 'Defaults', eqLogHint: 'Your defaults are selected. Changes apply only to this coffee.',
   eqEditHint: 'Equipment recorded for this coffee. Changes apply only to this coffee.',
   eqSettingsHint: 'Add your equipment, choose defaults and keep past coffees unchanged.',
   eqNone: 'Not used / not specified', eqNewCategory: 'New category', eqAddCategory: 'Add category',
@@ -9,7 +9,7 @@ export default {
   eqRename: '{name} name', eqArchive: 'Archive', eqRestore: 'Restore', eqSaved: 'Equipment saved.',
   eqArchived: 'Archived', eqGrind: 'Grind setting', eqUsed: 'Equipment used',
   eqMachine: 'Machine', eqGrinder: 'Grinder', eqPortafilter: 'Portafilter', eqBasket: 'Basket',
-  eqTamper: 'Tamper', eqWdt: 'WDT', eqDistributor: 'Distributor', eqPuckScreen: 'Puck screen',
+  eqTamper: 'Tamper', eqWdt: 'WDT', eqDistributor: 'Distributor', eqFrenchPress: 'French press', eqPuckScreen: 'Puck screen',
   eqInvalid: 'Invalid equipment data.', eqEnterName: 'Enter an equipment name.',
   eqDuplicateCategory: 'This equipment category already exists.', eqDuplicateItem: 'This equipment item already exists.',
   eqUnknownCategory: 'Unknown equipment category.', eqChoose: 'Choose available equipment.',

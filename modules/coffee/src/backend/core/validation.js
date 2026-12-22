@@ -4,7 +4,7 @@ const tasteEnums = {
   sweetness: ['low', 'medium', 'high', null], acidity: ['low', 'medium', 'high', null], bitterness: ['low', 'medium', 'high', null],
   body: ['thin', 'medium', 'heavy', null], aftertasteDuration: ['short', 'lingering', null], aftertasteQuality: ['pleasant', 'harsh', null], balance: ['sour', 'balanced', 'bitter', null],
 };
-const drinkTypes = ['espresso', 'americano', 'flat_white', 'cappuccino', 'latte', 'cortado', 'macchiato'];
+const drinkTypes = ['espresso', 'americano', 'flat_white', 'cappuccino', 'latte', 'cortado', 'macchiato', 'french_press'];
 function isObject(value) { return value && typeof value === 'object' && !Array.isArray(value); }
 function isOptionalNumber(value) { return value === null || value === undefined || value === '' || Number.isFinite(Number(value)); }
 function isSafeId(value) { return typeof value === 'string' && /^[A-Za-z0-9_-]+$/.test(value); }
@@ -44,7 +44,7 @@ export function validateEntry(entry) {
   const groups = ['meta', 'grind', 'prep', 'brew', 'visual', 'taste'];
   if (!groups.every(group => isObject(entry[group]))) return ['Entry fields must be objects.'];
   if (typeof entry.meta.brewedAt !== 'string' || !Number.isFinite(Date.parse(entry.meta.brewedAt))) return ['Entry requires a valid brewed date.'];
-  const numeric = [['grind', 'doseG', 'Dose'], ['grind', 'grindSetting', 'Grind setting'], ['brew', 'shotTimeSeconds', 'Shot time'], ['brew', 'yieldValue', 'Yield']];
+  const numeric = [['grind', 'doseG', 'Dose'], ['grind', 'grindSetting', 'Grind setting'], ['brew', 'shotTimeSeconds', 'Shot time'], ['brew', 'steepSeconds', 'Steep time'], ['brew', 'yieldValue', 'Yield']];
   const addIns = [['brew', 'waterMl', 'Water ml'], ['brew', 'milkMl', 'Milk ml']];
   return [...identityErrors(entry), ...numericErrors(entry, numeric), ...brewErrors(entry), ...numericErrors(entry, addIns), ...tasteErrors(entry), ...scoreErrors(entry.taste?.overallScore)];
 }

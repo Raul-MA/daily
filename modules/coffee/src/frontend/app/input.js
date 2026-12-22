@@ -1,4 +1,5 @@
 import { getSettings } from '../../backend/features/settings.js';
+import { parseSteepTime } from "./format.js";
 import { readEquipment, equipmentPrep } from './equipment-form.js';
 
 export function readEntryForm(form) {
@@ -18,6 +19,7 @@ export function readEntryForm(form) {
     brew: {
       drinkType: data.get("drinkType"),
       shotTimeSeconds: data.get("shotTimeSeconds"),
+      steepSeconds: parseSteepTime(data.get("steepTime")),
       yieldValue: data.get("yieldValue"),
       yieldUnit: data.get("yieldUnit"),
       waterMl: data.get("waterMl"),

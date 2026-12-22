@@ -3,7 +3,7 @@ import { getBeanPresets } from '../../backend/features/beans.js';
 import { getSettings, updateSettings } from '../../backend/features/settings.js';
 import { tr, drinkTypeOptions } from './copy.js';
 import { coffee } from './context.js';
-import { pageHeader, emptyState, formatDate, formatGramValue, formatRatio, formatValueWithUnit, formatSecondsValue, grinderLabel } from './format.js';
+import { pageHeader, emptyState, formatDate, formatGramValue, formatRatio, formatValueWithUnit, entryTimeLabel, grinderLabel } from './format.js';
 import { testIds } from './testIds.js';
 import { escapeHtml, selectInput, numberInput, textInput } from '../components/components.js';
 import { sortEntries, filterEntries } from '../../backend/features/entries.js';
@@ -131,7 +131,7 @@ export function compactEntryRow(entry, bean) {
         ${compactMetric(grinderLabel(entry), entry.grind.grindSetting ?? "-")}
         ${compactMetric(tr("labelYield"), formatValueWithUnit(entry.brew.yieldValue, entry.brew.yieldUnit))}
         ${compactMetric(tr("labelRatio"), formatRatio(entry.brew.ratio))}
-        ${compactMetric(tr("labelTime"), formatSecondsValue(entry.brew.shotTimeSeconds))}
+        ${compactMetric(tr("labelTime"), entryTimeLabel(entry))}
         ${compactMetric(tr("labelScore"), entry.taste.overallScore ?? "-")}
       </span>
     </button>

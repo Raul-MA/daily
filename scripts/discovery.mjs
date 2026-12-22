@@ -1,6 +1,6 @@
 import { globSync, readFileSync } from 'node:fs';
 
-const expected = { general: 85, plants: 33, coffee: 47, games: 49, 'time-budget': 25, piano: 84, reading: 60, whatsapp: 12 };
+const expected = { general: 85, plants: 33, coffee: 48, games: 49, 'time-budget': 25, piano: 84, reading: 60, whatsapp: 12 };
 
 export function discover(module) {
   const browser = ['coffee', 'games', 'time-budget'].includes(module);
@@ -30,7 +30,7 @@ export function discoverBrowser(module) {
 }
 
 export function discoverDomainUnit(module) {
-  const expectedCounts = { coffee: 32, games: 37, 'time-budget': 23 };
+  const expectedCounts = { coffee: 33, games: 37, 'time-budget': 23 };
   const files = globSync(`modules/${module}/test/*.test.mjs`).sort();
   const count = files.reduce((sum, file) => sum + [...readFileSync(file, 'utf8').matchAll(/^test\(/gm)].length, 0);
   if (count !== expectedCounts[module]) throw new Error(`${module} unit discovery mismatch: expected ${expectedCounts[module]}, found ${count}`);

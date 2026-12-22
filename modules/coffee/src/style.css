@@ -874,3 +874,6 @@
   [data-module="coffee"] .bean-row > span { grid-column: 1 / -1; padding-right: 0; }
 }
 [data-module="coffee"] button:disabled { opacity: .45; cursor: default; }
+[data-module="coffee"] .method-group {
+  display: contents;
+}

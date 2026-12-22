@@ -5,7 +5,7 @@ import { isGallery } from './gallery-layout.js';
 import { getBeanPresets } from '../../backend/features/beans.js';
 import { compactMetric, refreshHistory } from './history.js';
 import { formatDrinkType } from './composition.js';
-import { formatGramValue, formatValueWithUnit, formatSecondsValue } from './format.js';
+import { formatGramValue, formatValueWithUnit, entryTimeLabel } from './format.js';
 import { testIds } from './testIds.js';
 
 export function enhanceHistory() {
@@ -59,7 +59,7 @@ export function galleryEntryRow(entry, bean) {
   return `<button class="entry-row gallery-entry-row" type="button" data-entry="${escapeHtml(entry.id)}" data-testid="${testIds.entryRow}">
     <span class="gallery-entry-name"><strong>${escapeHtml(bean ? `${bean.brand} / ${bean.blend}` : tr('fallbackMissingBean'))}</strong><em>${escapeHtml(formatDrinkType(entry.brew.drinkType))} · ${escapeHtml(time)}</em></span>
     <span class="gallery-entry-score">${escapeHtml(score)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span>
-    <span class="gallery-entry-metrics">${compactMetric(tr('labelDose'), formatGramValue(entry.grind.doseG))}${compactMetric(tr('labelYield'), formatValueWithUnit(entry.brew.yieldValue, entry.brew.yieldUnit))}${compactMetric(tr('labelTime'), formatSecondsValue(entry.brew.shotTimeSeconds))}</span></button>`;
+    <span class="gallery-entry-metrics">${compactMetric(tr('labelDose'), formatGramValue(entry.grind.doseG))}${compactMetric(tr('labelYield'), formatValueWithUnit(entry.brew.yieldValue, entry.brew.yieldUnit))}${compactMetric(tr('labelTime'), entryTimeLabel(entry))}</span></button>`;
 }
 
 export function historyRows(entries, beanMap, row) {

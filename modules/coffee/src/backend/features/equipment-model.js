@@ -1,16 +1,21 @@
-import { initialEquipment, prepEquipment, equipmentSnapshot } from './equipment-defaults.js';
+import { initialEquipment, prepEquipment, equipmentSnapshot, frenchPressCategory, frenchPressCategoryId, methodUsesCategory } from './equipment-defaults.js';
 
 export function upgradeEquipment(data) {
-  const catalog = data.equipmentCatalog ?? initialEquipment(data.settings);
+  const catalog = withFrenchPress(data.equipmentCatalog ?? initialEquipment(data.settings));
   const entries = data.entries.map(entry => fillLegacyEquipment(entry, catalog));
   return { ...data, equipmentCatalog: catalog, entries };
+}
+
+function withFrenchPress(catalog) {
+  if (catalog.categories.some(category => category.id === frenchPressCategoryId)) return catalog;
+  return { ...catalog, categories: [...catalog.categories, frenchPressCategory(catalog.categories)] };
 }
 
 function fillLegacyEquipment(entry, catalog) {
   const previous = entry.equipment ?? {};
   const equipment = { ...previous };
   for (const [id, fallback] of Object.entries(catalog.legacyDefaults)) {
-    if (Object.hasOwn(previous, id)) continue;
+    if (Object.hasOwn(previous, id) || !methodUsesCategory(entry.brew?.drinkType, id)) continue;
     equipment[id] = legacySelection(entry, id, fallback);
   }
   return { ...entry, equipment };
@@ -67,7 +72,7 @@ export function applyEntryEquipment(entry, input, previous, catalog) {
     if (usesLegacyFlag(input, category, flag)) equipment[category] = legacyPrepChoice(entry.prep[flag], category, equipment[category], catalog);
     entry.prep[flag] = Boolean(equipment[category]);
   }
-  entry.equipment = equipment;
+  entry.equipment = Object.fromEntries(Object.entries(equipment).filter(([id]) => methodUsesCategory(entry.brew.drinkType, id)));
 }
 
 function usesLegacyFlag(input, category, flag) {

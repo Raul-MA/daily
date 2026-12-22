@@ -20,7 +20,7 @@ function calculateCompositionRatio(addInMl, yieldValue) {
 function importedComposition(brew, drinkType) {
   const milk = ['flat_white', 'cappuccino', 'latte', 'cortado', 'macchiato'].includes(drinkType);
   return {
-    waterMl: drinkType === 'americano' ? numberOrNull(brew.waterMl) : null,
+    waterMl: ['americano', 'french_press'].includes(drinkType) ? numberOrNull(brew.waterMl) : null,
     milkMl: milk ? numberOrNull(brew.milkMl) : null,
     milkBrand: milk ? brew.milkBrand || '' : '', milkType: milk ? brew.milkType || '' : '',
   };

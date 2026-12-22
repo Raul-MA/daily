@@ -1,6 +1,7 @@
 import { getEquipmentCatalog } from '../../backend/features/equipment.js';
 import { entryEquipment } from '../../backend/features/equipment-model.js';
-import { prepEquipment } from '../../backend/features/equipment-defaults.js';
+import { updateMethodFields, currentDrinkType } from './method.js';
+import { prepEquipment, isFrenchPress, frenchPressCategoryId } from '../../backend/features/equipment-defaults.js';
 import { coffee } from './context.js';
 import { tr } from './copy.js';
 import { equipmentCategoryLabel } from './equipment-copy.js';
@@ -13,8 +14,9 @@ export function mountEquipmentForm(entry) {
   const categories = catalog.categories.filter(category => !category.archived || selected[category.id]);
   const panel = document.createElement('details');
   panel.className = 'equipment-log';
+  panel.dataset.newEntry = entry ? 'false' : 'true';
   panel.open = Boolean(coffee.ui.equipmentOpen);
-  panel.innerHTML = `<summary>${escapeHtml(tr('eqTitle'))}<span>${escapeHtml(selected.portafilter?.itemName ?? '')}</span></summary>
+  panel.innerHTML = `<summary>${escapeHtml(tr('eqTitle'))}<span>${escapeHtml(equipmentSummary(selected, entry))}</span></summary>
     <p class="quiet">${escapeHtml(tr(entry ? 'eqEditHint' : 'eqLogHint'))}</p><div class="equipment-fields">${categories.map(category => gearField(category, selected[category.id], catalog)).join('')}</div>`;
   const main = coffee.host.querySelector('#gallery-coffee') ?? coffee.host.querySelector('#entry-form > .specimen-section');
   main.after(panel);
@@ -24,11 +26,20 @@ export function mountEquipmentForm(entry) {
   refreshEquipmentForm();
 }
 
+function summaryCategory() {
+  return isFrenchPress(currentDrinkType()) ? frenchPressCategoryId : 'machine';
+}
+
+function equipmentSummary(selected, entry) {
+  const category = entry ? 'portafilter' : summaryCategory();
+  return selected[category]?.itemName ?? tr('eqNone');
+}
+
 function gearField(category, selected, catalog) {
   const items = catalog.items.filter(item => item.categoryId === category.id && (!item.archived || selected?.itemId === item.id));
   const label = equipmentCategoryLabel(category);
   const options = [{ value: '', label: tr('eqNone') }, ...items.map(item => ({ value: item.id, label: item.name }))];
-  return `<div class="equipment-field"><label for="equipment-${category.id}">${escapeHtml(label)}</label>${selectInput({ id: `equipment-${category.id}`, value: selected?.itemId ?? '', options })}</div>`;
+  return `<div class="equipment-field" data-category="${escapeHtml(category.id)}"><label for="equipment-${category.id}">${escapeHtml(label)}</label>${selectInput({ id: `equipment-${category.id}`, value: selected?.itemId ?? '', options })}</div>`;
 }
 
 function syncPrep(select) {
@@ -59,13 +70,23 @@ function updateGrinderLabel() {
 
 export function refreshEquipmentForm() {
   updateGrinderLabel();
-  const select = coffee.host.querySelector('#equipment-portafilter');
+  updateMethodFields();
+  const select = coffee.host.querySelector(isFrenchPress(currentDrinkType()) ? `#equipment-${frenchPressCategoryId}` : '#equipment-portafilter');
   const summary = coffee.host.querySelector('.equipment-log > summary > span');
-  if (select && summary) summary.textContent = select.value ? select.selectedOptions[0].textContent : tr('eqNone');
+  if (summary && coffee.host.querySelector('.equipment-log')?.dataset.newEntry === 'true') {
+    summary.textContent = defaultSummary();
+  } else if (select && summary) {
+    summary.textContent = select.value ? select.selectedOptions[0].textContent : tr('eqNone');
+  }
+}
+
+function defaultSummary() {
+  const select = coffee.host.querySelector(`#equipment-${summaryCategory()}`);
+  return select?.value ? select.selectedOptions[0].textContent : tr('eqNone');
 }
 
 export function readEquipment(form) {
-  return Object.fromEntries([...form.querySelectorAll('.equipment-log select')].map(select => [select.id.slice('equipment-'.length), select.value || null]));
+  return Object.fromEntries([...form.querySelectorAll('.equipment-log select')].filter(select => !select.closest('[hidden]')).map(select => [select.id.slice('equipment-'.length), select.value || null]));
 }
 
 export function equipmentPrep(data, previous) {

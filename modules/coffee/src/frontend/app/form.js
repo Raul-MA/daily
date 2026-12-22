@@ -23,7 +23,7 @@ import { setRoute, goToExportSettings } from './navigation.js';
 import { isGallery } from './gallery-layout.js';
 import { enhanceEntryForm, showEntryError } from './gallery-form.js';
 import { translateMessage } from '../../backend/core/i18n.js';
-import { mountEquipmentForm } from './equipment-form.js';
+import { mountEquipmentForm, refreshEquipmentForm } from './equipment-form.js';
 
 export function renderEntryForm(entry = null) {
   const beans = getBeanPresets();
@@ -108,7 +108,10 @@ export function wireEntryForm(entry) {
   listen("#beanSearch", "change", syncBeanPicker);
   listen("#clear-bean", "click", clearBeanPicker);
   if (!isGallery()) listen("#manage-beans", "click", () => setRoute("settings"));
-  listen("#drinkType", "change", updateCompositionFields);
+  listen("#drinkType", "change", () => {
+    updateCompositionFields();
+    refreshEquipmentForm();
+  });
   coffee.host.querySelectorAll("[data-taste-help]").forEach((button) => {
     button.addEventListener("click", () => openTasteHelp(button.dataset.tasteHelp, button));
   });

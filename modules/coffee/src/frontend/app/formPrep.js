@@ -3,7 +3,7 @@ import { section, fieldRow, toggle, numberInput, selectInput } from '../componen
 import { tr } from './copy.js';
 
 export function formPrep(entry, settings) {
-  return section(tr("sectionPrep"), `
+  return section(tr("sectionPrep"), `<div class="method-group" data-method="espresso">
         ${settings.tools.wdt ? fieldRow({ id: "wdtUsed", label: tr("labelWdtUsed"), control: toggle({ id: "wdtUsed", checked: entryValue(entry, "prep", "wdtUsed", true) }) }) : ""}
         ${settings.tools.distributor ? fieldRow({ id: "distributorUsed", label: tr("labelDistributorUsed"), control: toggle({ id: "distributorUsed", checked: entryValue(entry, "prep", "distributorUsed", false) }) }) : ""}
         ${settings.tools.distributor ? fieldRow({ id: "distributorPasses", label: tr("labelDistributorPasses"), control: numberInput({ id: "distributorPasses", value: entryValue(entry, "prep", "distributorPasses", ""), step: "1", min: "0" }) }) : ""}
@@ -18,5 +18,5 @@ export function formPrep(entry, settings) {
           { value: "clean_new", label: tr("optionCleanNew") },
           { value: "stained", label: tr("optionStained") }
         ] }) }) : ""}
-      `, tr("captionWorkflow"));
+      </div>`, tr("captionWorkflow"));
 }

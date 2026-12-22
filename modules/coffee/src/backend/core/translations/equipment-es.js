@@ -1,5 +1,5 @@
 export default {
-  eqTitle: 'Equipo', eqLogHint: 'Tus valores predeterminados están seleccionados. Los cambios solo afectan a este café.',
+  eqTitle: 'Equipo', eqDefaults: 'Predeterminados', eqLogHint: 'Tus valores predeterminados están seleccionados. Los cambios solo afectan a este café.',
   eqEditHint: 'Equipo registrado para este café. Los cambios solo afectan a este café.',
   eqSettingsHint: 'Añade tu equipo y elige valores predeterminados sin cambiar los cafés anteriores.',
   eqNone: 'No usado / sin especificar', eqNewCategory: 'Nueva categoría', eqAddCategory: 'Añadir categoría',
@@ -9,7 +9,7 @@ export default {
   eqRename: 'Nombre de {name}', eqArchive: 'Archivar', eqRestore: 'Restaurar', eqSaved: 'Equipo guardado.',
   eqArchived: 'Archivado', eqGrind: 'Ajuste de molienda', eqUsed: 'Equipo utilizado',
   eqMachine: 'Máquina', eqGrinder: 'Molino', eqPortafilter: 'Portafiltro', eqBasket: 'Canastilla',
-  eqTamper: 'Prensador', eqWdt: 'WDT', eqDistributor: 'Distribuidor', eqPuckScreen: 'Filtro de puck',
+  eqTamper: 'Prensador', eqWdt: 'WDT', eqDistributor: 'Distribuidor', eqFrenchPress: 'Prensa francesa', eqPuckScreen: 'Filtro de puck',
   eqInvalid: 'Los datos del equipo no son válidos.', eqEnterName: 'Introduce un nombre para el equipo.',
   eqDuplicateCategory: 'Esta categoría de equipo ya existe.', eqDuplicateItem: 'Este equipo ya existe en la categoría.',
   eqUnknownCategory: 'La categoría de equipo no existe.', eqChoose: 'Elige un equipo disponible.',

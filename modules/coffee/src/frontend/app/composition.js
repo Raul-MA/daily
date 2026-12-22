@@ -2,6 +2,7 @@ import { drinkTypes } from './constants.js';
 import { tr } from './copy.js';
 import { withUnit, formatCompositionRatio, formatRatio } from './format.js';
 import { coffee } from './context.js';
+import { updateMethodFields, currentDrinkType } from './method.js';
 
 export function getDrinkConfig(drinkType) {
   return drinkTypes.find((type) => type.value === drinkType) || drinkTypes[0];
@@ -24,6 +25,7 @@ export function compositionDetailItems(entry) {
       [tr("labelWaterCoffee"), formatCompositionRatio(entry.brew.compositionRatio)]
     ];
   }
+  if (kind === "press") return [[tr("labelWater"), withUnit(entry.brew.waterMl, "ml")]];
   if (kind === "milk") {
     return [
       [tr("labelMilk"), withUnit(entry.brew.milkMl, "ml")],
@@ -36,14 +38,15 @@ export function compositionDetailItems(entry) {
 }
 
 export function updateCompositionFields() {
-  const kind = getCompositionKind(coffee.host.querySelector("#drinkType")?.value || "espresso");
+  const kind = getCompositionKind(currentDrinkType());
   coffee.host.querySelectorAll("[data-composition-field]").forEach((row) => {
-    row.hidden = row.dataset.compositionField !== kind;
+    row.hidden = !row.dataset.compositionField.split(" ").includes(kind);
   });
   const previewRow = coffee.host.querySelector("#composition-preview-row");
-  if (previewRow) previewRow.hidden = !kind;
+  if (previewRow) previewRow.hidden = kind !== "water" && kind !== "milk";
   const label = coffee.host.querySelector("#composition-ratio-label");
   if (label) label.textContent = kind === "water" ? tr("labelWaterCoffee") : tr("labelMilkCoffee");
+  updateMethodFields();
   updateCompositionRatioPreview();
 }
 
@@ -57,7 +60,7 @@ export function updateRatioPreview() {
 }
 
 export function updateCompositionRatioPreview() {
-  const kind = getCompositionKind(coffee.host.querySelector("#drinkType")?.value || "espresso");
+  const kind = getCompositionKind(currentDrinkType());
   const output = Number(coffee.host.querySelector("#yieldValue")?.value);
   const addIn = Number(coffee.host.querySelector(kind === "water" ? "#waterMl" : "#milkMl")?.value);
   const ratio = compositionRatio(kind, output, addIn);

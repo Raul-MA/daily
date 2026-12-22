@@ -6,6 +6,20 @@ export const equipmentTypes = [
   ['distributor', 'Distributor', 'Distributor'], ['puckScreen', 'Puck screen', 'Puck screen'],
 ];
 
+export const frenchPressCategoryId = 'frenchPress';
+const pressCategories = ['grinder', frenchPressCategoryId];
+
+export function isFrenchPress(drinkType) { return drinkType === 'french_press'; }
+
+export function methodUsesCategory(drinkType, categoryId) {
+  return isFrenchPress(drinkType) ? pressCategories.includes(categoryId) : categoryId !== frenchPressCategoryId;
+}
+
+export function frenchPressCategory(categories = []) {
+  const taken = categories.some(category => category.name.trim().toLowerCase() === 'french press');
+  return { id: frenchPressCategoryId, name: taken ? 'French Press (built-in)' : 'French Press', defaultItemId: null, archived: false };
+}
+
 export function equipmentSnapshot(category, item) {
   return item ? { itemId: item.id, itemName: item.name, categoryName: category.name } : null;
 }
@@ -17,5 +31,6 @@ export function initialEquipment(settings) {
     const defaultItemId = Object.hasOwn(prepEquipment, id) ? null : `equipment-${id}-original`;
     return { id, name, defaultItemId: id === 'wdt' && settings.tools.wdt ? 'equipment-wdt-original' : defaultItemId, archived: false };
   });
+  categories.push(frenchPressCategory(categories));
   return { version: 1, categories, items, legacyDefaults: Object.fromEntries(categories.map(category => [category.id, equipmentSnapshot(category, items.find(item => item.categoryId === category.id))])) };
 }

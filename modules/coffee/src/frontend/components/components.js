@@ -12,9 +12,10 @@ export function fieldRow({ id, label, control, hint = "", attrs = "", labelActio
   `;
 }
 
-export function textInput({ id, value = "", placeholder = "", type = "text", required = false }) {
+export function textInput({ id, value = "", placeholder = "", type = "text", required = false, pattern = "", inputmode = "" }) {
   const safeId = escapeHtml(id);
-  return `<input id="${safeId}" name="${safeId}" type="${escapeHtml(type)}" value="${escapeHtml(value)}" placeholder="${escapeHtml(placeholder)}" ${required ? "required" : ""}>`;
+  const extra = ` ${optionalAttribute("pattern", pattern)} ${optionalAttribute("inputmode", inputmode)}`;
+  return `<input id="${safeId}" name="${safeId}" type="${escapeHtml(type)}" value="${escapeHtml(value)}" placeholder="${escapeHtml(placeholder)}" ${required ? "required" : ""}${extra}>`;
 }
 
 export function numberInput({ id, value = "", step = "any", min = "", max = "", unit = "" }) {

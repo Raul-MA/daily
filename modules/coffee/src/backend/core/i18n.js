@@ -29,6 +29,7 @@ const errorMessageKeys = {
   "Shot time must be numeric.": "validationShotTimeNumeric",
   "Yield must be numeric.": "validationYieldNumeric",
   "Yield unit must be g or ml.": "validationYieldUnit",
+  "Steep time must be numeric.": "validationSteepNumeric",
   "Drink type is unsupported.": "validationDrinkType",
   "Water ml must be numeric.": "validationWaterNumeric",
   "Milk ml must be numeric.": "validationMilkNumeric",

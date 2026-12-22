@@ -13,6 +13,7 @@ import { detailVisual } from './detailVisual.js';
 import { detailTaste } from './detailTaste.js';
 import { setRoute } from './navigation.js';
 import { showToastKey, attempt } from './notifications.js';
+import { isFrenchPress } from '../../backend/features/equipment-defaults.js';
 import { equipmentDetail } from './equipment-form.js';
 
 export function renderEntryDetail(id) {
@@ -22,6 +23,7 @@ export function renderEntryDetail(id) {
     return;
   }
   const bean = getBeanPreset(entry.meta.beanPresetId);
+  const press = isFrenchPress(entry.brew.drinkType);
   coffee.app.innerHTML = `
     ${pageHeader(tr("pageDetailTitle"), bean ? `${bean.brand} / ${bean.blend}` : tr("fallbackMissingBean"))}
     <article class="detail-sheet" data-testid="${testIds.entryDetail}">
@@ -29,9 +31,9 @@ export function renderEntryDetail(id) {
       ${detailMeta(entry, bean)}
       ${detailGrind(entry)}
       ${equipmentDetail(entry)}
-      ${detailPrep(entry)}
+      ${press ? '' : detailPrep(entry)}
       ${detailBrew(entry)}
-      ${detailVisual(entry)}
+      ${press ? '' : detailVisual(entry)}
       ${detailTaste(entry)}
       <div class="action-row">
         <button class="secondary" type="button" id="back-history" data-testid="${testIds.backHistory}">${escapeHtml(tr("buttonHistory"))}</button>

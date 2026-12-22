@@ -154,3 +154,26 @@ test('partial equipment edits preserve other overrides and do not assign later c
   assert.equal(changed.equipment[category.id], undefined);
   assert.equal(changed.equipment.tamper, null);
 });
+
+test('french press coffees keep only grinder and press snapshots while espresso never receives the press category', async t => {
+  const { api, service } = await equipmentFixture(t);
+  const press = api.addEquipmentItem('frenchPress', 'Bodum 1L');
+  const grinder = api.addEquipmentItem('grinder', 'Hand grinder');
+  const brewed = createEntry({
+    meta: { beanPresetId: 'bean-house' }, grind: { doseG: 30, grindSetting: 24 },
+    brew: { drinkType: 'french_press', waterMl: 500, steepSeconds: 240, yieldValue: 430, yieldUnit: 'g', shotTimeSeconds: 25 },
+    equipment: { grinder: grinder.id, frenchPress: press.id, portafilter: 'equipment-portafilter-original' },
+  });
+  assert.deepEqual(Object.keys(brewed.equipment).sort(), ['frenchPress', 'grinder']);
+  assert.equal(brewed.equipment.frenchPress.itemName, 'Bodum 1L');
+  assert.equal(brewed.brew.steepSeconds, 240);
+  assert.equal(brewed.brew.waterMl, 500);
+  assert.equal(brewed.brew.yieldUnit, 'ml');
+  assert.equal(brewed.brew.shotTimeSeconds, null);
+  const espresso = createEntry(payload());
+  assert.equal(Object.hasOwn(espresso.equipment, 'frenchPress'), false);
+  assert.equal(Object.hasOwn(espresso.brew, 'steepSeconds'), false);
+  assert.equal(service.read().entries.find(entry => entry.id === brewed.id).equipment.portafilter, undefined);
+  const converted = updateEntry(espresso.id, { brew: { drinkType: 'french_press', steepSeconds: 180 }, equipment: { frenchPress: press.id } });
+  assert.deepEqual(Object.keys(converted.equipment).sort(), ['frenchPress', 'grinder']);
+});

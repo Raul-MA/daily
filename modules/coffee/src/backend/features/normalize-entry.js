@@ -1,5 +1,6 @@
 import { createId } from '../core/id.js';
 import { SCHEMA_VERSION } from '../core/schema.js';
+import { isFrenchPress } from './equipment-defaults.js';
 import { numberOrNull, calculateRatio, calculateCompositionRatio, calculateDaysOffRoast, field } from './entry-math.js';
 
 function meta(input, existing, timestamp) {
@@ -20,7 +21,7 @@ function prep(input, existing) {
 function composition(input, existing, drinkType) {
   const milk = ['flat_white', 'cappuccino', 'latte', 'cortado', 'macchiato'].includes(drinkType);
   return {
-    waterMl: drinkType === 'americano' ? numberOrNull(field(input, existing, 'waterMl')) : null,
+    waterMl: ['americano', 'french_press'].includes(drinkType) ? numberOrNull(field(input, existing, 'waterMl')) : null,
     milkMl: milk ? numberOrNull(field(input, existing, 'milkMl')) : null,
     milkBrand: milk ? field(input, existing, 'milkBrand', '') : '', milkType: milk ? field(input, existing, 'milkType', '') : '',
   };
@@ -29,9 +30,11 @@ function brew(input, existing, doseG) {
   const drinkType = field(input, existing, 'drinkType', 'espresso');
   const additions = composition(input, existing, drinkType);
   const yieldValue = numberOrNull(field(input, existing, 'yieldValue'));
+  const press = isFrenchPress(drinkType);
   return {
-    drinkType, shotTimeSeconds: numberOrNull(field(input, existing, 'shotTimeSeconds')), yieldValue,
-    yieldUnit: field(input, existing, 'yieldUnit', 'g'), ratio: calculateRatio(doseG, yieldValue), ...additions,
+    drinkType, shotTimeSeconds: press ? null : numberOrNull(field(input, existing, 'shotTimeSeconds')), yieldValue,
+    ...(press ? { steepSeconds: numberOrNull(field(input, existing, 'steepSeconds')) } : {}),
+    yieldUnit: press ? 'ml' : field(input, existing, 'yieldUnit', 'g'), ratio: calculateRatio(doseG, yieldValue), ...additions,
     compositionRatio: calculateCompositionRatio(drinkType === 'americano' ? additions.waterMl : additions.milkMl, yieldValue),
   };
 }
