@@ -7,7 +7,8 @@ import { el, anchor, button, select } from './elements.js';
 export const careTypes = ['watering', 'soil', 'fertilizer'];
 
 export function pendingCare(plants) {
-  return plants.flatMap(plant => careTypes.map(type => ({ plant, type, info: getStatus(plant, type) })))
+  return plants.filter(plant => !plant.archivedAt)
+    .flatMap(plant => careTypes.map(type => ({ plant, type, info: getStatus(plant, type) })))
     .filter(item => item.info.status === 'overdue' || item.info.days === 0).sort((a, b) => a.info.days - b.info.days);
 }
 

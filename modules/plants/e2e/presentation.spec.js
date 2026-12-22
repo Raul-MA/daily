@@ -12,6 +12,23 @@ async function seed(page, overridePlants = null) {
   }, overridePlants);
 }
 
+test('dashboard pending care excludes archived plants', async ({ page }) => {
+  await seed(page, [
+    { id: 'active-fern', name: 'Active fern', dateAdded: '2020-01-01', schedule: { nextDueOverrides: { watering: '2020-01-01' } }, careLog: [] },
+    { id: 'archived-fern', name: 'Archived fern', archivedAt: '2026-01-01T00:00:00.000Z', dateAdded: '2020-01-01', schedule: { nextDueOverrides: { watering: '2020-01-01' } }, careLog: [] },
+  ]);
+  await page.goto('/daily/#/');
+
+  const groups = page.locator('.plant-widget-summary [data-care-group]');
+  await expect(groups).toHaveCount(3);
+  for (const group of await groups.all()) {
+    const links = group.getByRole('link');
+    await expect(links).toHaveCount(1);
+    await expect(links.first()).toContainText('Active fern');
+    await expect(links.first()).not.toContainText('Archived fern');
+  }
+});
+
 test('dashboard and Plants group reminders by care type with urgency retained and navigation only', async ({ page }) => {
   await seed(page);
   for (const route of ['/', '/plants']) {

@@ -84,9 +84,9 @@
   "native_acceptance": {
     "import": "modules/plants/e2e/import-selection.spec.js",
     "presentation": "modules/plants/e2e/presentation.spec.js",
-    "browser_contracts": 25,
+    "browser_contracts": 27,
     "import_recovery": "Replace initiates a recovery download; the separate recovery link avoids a duplicate download.",
-    "reminders": "Dashboard and Plants group watering, soil and fertilizer with urgency ordering; rows contain plant name and shared status pill, without repeated care type.",
+    "reminders": "Dashboard and Plants group watering, soil and fertilizer for active plants with urgency ordering; archived plants are excluded; rows contain plant name and shared status pill, without repeated care type.",
     "history": "Borderless semantic table; inline edit/delete retained; contained horizontal scrolling on narrow screens.",
     "things": "Plants page explicitly sends all dated care in one Things JSON URL with notes, original dates and saved project. Future care-card tasks and settings project creation use percent-encoded spaces. Home and reminder rows remain navigation-only. No automatic handoff, duplicate detection or completion sync.",
     "direct_things_unit_contracts": 4,
