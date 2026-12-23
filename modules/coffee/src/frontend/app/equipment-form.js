@@ -30,6 +30,10 @@ function summaryCategory() {
   return isFrenchPress(currentDrinkType()) ? frenchPressCategoryId : 'machine';
 }
 
+function overrideCategory() {
+  return isFrenchPress(currentDrinkType()) ? frenchPressCategoryId : 'portafilter';
+}
+
 function equipmentSummary(selected, entry) {
   const category = entry ? 'portafilter' : summaryCategory();
   return selected[category]?.itemName ?? tr('eqNone');
@@ -74,7 +78,7 @@ export function refreshEquipmentForm() {
   const select = coffee.host.querySelector(isFrenchPress(currentDrinkType()) ? `#equipment-${frenchPressCategoryId}` : '#equipment-portafilter');
   const summary = coffee.host.querySelector('.equipment-log > summary > span');
   if (summary && coffee.host.querySelector('.equipment-log')?.dataset.newEntry === 'true') {
-    summary.textContent = defaultSummary();
+    summary.textContent = newEntrySummary();
   } else if (select && summary) {
     summary.textContent = select.value ? select.selectedOptions[0].textContent : tr('eqNone');
   }
@@ -83,6 +87,16 @@ export function refreshEquipmentForm() {
 function defaultSummary() {
   const select = coffee.host.querySelector(`#equipment-${summaryCategory()}`);
   return select?.value ? select.selectedOptions[0].textContent : tr('eqNone');
+}
+
+function newEntrySummary() {
+  const activeCategory = overrideCategory();
+  const activeSelect = coffee.host.querySelector(`#equipment-${activeCategory}`);
+  const catalog = getEquipmentCatalog();
+  const defaultCategory = catalog.categories.find(category => category.id === summaryCategory());
+  const defaultItemId = defaultCategory?.defaultItemId;
+  if (activeSelect?.value && activeSelect.value !== defaultItemId) return activeSelect.selectedOptions[0].textContent;
+  return defaultSummary();
 }
 
 export function readEquipment(form) {
